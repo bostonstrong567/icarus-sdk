@@ -252,6 +252,7 @@
 ---@field Scene1 SceneComponent
 ---@field StaticMesh StaticMeshComponent
 ---@field WallNeedsUpdate boolean
+---@field WallSeed number
 ---@field Widget_Status WidgetComponent
 ---@field ActiveEventChanged fun(self: BP_Settlement_C)
 ---@field BindToEvents fun(self: BP_Settlement_C)
@@ -273,6 +274,7 @@
 ---@field OnInventoryItemAdded fun(self: BP_Settlement_C, Inventory: Inventory?, Location: integer)
 ---@field OnQueryFinished fun(self: BP_Settlement_C, QueryInstance: EnvQueryInstanceBlueprintWrapper?, QueryStatus: EEnvQueryStatus)
 ---@field OnRep_ActiveRaid fun(self: BP_Settlement_C)
+---@field OnRep_WallSeed fun(self: BP_Settlement_C)
 ---@field OnSpawnedRaidAIDeath fun(self: BP_Settlement_C, ActorState: ActorState?)
 ---@field OnSpawnedRaidAIEndPlay fun(self: BP_Settlement_C, Actor: Actor?, EndPlayReason: EEndPlayReason)
 ---@field OnTaskCompleted fun(self: BP_Settlement_C, Task: SettlementNPCTask|{})
@@ -504,6 +506,7 @@
 
 ---@class UMG_Settlement_Building_Construction_C : UMG_IcarusLinkedActorPanel_C
 ---@field Building SettlementBuilding
+---@field BuildingSlots VerticalBox
 ---@field CloseButton UMG_IconTextButton_C
 ---@field DeconstructButton UMG_IconTextButton_C
 ---@field Items UMG_IcarusGrid_C
@@ -514,9 +517,12 @@
 ---@field DoNothing fun(self: UMG_Settlement_Building_Construction_C)
 ---@field InitialUpdate fun(self: UMG_Settlement_Building_Construction_C)
 ---@field ["Initialise Cost"] fun(self: UMG_Settlement_Building_Construction_C)
+---@field OnNPCTaskingUpdated fun(self: UMG_Settlement_Building_Construction_C, NpcId: Guid|{})
 ---@field PerformDeconstruct fun(self: UMG_Settlement_Building_Construction_C)
 ---@field PreConstruct fun(self: UMG_Settlement_Building_Construction_C, IsDesignTime: boolean)
+---@field Refresh fun(self: UMG_Settlement_Building_Construction_C)
 ---@field Tick fun(self: UMG_Settlement_Building_Construction_C, MyGeometry: Geometry|{}, InDeltaTime: number)
+---@field UpdateAssignment fun(self: UMG_Settlement_Building_Construction_C)
 
 ---@class UMG_Settlement_Building_Slot_C : UserWidget
 ---@field Building SettlementBuilding

@@ -825,6 +825,26 @@
 ---@field UMG_StatTitle_3 UMG_StatTitle_C
 ---@field VerticalBox_Cargo VerticalBox
 
+---@class UMG_MountTrade_C : UMG_IcarusLinkedActorPanel_C
+---@field CurrentCount integer
+---@field GeneratedIcons TextureRenderTarget2D[]
+---@field Image_89 Image
+---@field LoadedData MountSaveData[]
+---@field ["Mount Trade Info"] UMG_MountTradeInfo_C[]
+---@field RenText TextBlock
+---@field TitleText TextBlock
+---@field UMG_BasicButton_2 UMG_BasicButton_2_C
+---@field UMG_DeviceInventory UMG_DeviceInventory_C
+---@field UMG_IcarusGrid UMG_IcarusGrid_C
+---@field UMG_PlayerInventory UMG_PlayerInventory_C
+---@field UMG_ScaleableFrame UMG_ScaleableFrame_C
+---@field Construct fun(self: UMG_MountTrade_C)
+---@field GenerateNearbyMountData fun(self: UMG_MountTrade_C, MountIcons: TextureRenderTarget2D[]): MountSaveData[]
+---@field GetSelectedMounts fun(self: UMG_MountTrade_C, SelectedMountData: MountSaveData[])
+---@field OnMountSelected fun(self: UMG_MountTrade_C, MountTradeInfo: UMG_MountTradeInfo_C?, Selected: boolean)
+---@field RefreshMounts fun(self: UMG_MountTrade_C)
+---@field TriggerRefresh fun(self: UMG_MountTrade_C)
+
 ---@class UMG_NetworkDebugInfo_C : UserWidget
 ---@field BackupHost TextBlock
 ---@field BackupHostName TextBlock

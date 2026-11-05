@@ -192,6 +192,7 @@
 ---@field Validate_BuildingSkins_RowHandle fun(self: DataTableValidationLibrary, RowHandle: BuildingSkinsRowHandle|{})
 ---@field Validate_BuildingStability_RowHandle fun(self: DataTableValidationLibrary, RowHandle: BuildingStabilityRowHandle|{})
 ---@field Validate_BuildingTypes_RowHandle fun(self: DataTableValidationLibrary, RowHandle: BuildingTypesRowHandle|{})
+---@field Validate_CaveCreatureConfig_RowHandle fun(self: DataTableValidationLibrary, RowHandle: CaveCreatureConfigRowHandle|{})
 ---@field Validate_Challenges_RowHandle fun(self: DataTableValidationLibrary, RowHandle: ChallengesRowHandle|{})
 ---@field Validate_CharacterCreationData_RowHandle fun(self: DataTableValidationLibrary, RowHandle: CharacterCreationDataRowHandle|{})
 ---@field Validate_CharacterFlags_RowHandle fun(self: DataTableValidationLibrary, RowHandle: CharacterFlagsRowHandle|{})

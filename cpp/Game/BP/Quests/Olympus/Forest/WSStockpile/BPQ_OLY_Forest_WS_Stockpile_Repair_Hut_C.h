@@ -18,5 +18,4 @@ public:
     UFUNCTION(BlueprintCallable, BlueprintImplementableEvent) void GetDescription(const FText& InDescription, FText& OutDescription, bool& bOutComplete);  // parameters 0x31
     UFUNCTION(BlueprintCallable, NetMulticast, Reliable) void MULTI_LightningStrikeTarget(FVector Location, AActor* Target);  // parameters 0x18
     UFUNCTION(BlueprintImplementableEvent) void RunOperations(float DeltaSeconds);  // parameters 0x4
-    UFUNCTION(BlueprintImplementableEvent) void Setup(bool bFirstTime);  // parameters 0x1
 };

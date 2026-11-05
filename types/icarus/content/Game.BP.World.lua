@@ -11,7 +11,6 @@
 ---@field DeserializePrefabStaticMesh fun(self: BP_ActorPrefabFunctionLibrary_C, MeshData: PrefabStaticMesh|{}, Origin: Transform|{}): Actor
 ---@field DeserializePrefabTransform fun(self: BP_ActorPrefabFunctionLibrary_C, TransformData: PrefabTransform|{}, Origin: Transform|{}): Transform
 ---@field DeserializePrefabWaterfall fun(self: BP_ActorPrefabFunctionLibrary_C, WaterfallData: PrefabWaterfall|{}, Origin: Transform|{}): Actor
----@field GetSpawnScaleForCreatureType fun(self: BP_ActorPrefabFunctionLibrary_C, CreatureType: ECreatureSpawnType, SpawnScale: Vector|{})
 ---@field SerializePrefabActorClass fun(self: BP_ActorPrefabFunctionLibrary_C, Actor: Actor?, Origin: Transform|{}, ActorData: PrefabActorClass|{}): boolean
 ---@field SerializePrefabCaveCreatureSpawns fun(self: BP_ActorPrefabFunctionLibrary_C, CreatureSpawns: Actor[], Origin: Transform|{}, PerActorMinMaxSpawnCounts: table<Class, Vector2D>, CaveSpawnConfig: table<Class, CaveSpawnConfig>): boolean
 ---@field SerializePrefabCaveLight fun(self: BP_ActorPrefabFunctionLibrary_C, CaveLight: Actor?, Origin: Transform|{}, CaveLightData: PrefabCaveLight|{}): boolean
@@ -1548,7 +1547,7 @@
 
 ---@class CT_CreatueSpawn_C : Actor
 ---@field CaveRocks StaticMeshComponent
----@field CreatureType ECreatureSpawnType
+---@field CreatureConfig CaveCreatureConfigRowHandle
 ---@field DefaultSceneRoot SceneComponent
 ---@field PreviewMesh StaticMeshComponent
 ---@field SM_ROCK_CF_MED_01 StaticMeshComponent
@@ -1558,6 +1557,7 @@
 ---@field SM_ROCK_CF_SML_02 StaticMeshComponent
 ---@field SM_ROCK_CF_SML_03 StaticMeshComponent
 ---@field SM_ROCK_CF_SML_05 StaticMeshComponent
+---@field UpdateCreaturePreview fun(self: CT_CreatueSpawn_C)
 ---@field UserConstructionScript fun(self: CT_CreatueSpawn_C)
 
 ---@alias DecalSurface_Enum
@@ -1572,14 +1572,6 @@
 ---| 0 # NewEnumerator0
 ---| 1 # NewEnumerator1
 ---| 2 # NewEnumerator2
----| integer
-
----@alias ECreatureSpawnType
----| 0 # NewEnumerator0
----| 1 # NewEnumerator1
----| 2 # NewEnumerator2
----| 3 # NewEnumerator3
----| 4 # NewEnumerator4
 ---| integer
 
 ---@alias ESlugLauncherAmmoType

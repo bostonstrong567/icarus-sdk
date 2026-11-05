@@ -33,6 +33,7 @@
 ---@field Proxy_Lithium_Sledgehammer SkeletalMeshComponent
 ---@field Proxy_Lithium_Spear SkeletalMeshComponent
 ---@field Proxy_MetaFlashlight SkeletalMeshComponent
+---@field Proxy_MetaLantern SkeletalMeshComponent
 ---@field Proxy_MetaPowerbank SkeletalMeshComponent
 ---@field Proxy_Nailgun SkeletalMeshComponent
 ---@field Proxy_Powerbank SkeletalMeshComponent

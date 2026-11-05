@@ -7,6 +7,4 @@ class ABPQ_OLY_Forest_WS_Cave_C : public ABPQ_Travel_C
 {
 public:
     UPROPERTY(Instanced, BlueprintReadWrite) UIcarusMapIconComponent* IcarusMapIcon;  // 0x0480, size 0x8
-
-    UFUNCTION(BlueprintCallable, BlueprintImplementableEvent) void GetDescription(const FText& InDescription, FText& OutDescription, bool& bOutComplete);  // parameters 0x31
 };

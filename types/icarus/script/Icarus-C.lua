@@ -83,6 +83,44 @@
 ---@field CaveActorClassName string
 ---@field SpawnTimestamps number[]
 
+---@class CaveCreatureConfig : IcarusTableRowBase
+---@field CreatureActor Class
+---@field CreatureScale Vector
+---@field PreviewMaterial MaterialInterface
+---@field PreviewMesh StaticMesh
+
+---@class CaveCreatureConfigEnum : RowEnum
+
+---@class CaveCreatureConfigLibrary : RowLibrary
+---@field AddRowToCaveCreatureConfigTable fun(self: CaveCreatureConfigLibrary, Name: string, Data: CaveCreatureConfig|{}, NewRow: CaveCreatureConfigRowHandle|{}, bOverrideExistingRow: boolean)
+---@field BreakCaveCreatureConfigEnum fun(self: CaveCreatureConfigLibrary, Enum: CaveCreatureConfigEnum|{}, Name: string, Index: integer)
+---@field CastToCaveCreatureConfigRowHandle fun(self: CaveCreatureConfigLibrary, RowHandle: RowHandle|{}, Paths: EValid): CaveCreatureConfigRowHandle
+---@field EqualEqual_EnumEnum fun(self: CaveCreatureConfigLibrary, A: CaveCreatureConfigEnum|{}, B: CaveCreatureConfigEnum|{}): boolean
+---@field EqualEqual_FCaveCreatureConfigRowHandleFCaveCreatureConfigRowHandle fun(self: CaveCreatureConfigLibrary, RowHandleA: CaveCreatureConfigRowHandle|{}, RowHandleB: CaveCreatureConfigRowHandle|{}): boolean
+---@field GetCaveCreatureConfigStruct fun(self: CaveCreatureConfigLibrary, RowHandle: CaveCreatureConfigRowHandle|{}, CaveCreatureConfig: CaveCreatureConfig|{}, Paths: EValid)
+---@field IntToName fun(self: CaveCreatureConfigLibrary, IntValue: integer): string
+---@field IntToStruct fun(self: CaveCreatureConfigLibrary, IntValue: integer): CaveCreatureConfigEnum
+---@field IsValidName fun(self: CaveCreatureConfigLibrary, NameValue: string): boolean
+---@field MakeCaveCreatureConfig fun(self: CaveCreatureConfigLibrary, RowName: string): CaveCreatureConfigRowHandle
+---@field MakeCaveCreatureConfigEnum fun(self: CaveCreatureConfigLibrary, Enum: CaveCreatureConfigEnum|{}): CaveCreatureConfigEnum
+---@field MakeCaveCreatureConfigFromIndex fun(self: CaveCreatureConfigLibrary, Index: integer): CaveCreatureConfigRowHandle
+---@field MakeLiteralCaveCreatureConfig fun(self: CaveCreatureConfigLibrary, RowHandle: CaveCreatureConfigRowHandle|{}): CaveCreatureConfigRowHandle
+---@field NameToInt fun(self: CaveCreatureConfigLibrary, NameValue: string): integer
+---@field NameToStruct fun(self: CaveCreatureConfigLibrary, NameValue: string): CaveCreatureConfigEnum
+---@field NotEqual_EnumEnum fun(self: CaveCreatureConfigLibrary, A: CaveCreatureConfigEnum|{}, B: CaveCreatureConfigEnum|{}): boolean
+---@field NotEqual_EnumName fun(self: CaveCreatureConfigLibrary, A: CaveCreatureConfigEnum|{}, B: string): boolean
+---@field NumRows fun(self: CaveCreatureConfigLibrary): integer
+---@field RefreshConstants fun(self: CaveCreatureConfigLibrary)
+---@field RemoveRowFromCaveCreatureConfigTable fun(self: CaveCreatureConfigLibrary, Name: string)
+---@field RowHandleToStruct fun(self: CaveCreatureConfigLibrary, RowHandle: CaveCreatureConfigRowHandle|{}): CaveCreatureConfigEnum
+---@field StructToInt fun(self: CaveCreatureConfigLibrary, EnumValue: CaveCreatureConfigEnum|{}): integer
+---@field StructToName fun(self: CaveCreatureConfigLibrary, EnumValue: CaveCreatureConfigEnum|{}): string
+---@field StructToRowHandle fun(self: CaveCreatureConfigLibrary, EnumValue: CaveCreatureConfigEnum|{}): CaveCreatureConfigRowHandle
+
+---@class CaveCreatureConfigRowHandle : RowHandle
+
+---@class CaveCreatureConfigTable : IcarusDataTable
+
 ---@class CaveEntranceBase : IcarusActor
 
 ---@class CaveEntranceRecorderComponent : ActorStateRecorderComponent

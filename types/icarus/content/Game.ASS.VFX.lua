@@ -187,6 +187,12 @@
 ---@class BP_HAV_Fir3_C : BP_DestructableHarvest_C
 ---@field ReceiveBeginPlay fun(self: BP_HAV_Fir3_C)
 
+---@class BP_HAV_Flax_Broadleaf_Var1_C : BP_DestructableHarvest_C
+
+---@class BP_HAV_Flax_Broadleaf_Var2_C : BP_DestructableHarvest_C
+
+---@class BP_HAV_Flax_Broadleaf_Var3_C : BP_DestructableHarvest_C
+
 ---@class BP_HAV_GL_Tussock_Var1_C : BP_DestructableHarvest_C
 
 ---@class BP_HAV_GL_Tussock_Var2_C : BP_DestructableHarvest_C

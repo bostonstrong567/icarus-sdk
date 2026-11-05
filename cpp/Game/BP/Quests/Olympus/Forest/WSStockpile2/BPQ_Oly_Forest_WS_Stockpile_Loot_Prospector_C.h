@@ -1,9 +1,9 @@
-// /Game/BP/Quests/Olympus/Forest/WSStockpile/BPQ_Oly_Forest_WS_Stockpile_Collect.BPQ_Oly_Forest_WS_Stockpile_Collect_C
+// /Game/BP/Quests/Olympus/Forest/WSStockpile2/BPQ_Oly_Forest_WS_Stockpile_Loot_Prospector.BPQ_Oly_Forest_WS_Stockpile_Loot_Prospector_C
 // Derives from: AQuest > AIcarusActor > AActor > UObject
 // size 0x473, a blueprint class, blueprint
 
 UCLASS(Config=Engine)
-class ABPQ_Oly_Forest_WS_Stockpile_Collect_C : public AQuest
+class ABPQ_Oly_Forest_WS_Stockpile_Loot_Prospector_C : public AQuest
 {
 public:
     UPROPERTY(Transient) FPointerToUberGraphFrame UberGraphFrame;  // 0x0460, size 0x8
@@ -13,6 +13,6 @@ public:
     UPROPERTY(EditAnywhere, BlueprintReadWrite) bool C;  // 0x0472, size 0x1
 
     UFUNCTION(BlueprintCallable, BlueprintImplementableEvent) bool Check();  // parameters 0x1
-    UFUNCTION() void ExecuteUbergraph_BPQ_Oly_Forest_WS_Stockpile_Collect(int32 EntryPoint);  // parameters 0x4
+    UFUNCTION() void ExecuteUbergraph_BPQ_Oly_Forest_WS_Stockpile_Loot_Prospector(int32 EntryPoint);  // parameters 0x4
     UFUNCTION(BlueprintImplementableEvent) void RunFlow();
 };

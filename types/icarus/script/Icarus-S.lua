@@ -488,6 +488,7 @@
 ---@field OnSettlementTalentsChanged GameDelegate
 ---@field OnSlotTaskChanged GameDelegate
 ---@field OnTaskCompletedEvent GameDelegate
+---@field OnTaskPoolChanged GameDelegate
 ---@field OnVisitorArrived GameDelegate
 ---@field OnVisitorLeft GameDelegate
 ---@field OnVisitorRecruited GameDelegate
@@ -512,7 +513,7 @@
 ---@field SpawnedNPCActors SettlementNPCCharacter[]
 ---@field SpawnedVisitorActors SettlementNPCCharacter[]
 ---@field SurvivalTickGameHour integer
----@field TaskPool SettlementNPCTask[]
+---@field TaskPool SettlementTaskPool
 ---@field TreatmentSeverityHealed integer
 ---@field UnlockedTalents TalentsRowHandle[]
 ---@field VisitorArrivalChance number
@@ -562,6 +563,7 @@
 ---@field FindBuilding fun(self: Settlement, BuildingInstanceId: integer): SettlementBuilding
 ---@field FindPendingVisitor fun(self: Settlement, VisitorId: Guid|{}, OutVisitor: SettlementVisitor|{}): boolean
 ---@field FindTask fun(self: Settlement, TaskId: Guid|{}, OutTask: SettlementNPCTask|{}): boolean
+---@field FindTaskForNPC fun(self: Settlement, NpcId: Guid|{}, OutTask: SettlementNPCTask|{}): boolean
 ---@field GenerateSettlementWall fun(self: Settlement)
 ---@field GetActiveEventData fun(self: Settlement, OutData: SettlementEventData|{}): boolean
 ---@field GetAverageMood fun(self: Settlement): integer
@@ -582,6 +584,7 @@
 ---@field GetSettlementLevel fun(self: Settlement): integer
 ---@field GetSettlementTalent fun(self: Settlement, Talent: TalentsRowHandle|{}): boolean
 ---@field GetTaskProgress fun(self: Settlement, TaskId: Guid|{}): number
+---@field GetTasks fun(self: Settlement): SettlementNPCTask[]
 ---@field GetXP fun(self: Settlement): integer
 ---@field GetXPRequired fun(self: Settlement, InLevel: integer): integer
 ---@field GrantExperienceEvent fun(self: Settlement, Event: ExperienceEventsRowHandle|{})
@@ -928,13 +931,14 @@
 ---@field HeldItemMesh MeshComponent
 ---@field NpcId Guid
 ---@field OwningSettlement Settlement
----@field ReplicatedTaskData SettlementNPCTask
 ---@field AddNPCToSettlement fun(self: SettlementNPCCharacter, Settlement: Settlement?): boolean
 ---@field GetAssignedBuilding fun(self: SettlementNPCCharacter): SettlementBuilding
 ---@field GetAvailableTasks fun(self: SettlementNPCCharacter): SettlementTaskInfo[]
 ---@field GetCurrentTask fun(self: SettlementNPCCharacter, OutTask: SettlementNPCTask|{}): boolean
 ---@field GetNPCData fun(self: SettlementNPCCharacter, NPCData: SettlementNPC|{}): boolean
 ---@field GetSlotTask fun(self: SettlementNPCCharacter): SettlementTasksRowHandle
+---@field HandleNPCTaskingUpdated fun(self: SettlementNPCCharacter, ForNPC: Guid|{})
+---@field HandleTaskPoolChanged fun(self: SettlementNPCCharacter)
 ---@field InitialiseNewNPC fun(self: SettlementNPCCharacter)
 ---@field OnAddedToSettlement fun(self: SettlementNPCCharacter, Settlement: Settlement?)
 ---@field OnCurrentTaskUpdated fun(self: SettlementNPCCharacter)
@@ -944,9 +948,7 @@
 ---@field OnRep_CachedRecord fun(self: SettlementNPCCharacter)
 ---@field OnRep_HeldItem fun(self: SettlementNPCCharacter)
 ---@field OnRep_OwningSettlement fun(self: SettlementNPCCharacter)
----@field OnRep_ReplicatedTaskData fun(self: SettlementNPCCharacter)
 ---@field SetSlotTask fun(self: SettlementNPCCharacter, Task: SettlementTasksRowHandle|{}): boolean
----@field TryReplicateTaskUpdates fun(self: SettlementNPCCharacter, ForNPC: Guid|{})
 ---@field UpdateHeldItem fun(self: SettlementNPCCharacter, NewItem: SettlementNPCItemsRowHandle|{})
 
 ---@class SettlementNPCClothingData : IcarusTableRowBase
@@ -1173,12 +1175,13 @@
 ---@field Rest integer
 ---@field Water integer
 
----@class SettlementNPCTask
+---@class SettlementNPCTask : FastArraySerializerItem
 ---@field ActiveTaskType SettlementNPCTaskTypesRowHandle
 ---@field AssignedNpcId Guid
 ---@field Origin ESettlementTaskOrigin
 ---@field Priority integer
 ---@field Progress number
+---@field Sequence integer
 ---@field Source Actor
 ---@field Target Actor
 ---@field Task SettlementTasksRowHandle
@@ -1395,6 +1398,9 @@
 ---@field bIsProduction boolean
 ---@field bRequiresInputs boolean
 ---@field bRequiresWorker boolean
+
+---@class SettlementTaskPool : FastArraySerializer
+---@field Items SettlementNPCTask[]
 
 ---@class SettlementTaskRecord
 ---@field AssignedNpcId Guid

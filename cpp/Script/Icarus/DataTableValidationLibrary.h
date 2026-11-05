@@ -64,6 +64,7 @@ public:
     UFUNCTION(BlueprintImplementableEvent) void Validate_BuildingSkins_RowHandle(const FBuildingSkinsRowHandle& RowHandle);  // parameters 0x18
     UFUNCTION(BlueprintImplementableEvent) void Validate_BuildingStability_RowHandle(const FBuildingStabilityRowHandle& RowHandle);  // parameters 0x18
     UFUNCTION(BlueprintImplementableEvent) void Validate_BuildingTypes_RowHandle(const FBuildingTypesRowHandle& RowHandle);  // parameters 0x18
+    UFUNCTION(BlueprintImplementableEvent) void Validate_CaveCreatureConfig_RowHandle(const FCaveCreatureConfigRowHandle& RowHandle);  // parameters 0x18
     UFUNCTION(BlueprintImplementableEvent) void Validate_Challenges_RowHandle(const FChallengesRowHandle& RowHandle);  // parameters 0x18
     UFUNCTION(BlueprintImplementableEvent) void Validate_CharacterCreationData_RowHandle(const FCharacterCreationDataRowHandle& RowHandle);  // parameters 0x18
     UFUNCTION(BlueprintImplementableEvent) void Validate_CharacterFlags_RowHandle(const FCharacterFlagsRowHandle& RowHandle);  // parameters 0x18
@@ -338,12 +339,13 @@ public:
     //   Generate_BuildableAudioData_RowHandle, Generate_Buildable_RowHandle
     //   Generate_BuildingLookup_RowHandle, Generate_BuildingPieces_RowHandle
     //   Generate_BuildingSkins_RowHandle, Generate_BuildingStability_RowHandle
-    //   Generate_BuildingTypes_RowHandle, Generate_Challenges_RowHandle
-    //   Generate_CharacterCreationData_RowHandle, Generate_CharacterFlags_RowHandle
-    //   Generate_CharacterGrowth_RowHandle, Generate_CharacterPerks_RowHandle
-    //   Generate_CharacterStartingStats_RowHandle, Generate_CharacterTimeline_RowHandle
-    //   Generate_CharacterVoices_RowHandle, Generate_ChargedModifiers_RowHandle
-    //   Generate_CollectableNotes_RowHandle, Generate_Combustible_RowHandle, Generate_Consumable_RowHandle
+    //   Generate_BuildingTypes_RowHandle, Generate_CaveCreatureConfig_RowHandle
+    //   Generate_Challenges_RowHandle, Generate_CharacterCreationData_RowHandle
+    //   Generate_CharacterFlags_RowHandle, Generate_CharacterGrowth_RowHandle
+    //   Generate_CharacterPerks_RowHandle, Generate_CharacterStartingStats_RowHandle
+    //   Generate_CharacterTimeline_RowHandle, Generate_CharacterVoices_RowHandle
+    //   Generate_ChargedModifiers_RowHandle, Generate_CollectableNotes_RowHandle
+    //   Generate_Combustible_RowHandle, Generate_Consumable_RowHandle
     //   Generate_ContextMenuGroupTypes_RowHandle, Generate_CraftingAudioData_RowHandle
     //   Generate_CraftingModifications_RowHandle, Generate_CraftingTags_RowHandle
     //   Generate_CreatureAudioThreatData_RowHandle, Generate_CriticalHitAreaAudioData_RowHandle

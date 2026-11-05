@@ -71,6 +71,22 @@
 ---@field CustomEvent_0 fun(self: BP_Dead_Miner_A_C, Highlightable: HighlightableComponent?, Component: PrimitiveComponent?, bHighlighted: boolean)
 ---@field ReceiveBeginPlay fun(self: BP_Dead_Miner_A_C)
 
+---@class BP_Dead_Miner_Low_Tech_C : BP_ContainerBase_C
+---@field BP_IcarusPointLight BP_IcarusPointLight_C
+---@field Backpack SkeletalMeshComponent
+---@field Decal_Blood DecalComponent
+---@field Decal_Dirt DecalComponent
+---@field LastItemRemoved ItemsStaticRowHandle
+---@field Latern SkeletalMeshComponent
+---@field Pickaxe SkeletalMeshComponent
+---@field SM_TorchRag_FireShell StaticMeshComponent
+---@field Shovel SkeletalMeshComponent
+---@field OnRemoveUpdateVisibility fun(self: BP_Dead_Miner_Low_Tech_C, Inventory: Inventory?, Location: integer, Item: ItemData|{})
+---@field OnRep_UpdateVisibility fun(self: BP_Dead_Miner_Low_Tech_C)
+---@field ReceiveBeginPlay fun(self: BP_Dead_Miner_Low_Tech_C)
+---@field UpdateHighlightables fun(self: BP_Dead_Miner_Low_Tech_C, Highlightable: HighlightableComponent?, Component: PrimitiveComponent?, bHighlighted: boolean)
+---@field UpdateVisibilityOnPickup fun(self: BP_Dead_Miner_Low_Tech_C, MeshToInvis: SkeletalMeshComponent?)
+
 ---@class BP_Dead_NPC_Deployable_C : BP_DeployableContainerBase_C
 ---@field Decal_Blood DecalComponent
 ---@field Decal_Dirt DecalComponent

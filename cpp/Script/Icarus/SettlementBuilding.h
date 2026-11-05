@@ -18,7 +18,7 @@ public:
     UPROPERTY(EditAnywhere, BlueprintReadWrite) FSettlementNPCTaskTypesRowHandle DeconstructionTaskType;  // 0x0314, size 0x18
     UPROPERTY(EditAnywhere, BlueprintReadWrite) FSettlementNPCTaskTypesRowHandle RepairTaskType;  // 0x032C, size 0x18
     UPROPERTY(EditAnywhere, BlueprintReadWrite) float DamagedBuildProgress;  // 0x0344, size 0x4
-    UPROPERTY(BlueprintReadOnly) FGuid ConstructionTaskId;  // 0x0348, size 0x10
+    UPROPERTY(Replicated, BlueprintReadOnly) FGuid ConstructionTaskId;  // 0x0348, size 0x10
     UPROPERTY(BlueprintReadOnly) FGuid DeconstructionTaskId;  // 0x0358, size 0x10
     UPROPERTY() bool bPendingRepair;  // 0x0368, size 0x1
     UPROPERTY(Replicated, BlueprintReadOnly) FSettlementBuildingsRowHandle UpgradedFrom;  // 0x036C, size 0x18

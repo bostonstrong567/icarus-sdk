@@ -15,7 +15,6 @@ public:
     UFUNCTION(BlueprintCallable, BlueprintImplementableEvent) AActor* DeserializePrefabStaticMesh(const FPrefabStaticMesh& MeshData, const FTransform& Origin);  // parameters 0xE8
     UFUNCTION(BlueprintCallable, BlueprintImplementableEvent) FTransform DeserializePrefabTransform(const FPrefabTransform& TransformData, const FTransform& Origin);  // parameters 0x90
     UFUNCTION(BlueprintCallable, BlueprintImplementableEvent) AActor* DeserializePrefabWaterfall(const FPrefabWaterfall& WaterfallData, const FTransform& Origin);  // parameters 0xB8
-    UFUNCTION(BlueprintCallable, BlueprintPure) void GetSpawnScaleForCreatureType(TEnumAsByte<ECreatureSpawnType> CreatureType, FVector& SpawnScale) const;  // parameters 0x10
     UFUNCTION(BlueprintCallable, BlueprintImplementableEvent) bool SerializePrefabActorClass(AActor* Actor, const FTransform& Origin, FPrefabActorClass& ActorData);  // parameters 0x81
     UFUNCTION(BlueprintCallable, BlueprintImplementableEvent) bool SerializePrefabCaveCreatureSpawns(const TArray<AActor*>& CreatureSpawns, const FTransform& Origin, const TMap<TSubclassOf<AActor>, FVector2D>& PerActorMinMaxSpawnCounts, TMap<TSubclassOf<AActor>, FCaveSpawnConfig>& CaveSpawnConfig);  // parameters 0xE1
     UFUNCTION(BlueprintCallable, BlueprintImplementableEvent) bool SerializePrefabCaveLight(AActor* CaveLight, const FTransform& Origin, FPrefabCaveLight& CaveLightData);  // parameters 0xC1

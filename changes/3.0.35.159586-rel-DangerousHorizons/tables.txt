@@ -1,0 +1,144 @@
+~ AI/D_AICreatureType.json: +0 -0 ~2
+    ~ Woolly_Mammoth
+    ~ Columbian_Mammoth
+~ AI/D_AIGrowth.json: +0 -0 ~3
+    ~ Plant_Minion_Ranged
+    ~ Plant_Minion_Spore
+    ~ Plant_Minion_Melee
++ table added:   AI/D_CaveCreatureConfig.json
+~ Audio/D_AIAudioData.json: +0 -0 ~2
+    ~ Jungle_Hunter
+    ~ Elegant_Horse
+~ Audio/D_Vocalisations.json: +6 -0 ~0
+    + ElegantHorseIdle
+    + JungleHunterDeath
+    + JungleHunterPreAttack
+    + JungleHunterFlinch
+    + JungleHunterAggro
+    + JungleHunterIdle
+~ Character/D_CharacterCreationData.json: +13 -1 ~4
+    + Hair_Color_New_6
+    + Hair_Color_New_17
+    + Hair_Color_New_7
+    + Hair_Color_New_8
+    + Hair_Color_New_9
+    + Hair_Color_New_10
+    + Hair_Color_New_11
+    + Hair_Color_New_12
+    + Hair_Color_New_13
+    + Hair_Color_New_14
+    + Hair_Color_New_15
+    + Hair_Color_New_16
+    + NewRow
+    - Hair_Color_New_5
+    ~ Hair_Color_New_1
+    ~ Hair_Color_New_2
+    ~ Hair_Color_New_3
+    ~ Hair_Color_New_4
+~ Crafting/D_RecipeSets.json: +1 -0 ~0
+    + Creature_Exchange
+~ Dialogue/D_Dialogue.json: +2 -0 ~0
+    + Spelunking_Hut_Arrive
+    + Spelunking_Dead_Prospector
+~ Factions/D_FactionMissions.json: +1 -0 ~1
+    + OLY_Forest_WS_Stockpile2
+    ~ OLY_Forest_WS_Stockpile
+~ FLOD/D_FLODDescriptions.json: +3 -0 ~0
+    + FT_CST_Flax_Broadleaf_Var1
+    + FT_CST_Flax_Broadleaf_Var2
+    + FT_CST_Flax_Broadleaf_Var3
+~ Interactions/D_Interactions.json: +1 -0 ~0
+    + Interact_NPC_Trade_Creatures
+~ Items/D_ItemsStatic.json: +1 -0 ~0
+    + PlantMinion_Ranged_Needles
+~ Localization/D_Languages.json: +0 -0 ~9
+    ~ fr-FR
+    ~ es-419
+    ~ pt-BR
+    ~ de-DE
+    ~ ru-RU
+    ~ zh-Hans
+    ~ zh-Hant
+    ~ ja-JP
+    ~ ko-KR
+~ Prospects/D_ProspectList.json: +1 -0 ~4
+    + Tier1_Forest_WS_Stockpile2
+    ~ STYX_D_Recovery
+    ~ Tier1_Forest_WS_Stockpile
+    ~ STYX_SQ_Hunter
+    ~ OLY_SQ_Hunter
+~ Quests/D_QuestQueries.json: +9 -0 ~1
+    + T1_Forest_WS_Stockpile_Dead_Caveworm
+    + T1_Forest_WS_Stockpile_Dead_Prospector
+    + T1_Forest_WS_Stockpile_Voxel_Salt
+    + T1_Forest_WS_Stockpile_Voxel_Salt_2
+    + T1_Forest_WS_Stockpile_Voxel_Silica
+    + T1_Forest_WS_Stockpile_Voxel_Silica_2
+    + T1_Forest_WS_Stockpile_Voxel_Sulfur
+    + T1_Forest_WS_Stockpile_Voxel_Sulfur_2
+    + T1_Forest_WS_Stockpile_MapIcon
+    ~ T1_Forest_WS_Stockpile_Cave_Top
+~ Quests/D_Quests.json: +16 -1 ~23
+    + OLY_Forest_WS_Stockpile_Salt
+    + OLY_Forest_WS_Stockpile_Sulfur2
+    + OLY_Forest_WS_Stockpile_Silica2
+    + OLY_Forest_WS_Stockpile_List2
+    + OLY_Forest_WS_Stockpile_List_02
+    + OLY_Forest_WS_Stockpile_List_12
+    + OLY_Forest_WS_Stockpile_Ship2
+    + OLY_Forest_WS_Stockpile_Ship_Delivery
+    + OLY_Forest_WS_Stockpile2
+    + Oly_Forest_WS_Stockpile_Collect_HoneyBar
+    + Oly_Forest_WS_Stockpile_Collect_HoneyTea
+    + OLY_Forest_WS_Stockpile_Loot_Prospector
+    + OLY_Forest_WS_Stockpile_Loot_Prospector_OptionalItems
+    + OLY_Forest_WS_Stockpile_Loot_Prospector_Loot_Prospector_Pickaxe
+    + OLY_Forest_WS_Stockpile_Loot_Prospector_Loot_Prospector_Backpack
+    + OLY_Forest_WS_Stockpile_Cave2
+    - Oly_Forest_WS_Stockpile_Collect_Firewhacker
+    ~ STYX_D_Research_Analyzer_Activate
+    ~ OLY_Forest_WS_Stockpile_List_1
+    ~ OLY_Forest_WS_Stockpile_Iron_Ingot
+    ~ OLY_Forest_WS_Stockpile_Copper_Ingot
+    ~ OLY_Forest_WS_Stockpile_Cave_Umbrella
+    ~ OLY_Forest_WS_Stockpile_Return_Hut
+    ~ OLY_Forest_WS_Stockpile_Save_Hut
+    ~ OLY_Forest_WS_Stockpile_Repair_Hut
+    ~ ELY_SQ_Courier_Craft
+    ~ ELY_SQ_Courier_Fix
+    ~ ELY_SQ_Courier_Fix_Charge_Percent
+    ~ ELY_SQ_Courier_Escort
+    ~ Oly_Forest_WS_Stockpile_Collect_Items
+    ~ Oly_Forest_WS_Stockpile_Collect_Hammer
+    ~ Oly_Forest_WS_Stockpile_Collect_Pickaxes
+    ~ Oly_Forest_WS_Stockpile_Collect_OptionalItems
+    ~ Oly_Forest_WS_Stockpile_Craft_Pickaxe
+    ~ Oly_Forest_WS_Stockpile_Craft_Torch
+    ~ Oly_Forest_WS_Stockpile_Craft_Weapon
+    ~ Oly_Forest_WS_Stockpile_Craft
+    ~ Oly_Forest_WS_Stockpile_Collect_Surface_Ore
+    ~ OLY_Forest_WS_Stockpile_Find_Hut
+    ~ OLY_Forest_WS_Stockpile_Cave_Bottom
+~ Settlement/D_SettlementBuildings.json: +0 -0 ~1
+    ~ Hunting_Hut
+~ Traits/D_Ballistic.json: +1 -0 ~0
+    + PlantMinion_Ranged_Needles
+~ Traits/D_Deployable.json: +1 -0 ~0
+    + NPC_Rancher
+~ Traits/D_Highlightable.json: +2 -0 ~0
+    + Dead_Miner_Low_Tech
+    + Dead_Caveworm
+~ Traits/D_Interactable.json: +1 -0 ~0
+    + NPC_Exchange_Creatures
+~ Traits/D_Itemable.json: +2 -0 ~5
+    + Item_NPC_Rancher
+    + Item_Fertility_Serum_Mammoth_Arctic
+    ~ Item_Platinum_Spear
+    ~ Item_Platinum_Throwing_Spear
+    ~ Item_Carbon_Fishing_Rod
+    ~ Item_Workshop_Lantern
+    ~ Item_Workshop_Dehumidifier
+~ Traits/D_Meshable.json: +1 -0 ~0
+    + Mesh_PlantMinion_Ranged_Needles
+~ Traits/D_Processing.json: +1 -0 ~0
+    + Rancher

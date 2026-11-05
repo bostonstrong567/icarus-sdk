@@ -1091,6 +1091,7 @@
 ---@field Proxy_SelectDynamicQuestReward fun(self: BP_NetworkProxyComponentSurvival_C, QuestRewardRow: DynamicQuestRewardsRowHandle|{}, RewardPod: BP_Reward_Transport_Pod_Selection_C?)
 ---@field Proxy_SelectQuestUpgradable fun(self: BP_NetworkProxyComponentSurvival_C, DynamicQuest: DynamicQuestsRowHandle|{}, Communicator: BP_Mission_Communication_Upgradeable_C?)
 ---@field Proxy_SelectedElyReward fun(self: BP_NetworkProxyComponentSurvival_C, NPC: BP_Mission_NPC_Reward_C?, Reward: DynamicQuestRewardsRowHandle|{})
+---@field Proxy_SellMount fun(self: BP_NetworkProxyComponentSurvival_C, Mount: Actor?, Trader: Actor?, Ren: integer)
 ---@field Proxy_SetFocusedCreature fun(self: BP_NetworkProxyComponentSurvival_C, NewFocusedCreature: IcarusMountCharacter?)
 ---@field Proxy_UpdateArmourStand fun(self: BP_NetworkProxyComponentSurvival_C, NewPoseIndex: integer, ArmourStand: Deployable?)
 ---@field Proxy_UpdateBeaconStyle fun(self: BP_NetworkProxyComponentSurvival_C, Color: LinearColor|{}, IconIndex: integer, BeaconDeployable: Deployable?, BeaconName: string, BeaconOwner: string, MaxDisplayDistance: integer, OwnerOnlySee: boolean)

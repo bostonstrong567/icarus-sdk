@@ -1,4 +1,4 @@
-// /Game/BP/Quests/Olympus/Forest/WSStockpile/BPQ_Oly_Forest_WS_Stockpile_Craft.BPQ_Oly_Forest_WS_Stockpile_Craft_C
+// /Game/BP/Quests/Olympus/Forest/WSStockpile2/BPQ_Oly_Forest_WS_Stockpile_Craft.BPQ_Oly_Forest_WS_Stockpile_Craft_C
 // Derives from: AQuest > AIcarusActor > AActor > UObject
 // size 0x472, a blueprint class, blueprint
 

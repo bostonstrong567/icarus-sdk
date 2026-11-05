@@ -3344,6 +3344,32 @@
 ---@field TryEnableOwnerFunctions fun(self: UMG_MountInterface_V2_C)
 ---@field Unclaim fun(self: UMG_MountInterface_V2_C)
 
+---@class UMG_MountTradeInfo_C : UserWidget
+---@field Background Image
+---@field Border_Selected Border
+---@field Button_SelectMount Button
+---@field Cost TextBlock
+---@field DynamicPreviewMaterial MaterialInstanceDynamic
+---@field Gradient Image
+---@field Image_89 Image
+---@field Image_MountPreview Image
+---@field IsSelected boolean
+---@field OnSelected WidgetAnimation
+---@field PersistentMountData MountSaveData
+---@field Phenotype Image
+---@field SelectedStateUpdated GameDelegate
+---@field TextBlock_MountLevelAndType TextBlock
+---@field TextBlock_MountName TextBlock
+---@field TopGlow Image
+---@field Umg_GeneticLineage Umg_GeneticLineage_C
+---@field Umg_GeneticValues Umg_GeneticValues_C
+---@field Construct fun(self: UMG_MountTradeInfo_C)
+---@field GetCost fun(self: UMG_MountTradeInfo_C, Cost: integer)
+---@field Initialise fun(self: UMG_MountTradeInfo_C, PersistentMountData: MountSaveData|{})
+---@field OnMouseEnter fun(self: UMG_MountTradeInfo_C, MyGeometry: Geometry|{}, MouseEvent: PointerEvent|{})
+---@field OnMouseLeave fun(self: UMG_MountTradeInfo_C, MouseEvent: PointerEvent|{})
+---@field SetMountTexture fun(self: UMG_MountTradeInfo_C, Value: Texture?)
+
 ---@class UMG_NameMountPopup_C : ConfirmationPopupBase
 ---@field CachedOptionAImage Texture2D
 ---@field CachedOptionATint LinearColor
@@ -4024,6 +4050,7 @@
 ---@field ValuesOrder GeneticValuesRowHandle[]
 ---@field Vitality UMG_GeneticTitle_C
 ---@field Widgets UMG_GeneticTitle_C[]
+---@field bHideFrame boolean
 ---@field Construct fun(self: Umg_GeneticValues_C)
 ---@field Initialise fun(self: Umg_GeneticValues_C, Values: CreatureGenetics[])
 ---@field PreConstruct fun(self: Umg_GeneticValues_C, IsDesignTime: boolean)

@@ -1,0 +1,111 @@
+Old: the model of build 57b7e817e2aa4282813d34f543f0df8e-1 written 2026-10-30 04:54
+New: the model of build 77317c40103e4ad8bc671a37efc06ade-1 written 2026-11-05 21:28
+Classes: 33 added, 0 removed, 13 renamed, 16 changed
+Structs: 4 added, 0 removed, 0 renamed, 1 changed
+Enums: 0 added, 1 removed, 0 renamed, 0 changed
++ class /Game/ASS/PRP/PRP_Dead_Prospector_01/BP_Dead_Miner_Low_Tech.BP_Dead_Miner_Low_Tech_C : BP_ContainerBase_C
++ class /Game/ASS/VFX/HAV/BP_HAV_Flax_Broadleaf_Var1.BP_HAV_Flax_Broadleaf_Var1_C : BP_DestructableHarvest_C
++ class /Game/ASS/VFX/HAV/BP_HAV_Flax_Broadleaf_Var2.BP_HAV_Flax_Broadleaf_Var2_C : BP_DestructableHarvest_C
++ class /Game/ASS/VFX/HAV/BP_HAV_Flax_Broadleaf_Var3.BP_HAV_Flax_Broadleaf_Var3_C : BP_DestructableHarvest_C
++ class /Game/BP/AI/Bosses/Misc/BP_PlantMinion_Ranged_Needles.BP_PlantMinion_Ranged_Needles_C : SkeletalProjectile
++ class /Game/BP/Behaviours/Interactable/BP_Interactable_Interact_NPC_Trade_Creatures.BP_Interactable_Interact_NPC_Trade_Creatures_C : InteractableBehaviour
++ class /Game/BP/Objects/World/Items/BallisticPayloads/BP_Payload_PlantMinion_Ranged_Needles.BP_Payload_PlantMinion_Ranged_Needles_C : BP_Payload_C
++ class /Game/BP/Objects/World/Items/WorldObjects/Missions/BP_Caveworm_Corpse.BP_Caveworm_Corpse_C : BP_ContainerBase_C
++ class /Game/BP/Objects/World/Items/WorldObjects/Missions/BP_Mission_Copper_Voxel.BP_Mission_Copper_Voxel_C : BP_VoxelRock_C
++ class /Game/BP/Objects/World/Items/WorldObjects/Missions/BP_Mission_Gold_Voxel.BP_Mission_Gold_Voxel_C : BP_VoxelRock_C
++ class /Game/BP/Objects/World/Items/WorldObjects/Missions/BP_Mission_Meta_Voxel_WS_Stockpile.BP_Mission_Meta_Voxel_WS_Stockpile_C : BP_VoxelRock_C
++ class /Game/BP/Objects/World/Items/WorldObjects/Missions/BP_Mission_Salt_Voxel.BP_Mission_Salt_Voxel_C : BP_VoxelRock_C
++ class /Game/BP/Objects/World/Items/WorldObjects/Missions/BP_Mission_Silica_Voxel.BP_Mission_Silica_Voxel_C : BP_VoxelRock_C
++ class /Game/BP/Objects/World/Items/WorldObjects/Missions/BP_Mission_Sulfur_Voxel.BP_Mission_Sulfur_Voxel_C : BP_VoxelRock_C
++ class /Game/BP/Objects/World/Resources/Nodes/BP_CST_Flax_Broadleaf_Var1.BP_CST_Flax_Broadleaf_Var1_C : BP_ResourceNodeBase_C
++ class /Game/BP/Objects/World/Resources/Nodes/BP_CST_Flax_Broadleaf_Var2.BP_CST_Flax_Broadleaf_Var2_C : BP_ResourceNodeBase_C
++ class /Game/BP/Objects/World/Resources/Nodes/BP_CST_Flax_Broadleaf_Var3.BP_CST_Flax_Broadleaf_Var3_C : BP_ResourceNodeBase_C
++ class /Game/BP/Quests/Olympus/Forest/WSStockpile2/BPQ_OLY_Forest_WS_Cave_2.BPQ_OLY_Forest_WS_Cave_2_C : BPQ_Travel_C
++ class /Game/BP/Quests/Olympus/Forest/WSStockpile2/BPQ_OLY_Forest_WS_Stockpile2.BPQ_OLY_Forest_WS_Stockpile2_C : BPQ_Stockpile_ShipContainer_C
++ class /Game/BP/Quests/Olympus/Forest/WSStockpile2/BPQ_OLY_Forest_WS_Stockpile_Deposit_Salt.BPQ_OLY_Forest_WS_Stockpile_Deposit_Salt_C : BPQ_Stockpile_Deposit_Item_C
++ class /Game/BP/Quests/Olympus/Forest/WSStockpile2/BPQ_OLY_Forest_WS_Stockpile_Deposit_Silica2.BPQ_OLY_Forest_WS_Stockpile_Deposit_Silica2_C : BPQ_Stockpile_Deposit_Item_C
++ class /Game/BP/Quests/Olympus/Forest/WSStockpile2/BPQ_OLY_Forest_WS_Stockpile_Deposit_Sulfur2.BPQ_OLY_Forest_WS_Stockpile_Deposit_Sulfur2_C : BPQ_Stockpile_Deposit_Item_C
++ class /Game/BP/Quests/Olympus/Forest/WSStockpile2/BPQ_OLY_Forest_WS_Stockpile_Ship_Delivery.BPQ_OLY_Forest_WS_Stockpile_Ship_Delivery_C : Quest
++ class /Game/BP/Quests/Olympus/Forest/WSStockpile2/BPQ_Oly_Forest_WS_Stockpile_Collect.BPQ_Oly_Forest_WS_Stockpile_Collect_C : Quest
++ class /Game/BP/Quests/Olympus/Forest/WSStockpile2/BPQ_Oly_Forest_WS_Stockpile_Collect_Honeybar.BPQ_Oly_Forest_WS_Stockpile_Collect_HoneyBar_C : BPQ_Collect_Item_WithName_C
++ class /Game/BP/Quests/Olympus/Forest/WSStockpile2/BPQ_Oly_Forest_WS_Stockpile_Collect_Pickaxes.BPQ_Oly_Forest_WS_Stockpile_Collect_Pickaxes_C : BPQ_Collect_Item_WithName_C
++ class /Game/BP/Quests/Olympus/Forest/WSStockpile2/BPQ_Oly_Forest_WS_Stockpile_Craft.BPQ_Oly_Forest_WS_Stockpile_Craft_C : Quest
++ class /Game/BP/Quests/Olympus/Forest/WSStockpile2/BPQ_Oly_Forest_WS_Stockpile_Loot_Prospector.BPQ_Oly_Forest_WS_Stockpile_Loot_Prospector_C : Quest
++ class /Game/BP/Quests/Olympus/Forest/WSStockpile2/BPQ_Oly_Forest_WS_Stockpile_Loot_Prospector_OptionalItems.BPQ_Oly_Forest_WS_Stockpile_Loot_Prospector_OptionalItems_C : BPQ_Collect_Item_C
++ class /Game/UI/UMG_MountTrade.UMG_MountTrade_C : UMG_IcarusLinkedActorPanel_C
++ class /Game/UI/Windows/UMG_MountTradeInfo.UMG_MountTradeInfo_C : UserWidget
++ class /Script/Icarus.CaveCreatureConfigLibrary : RowLibrary
++ class /Script/Icarus.CaveCreatureConfigTable : IcarusDataTable
+> class /Game/BP/Quests/Olympus/Forest/WSStockpile/BPQ_OLY_Forest_WS_Cave_Umbrella.BPQ_OLY_Forest_WS_Cave_Umbrella_C -> /Game/BP/Quests/Olympus/Forest/WSStockpile2/BPQ_OLY_Forest_WS_Cave_Umbrella.BPQ_OLY_Forest_WS_Cave_Umbrella_C
+> class /Game/BP/Quests/Olympus/Forest/WSStockpile/BPQ_OLY_Forest_WS_Stockpile_Deposit_Copper_Ingot.BPQ_OLY_Forest_WS_Stockpile_Deposit_Copper_Ingot_C -> /Game/BP/Quests/Olympus/Forest/WSStockpile2/BPQ_OLY_Forest_WS_Stockpile_Deposit_Copper_Ingot.BPQ_OLY_Forest_WS_Stockpile_Deposit_Copper_Ingot_C
+> class /Game/BP/Quests/Olympus/Forest/WSStockpile/BPQ_OLY_Forest_WS_Stockpile_Deposit_Iron_Ingot.BPQ_OLY_Forest_WS_Stockpile_Deposit_Iron_Ingot_C -> /Game/BP/Quests/Olympus/Forest/WSStockpile2/BPQ_OLY_Forest_WS_Stockpile_Deposit_Iron_Ingot.BPQ_OLY_Forest_WS_Stockpile_Deposit_Iron_Ingot_C
+> class /Game/BP/Quests/Olympus/Forest/WSStockpile/BPQ_OLY_Forest_WS_Stockpile_Travel_Cave_Bottom.BPQ_OLY_Forest_WS_Stockpile_Travel_Cave_Bottom_C -> /Game/BP/Quests/Olympus/Forest/WSStockpile2/BPQ_OLY_Forest_WS_Stockpile_Travel_Cave_Bottom.BPQ_OLY_Forest_WS_Stockpile_Travel_Cave_Bottom_C
+> class /Game/BP/Quests/Olympus/Forest/WSStockpile/BPQ_Oly_Forest_WS_Stockpile_Collect.BPQ_Oly_Forest_WS_Stockpile_Collect_C -> /Game/BP/Quests/Olympus/Forest/WSStockpile2/BPQ_OLY_Forest_WS_Stockpile_List2.BPQ_OLY_Forest_WS_Stockpile_List2_C
+> class /Game/BP/Quests/Olympus/Forest/WSStockpile/BPQ_Oly_Forest_WS_Stockpile_Collect_Firewhacker.BPQ_Oly_Forest_WS_Stockpile_Collect_Firewhacker_C -> /Game/BP/Quests/Olympus/Forest/WSStockpile2/BPQ_Oly_Forest_WS_Stockpile_Collect_HoneyTea.BPQ_Oly_Forest_WS_Stockpile_Collect_HoneyTea_C
+> class /Game/BP/Quests/Olympus/Forest/WSStockpile/BPQ_Oly_Forest_WS_Stockpile_Collect_Hammer.BPQ_Oly_Forest_WS_Stockpile_Collect_Hammer_C -> /Game/BP/Quests/Olympus/Forest/WSStockpile2/BPQ_Oly_Forest_WS_Stockpile_Collect_Backpack.BPQ_Oly_Forest_WS_Stockpile_Collect_Backpack_C
+> class /Game/BP/Quests/Olympus/Forest/WSStockpile/BPQ_Oly_Forest_WS_Stockpile_Collect_OptionalItems.BPQ_Oly_Forest_WS_Stockpile_Collect_OptionalItems_C -> /Game/BP/Quests/Olympus/Forest/WSStockpile2/BPQ_Oly_Forest_WS_Stockpile_Collect_OptionalItems.BPQ_Oly_Forest_WS_Stockpile_Collect_OptionalItems_C
+> class /Game/BP/Quests/Olympus/Forest/WSStockpile/BPQ_Oly_Forest_WS_Stockpile_Collect_Pickaxes.BPQ_Oly_Forest_WS_Stockpile_Collect_Pickaxes_C -> /Game/BP/Quests/Olympus/Forest/WSStockpile2/BPQ_Oly_Forest_WS_Stockpile_Collect_Hammer.BPQ_Oly_Forest_WS_Stockpile_Collect_Hammer_C
+> class /Game/BP/Quests/Olympus/Forest/WSStockpile/BPQ_Oly_Forest_WS_Stockpile_Craft.BPQ_Oly_Forest_WS_Stockpile_Craft_C -> /Game/BP/Quests/Olympus/Forest/WSStockpile2/BPQ_OLY_Forest_WS_Stockpile_Ship2.BPQ_OLY_Forest_WS_Stockpile_Ship2_C
+> class /Game/BP/Quests/Olympus/Forest/WSStockpile/BPQ_Oly_Forest_WS_Stockpile_Craft_Pickaxe.BPQ_Oly_Forest_WS_Stockpile_Craft_Pickaxe_C -> /Game/BP/Quests/Olympus/Forest/WSStockpile2/BPQ_Oly_Forest_WS_Stockpile_Craft_Pickaxe.BPQ_Oly_Forest_WS_Stockpile_Craft_Pickaxe_C
+> class /Game/BP/Quests/Olympus/Forest/WSStockpile/BPQ_Oly_Forest_WS_Stockpile_Craft_Torch.BPQ_Oly_Forest_WS_Stockpile_Craft_Torch_C -> /Game/BP/Quests/Olympus/Forest/WSStockpile2/BPQ_Oly_Forest_WS_Stockpile_Craft_Torch.BPQ_Oly_Forest_WS_Stockpile_Craft_Torch_C
+> class /Game/BP/Quests/Olympus/Forest/WSStockpile/BPQ_Oly_Forest_WS_Stockpile_Craft_Weapon.BPQ_Oly_Forest_WS_Stockpile_Craft_Weapon_C -> /Game/BP/Quests/Olympus/Forest/WSStockpile2/BPQ_Oly_Forest_WS_Stockpile_Craft_Weapon.BPQ_Oly_Forest_WS_Stockpile_Craft_Weapon_C
+~ class /Game/BP/AI/Bosses/BP_FactionBoss_Base.BP_FactionBoss_Base_C
+    + property Root: Object<SceneComponent>
+~ class /Game/BP/Objects/World/Items/Deployables/Charger/BP_Charging_Device.BP_Charging_Device_C
+    + property Proxy_MetaLantern: Object<SkeletalMeshComponent>
+~ class /Game/BP/Player/BP_NetworkProxyComponentSurvival.BP_NetworkProxyComponentSurvival_C
+    + function Proxy_SellMount(Mount: Object<Actor>, Trader: Object<Actor>, Ren: Int)
+~ class /Game/BP/Quests/Olympus/Forest/WSStockpile/BPQ_OLY_Forest_WS_Cave.BPQ_OLY_Forest_WS_Cave_C
+    - function GetDescription(InDescription: Text, OutDescription: Text, bOutComplete: Bool)
+~ class /Game/BP/Quests/Olympus/Forest/WSStockpile/BPQ_OLY_Forest_WS_Stockpile_Repair_Hut.BPQ_OLY_Forest_WS_Stockpile_Repair_Hut_C
+    - function Setup(bFirstTime: Bool)
+~ class /Game/BP/Quests/Olympus/Forest/WSStockpile2/BPQ_OLY_Forest_WS_Stockpile_List2.BPQ_OLY_Forest_WS_Stockpile_List2_C
+    - property A: Bool
+    - property B: Bool
+    - property C: Bool
+    > function ExecuteUbergraph_BPQ_Oly_Forest_WS_Stockpile_Collect -> ExecuteUbergraph_BPQ_OLY_Forest_WS_Stockpile_List2(EntryPoint: Int) (similar name)
+~ class /Game/BP/Quests/Olympus/Forest/WSStockpile2/BPQ_OLY_Forest_WS_Stockpile_Ship2.BPQ_OLY_Forest_WS_Stockpile_Ship2_C
+    - property A: Bool
+    - property B: Bool
+    > function ExecuteUbergraph_BPQ_Oly_Forest_WS_Stockpile_Craft -> ExecuteUbergraph_BPQ_OLY_Forest_WS_Stockpile_Ship2(EntryPoint: Int) (similar name)
+~ class /Game/BP/Quests/Olympus/Forest/WSStockpile2/BPQ_OLY_Forest_WS_Stockpile_Travel_Cave_Bottom.BPQ_OLY_Forest_WS_Stockpile_Travel_Cave_Bottom_C
+    - property UberGraphFrame: Struct<PointerToUberGraphFrame>
+    - function ExecuteUbergraph_BPQ_OLY_Forest_WS_Stockpile_Travel_Cave_Bottom(EntryPoint: Int)
+    - function Setup(bFirstTime: Bool)
+~ class /Game/BP/Settlement/BP_Settlement.BP_Settlement_C
+    + property WallSeed: Float
+    + function OnRep_WallSeed()
+~ class /Game/BP/Settlement/UMG/UMG_Settlement_Building_Construction.UMG_Settlement_Building_Construction_C
+    + property BuildingSlots: Object<VerticalBox>
+    + function OnNPCTaskingUpdated(NpcId: Struct<Guid>)
+    + function UpdateAssignment()
+    + function Refresh()
+~ class /Game/BP/World/CaveTemplates/CaveCreatures/CT_CreatueSpawn.CT_CreatueSpawn_C
+    + property CreatureConfig: Struct<CaveCreatureConfigRowHandle>
+    - property CreatureType: Byte<ECreatureSpawnType>
+    + function UpdateCreaturePreview()
+~ class /Game/BP/World/Prefab/BP_ActorPrefabFunctionLibrary.BP_ActorPrefabFunctionLibrary_C
+    - function GetSpawnScaleForCreatureType(CreatureType: Byte<ECreatureSpawnType>, SpawnScale: Struct<Vector>)
+~ class /Game/UI/Windows/Umg_GeneticValues.Umg_GeneticValues_C
+    + property bHideFrame: Bool
+~ class /Script/Icarus.DataTableValidationLibrary
+    + function Validate_CaveCreatureConfig_RowHandle(RowHandle: Struct<CaveCreatureConfigRowHandle>)
+~ class /Script/Icarus.Settlement
+    + property OnTaskPoolChanged: MulticastInlineDelegate<OnSettlementTaskPoolChanged__DelegateSignature>
+    ~ property TaskPool: Array<Struct<SettlementNPCTask>> -> Struct<SettlementTaskPool>
+    + function FindTaskForNPC(NpcId: Struct<Guid>, OutTask: Struct<SettlementNPCTask>): Bool
+    + function GetTasks(): Array<Struct<SettlementNPCTask>>
+~ class /Script/Icarus.SettlementNPCCharacter
+    - property ReplicatedTaskData: Struct<SettlementNPCTask>
+    + function HandleNPCTaskingUpdated(ForNPC: Struct<Guid>)
+    + function HandleTaskPoolChanged()
+    - function OnRep_ReplicatedTaskData()
+    - function TryReplicateTaskUpdates(ForNPC: Struct<Guid>)
++ struct /Script/Icarus.CaveCreatureConfig : IcarusTableRowBase
++ struct /Script/Icarus.CaveCreatureConfigEnum : RowEnum
++ struct /Script/Icarus.CaveCreatureConfigRowHandle : RowHandle
++ struct /Script/Icarus.SettlementTaskPool : FastArraySerializer
+~ struct /Script/Icarus.SettlementNPCTask
+    ~ parent none -> FastArraySerializerItem
+    + property Sequence: Int
+- enum /Game/BP/World/CaveTemplates/CaveCreatures/ECreatureSpawnType.ECreatureSpawnType

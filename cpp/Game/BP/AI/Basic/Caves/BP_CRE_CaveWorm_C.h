@@ -1,25 +1,25 @@
 // /Game/BP/AI/Basic/Caves/BP_CRE_CaveWorm.BP_CRE_CaveWorm_C
 // Derives from: ABP_FactionBoss_SandWorm_C > ABP_FactionBoss_Base_C > AIcarusPawn > APawn > AActor > UObject
-// size 0x6CC, a blueprint class, blueprint
+// size 0x6D4, a blueprint class, blueprint
 
 UCLASS(Config=Game)
 class ABP_CRE_CaveWorm_C : public ABP_FactionBoss_SandWorm_C
 {
 public:
-    UPROPERTY(Transient) FPointerToUberGraphFrame UberGraphFrame;  // 0x0660, size 0x8
-    UPROPERTY(Instanced, BlueprintReadWrite) UVocalisationComponent* Vocalisation;  // 0x0668, size 0x8
-    UPROPERTY(Instanced, BlueprintReadWrite) USceneComponent* LootBagLocation;  // 0x0670, size 0x8
-    UPROPERTY(Instanced, BlueprintReadWrite) UAudioContextComponent* AudioContext;  // 0x0678, size 0x8
-    UPROPERTY(Instanced, BlueprintReadWrite) UStaticMeshComponent* SM_ROCK_CF_MED_01;  // 0x0680, size 0x8
-    UPROPERTY(Instanced, BlueprintReadWrite) UStaticMeshComponent* SM_ROCK_CF_SML_02;  // 0x0688, size 0x8
-    UPROPERTY(Instanced, BlueprintReadWrite) UStaticMeshComponent* SM_ROCK_CF_MED_06;  // 0x0690, size 0x8
-    UPROPERTY(Instanced, BlueprintReadWrite) UStaticMeshComponent* SM_ROCK_CF_MED_03;  // 0x0698, size 0x8
-    UPROPERTY(Instanced, BlueprintReadWrite) UStaticMeshComponent* SM_ROCK_CF_SML_01;  // 0x06A0, size 0x8
-    UPROPERTY(Instanced, BlueprintReadWrite) UStaticMeshComponent* SM_ROCK_CF_SML_05;  // 0x06A8, size 0x8
-    UPROPERTY(Instanced, BlueprintReadWrite) UStaticMeshComponent* SM_ROCK_CF_SML_03;  // 0x06B0, size 0x8
-    UPROPERTY(Instanced, BlueprintReadWrite) UStaticMeshComponent* Cylinder;  // 0x06B8, size 0x8
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) FTimerHandle SelfCleanupTimer;  // 0x06C0, size 0x8
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) float SelfCleanupDuration;  // 0x06C8, size 0x4
+    UPROPERTY(Transient) FPointerToUberGraphFrame UberGraphFrame;  // 0x0668, size 0x8
+    UPROPERTY(Instanced, BlueprintReadWrite) UVocalisationComponent* Vocalisation;  // 0x0670, size 0x8
+    UPROPERTY(Instanced, BlueprintReadWrite) USceneComponent* LootBagLocation;  // 0x0678, size 0x8
+    UPROPERTY(Instanced, BlueprintReadWrite) UAudioContextComponent* AudioContext;  // 0x0680, size 0x8
+    UPROPERTY(Instanced, BlueprintReadWrite) UStaticMeshComponent* SM_ROCK_CF_MED_01;  // 0x0688, size 0x8
+    UPROPERTY(Instanced, BlueprintReadWrite) UStaticMeshComponent* SM_ROCK_CF_SML_02;  // 0x0690, size 0x8
+    UPROPERTY(Instanced, BlueprintReadWrite) UStaticMeshComponent* SM_ROCK_CF_MED_06;  // 0x0698, size 0x8
+    UPROPERTY(Instanced, BlueprintReadWrite) UStaticMeshComponent* SM_ROCK_CF_MED_03;  // 0x06A0, size 0x8
+    UPROPERTY(Instanced, BlueprintReadWrite) UStaticMeshComponent* SM_ROCK_CF_SML_01;  // 0x06A8, size 0x8
+    UPROPERTY(Instanced, BlueprintReadWrite) UStaticMeshComponent* SM_ROCK_CF_SML_05;  // 0x06B0, size 0x8
+    UPROPERTY(Instanced, BlueprintReadWrite) UStaticMeshComponent* SM_ROCK_CF_SML_03;  // 0x06B8, size 0x8
+    UPROPERTY(Instanced, BlueprintReadWrite) UStaticMeshComponent* Cylinder;  // 0x06C0, size 0x8
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) FTimerHandle SelfCleanupTimer;  // 0x06C8, size 0x8
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) float SelfCleanupDuration;  // 0x06D0, size 0x4
 
     UFUNCTION(BlueprintCallable) void CleanupSelf();
     UFUNCTION(BlueprintCallable) void DropScales(AActor* Causer, int32 DamageTaken);  // parameters 0xC

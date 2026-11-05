@@ -71,6 +71,7 @@ public:
     UFUNCTION(BlueprintCallable, Server, Reliable) void Proxy_SelectDynamicQuestReward(FDynamicQuestRewardsRowHandle QuestRewardRow, ABP_Reward_Transport_Pod_Selection_C* RewardPod);  // parameters 0x20
     UFUNCTION(BlueprintCallable, Server, Reliable) void Proxy_SelectQuestUpgradable(FDynamicQuestsRowHandle DynamicQuest, ABP_Mission_Communication_Upgradeable_C* Communicator);  // parameters 0x20
     UFUNCTION(BlueprintCallable, Server) void Proxy_SelectedElyReward(ABP_Mission_NPC_Reward_C* NPC, FDynamicQuestRewardsRowHandle Reward);  // parameters 0x20
+    UFUNCTION(BlueprintCallable, Server) void Proxy_SellMount(AActor* Mount, AActor* Trader, int32 Ren);  // parameters 0x14
     UFUNCTION(BlueprintCallable, Server, Reliable) void Proxy_SetFocusedCreature(AIcarusMountCharacter* NewFocusedCreature);  // parameters 0x8
     UFUNCTION(BlueprintCallable, Server, Reliable) void Proxy_UpdateArmourStand(int32 NewPoseIndex, ADeployable* ArmourStand);  // parameters 0x10
     UFUNCTION(BlueprintCallable, Server, Reliable) void Proxy_UpdateBeaconStyle(FLinearColor Color, int32 IconIndex, ADeployable* BeaconDeployable, FString BeaconName, FString BeaconOwner, int32 MaxDisplayDistance, bool OwnerOnlySee);  // parameters 0x45

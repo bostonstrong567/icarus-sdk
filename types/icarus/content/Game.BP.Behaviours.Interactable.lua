@@ -485,6 +485,11 @@
 ---@field Interact fun(self: BP_Interactable_Interact_NPC_MapIcon_C, Instigator: Actor?, HitResult: HitResult|{})
 ---@field ReceiveBeginPlay fun(self: BP_Interactable_Interact_NPC_MapIcon_C)
 
+---@class BP_Interactable_Interact_NPC_Trade_Creatures_C : InteractableBehaviour
+---@field Current_Player IcarusPlayerCharacter
+---@field CanInteract fun(self: BP_Interactable_Interact_NPC_Trade_Creatures_C, Instigator: Actor?, HitResult: HitResult|{}): boolean
+---@field Interact fun(self: BP_Interactable_Interact_NPC_Trade_Creatures_C, Instigator: Actor?, HitResult: HitResult|{})
+
 ---@class BP_Interactable_Interact_Roast_C : InteractableBehaviour
 ---@field Current_Player IcarusPlayerCharacter
 ---@field Deployable BP_DeployableBase_C

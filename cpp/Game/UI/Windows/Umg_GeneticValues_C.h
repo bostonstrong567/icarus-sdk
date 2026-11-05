@@ -1,6 +1,6 @@
 // /Game/UI/Windows/Umg_GeneticValues.Umg_GeneticValues_C
 // Derives from: UUserWidget > UWidget > UVisual > UObject
-// size 0x350, a blueprint class, widget
+// size 0x351, a blueprint class, widget
 
 UCLASS(EditInlineNew, Config=Engine)
 class UUmg_GeneticValues_C : public UUserWidget
@@ -27,6 +27,7 @@ public:
     UPROPERTY(EditAnywhere, BlueprintReadWrite) TArray<FGeneticValuesRowHandle> ValuesOrder;  // 0x0320, size 0x10
     UPROPERTY(EditAnywhere, BlueprintReadWrite) TArray<float> Values;  // 0x0330, size 0x10
     UPROPERTY(EditAnywhere, BlueprintReadWrite) TArray<UUMG_GeneticTitle_C*> Widgets;  // 0x0340, size 0x10
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) bool bHideFrame;  // 0x0350, size 0x1
 
     UFUNCTION(BlueprintCosmetic, BlueprintImplementableEvent) void Construct();
     UFUNCTION() void ExecuteUbergraph_Umg_GeneticValues(int32 EntryPoint);  // parameters 0x4

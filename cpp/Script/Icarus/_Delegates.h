@@ -370,7 +370,8 @@ DELEGATE() void OnSettlementPendingVisitorsChanged();
 DELEGATE() void OnSettlementRaidReadyToResolve(const FSettlementEventsRowHandle& EventRow);  // parameters 0x18
 DELEGATE() void OnSettlementRaidResolved(float DefenseScore, float RaidStrength, float Shortfall);  // parameters 0xC
 DELEGATE() void OnSettlementSlotTaskChanged(FGuid SlotTaskId, const FSettlementTasksRowHandle& Task);  // parameters 0x28
-DELEGATE() void OnSettlementTaskCompleted(const FSettlementNPCTask& Task);  // parameters 0x70
+DELEGATE() void OnSettlementTaskCompleted(const FSettlementNPCTask& Task);  // parameters 0x80
+DELEGATE() void OnSettlementTaskPoolChanged();
 DELEGATE() void OnSettlementVisitorArrived(const FSettlementVisitor& Visitor);  // parameters 0x128
 DELEGATE() void OnSettlementVisitorLeft(const FSettlementVisitor& Visitor, ESettlementVisitorLeaveReason Reason);  // parameters 0x129
 DELEGATE() void OnSettlementVisitorRecruited(FGuid NpcId);  // parameters 0x10

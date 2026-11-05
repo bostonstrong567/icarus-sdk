@@ -160,6 +160,18 @@
 ---@field PlayHarvestFX fun(self: BP_CF_Stone_04_C, Location: Vector|{}, Instigator: IcarusPlayerCharacter?)
 ---@field ReceiveBeginPlay fun(self: BP_CF_Stone_04_C)
 
+---@class BP_CST_Flax_Broadleaf_Var1_C : BP_ResourceNodeBase_C
+---@field PlayHarvestFX fun(self: BP_CST_Flax_Broadleaf_Var1_C, Location: Vector|{}, Instigator: IcarusPlayerCharacter?)
+---@field ReceiveBeginPlay fun(self: BP_CST_Flax_Broadleaf_Var1_C)
+
+---@class BP_CST_Flax_Broadleaf_Var2_C : BP_ResourceNodeBase_C
+---@field PlayHarvestFX fun(self: BP_CST_Flax_Broadleaf_Var2_C, Location: Vector|{}, Instigator: IcarusPlayerCharacter?)
+---@field ReceiveBeginPlay fun(self: BP_CST_Flax_Broadleaf_Var2_C)
+
+---@class BP_CST_Flax_Broadleaf_Var3_C : BP_ResourceNodeBase_C
+---@field PlayHarvestFX fun(self: BP_CST_Flax_Broadleaf_Var3_C, Location: Vector|{}, Instigator: IcarusPlayerCharacter?)
+---@field ReceiveBeginPlay fun(self: BP_CST_Flax_Broadleaf_Var3_C)
+
 ---@class BP_CST_Jute_Var1_C : BP_ResourceNodeBase_C
 ---@field PlayHarvestFX fun(self: BP_CST_Jute_Var1_C, Location: Vector|{}, Instigator: IcarusPlayerCharacter?)
 ---@field ReceiveBeginPlay fun(self: BP_CST_Jute_Var1_C)

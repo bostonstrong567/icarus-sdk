@@ -240,6 +240,13 @@
 ---@field StaticMesh9 StaticMeshComponent
 ---@field oxiteShard_02 StaticMeshComponent
 
+---@class BP_Caveworm_Corpse_C : BP_ContainerBase_C
+---@field BlockerRemoved GameDelegate
+---@field Decal1_0 DecalComponent
+---@field Decal1_1 DecalComponent
+---@field Decal1_2 DecalComponent
+---@field GFur GFurComponent
+
 ---@class BP_CrateInCorpse_C : BP_Faction_Mission_Crate_C
 ---@field SK_ObjectMesh1 SkeletalMeshComponent
 ---@field SK_ObjectMesh2 SkeletalMeshComponent
@@ -1538,6 +1545,10 @@
 ---@class BP_Mission_Console_C : BP_WorldObject_C
 ---@field SM_ObjectMesh1 StaticMeshComponent
 
+---@class BP_Mission_Copper_Voxel_C : BP_VoxelRock_C
+---@field ReceiveBeginPlay fun(self: BP_Mission_Copper_Voxel_C)
+---@field ReceiveTick fun(self: BP_Mission_Copper_Voxel_C, DeltaSeconds: number)
+
 ---@class BP_Mission_Crash_Container_C : BP_Faction_Mission_Crate_C
 ---@field BP_UIProjectionLocation BP_UIProjectionLocation_C
 ---@field NS_FactionSatellite_FX NiagaraComponent
@@ -1862,6 +1873,10 @@
 ---@field ShouldOverrideTargetNeutrality fun(self: BP_Mission_G15Device_C, TargetActor: Actor?, OutRelationshipType: ERelationshipType): boolean
 ---@field WorldObject_Interact fun(self: BP_Mission_G15Device_C, Instigator: Actor?)
 
+---@class BP_Mission_Gold_Voxel_C : BP_VoxelRock_C
+---@field ReceiveBeginPlay fun(self: BP_Mission_Gold_Voxel_C)
+---@field ReceiveTick fun(self: BP_Mission_Gold_Voxel_C, DeltaSeconds: number)
+
 ---@class BP_Mission_Hunter_C : BP_ContainerBase_C
 ---@field Armour_Arms SkeletalMeshComponent
 ---@field Armour_Chest SkeletalMeshComponent
@@ -1929,6 +1944,8 @@
 ---@field ReceiveBeginPlay fun(self: BP_Mission_Mammoth_Corpse_C)
 
 ---@class BP_Mission_Meta_Voxel_C : BP_VoxelRock_C
+
+---@class BP_Mission_Meta_Voxel_WS_Stockpile_C : BP_VoxelRock_C
 
 ---@class BP_Mission_Mining_Device_C : BP_Faction_Mission_Crate_C
 ---@field BP_UIProjectionLocation BP_UIProjectionLocation_C
@@ -2337,7 +2354,13 @@
 ---@field SpawnLocation SceneComponent
 ---@field w StaticMeshComponent
 
+---@class BP_Mission_Salt_Voxel_C : BP_VoxelRock_C
+
+---@class BP_Mission_Silica_Voxel_C : BP_VoxelRock_C
+
 ---@class BP_Mission_SolDevice_C : BP_WorldObject_C
+
+---@class BP_Mission_Sulfur_Voxel_C : BP_VoxelRock_C
 
 ---@class BP_Mission_Supply_Pod2_C : BP_Mission_Supply_Pod_C
 

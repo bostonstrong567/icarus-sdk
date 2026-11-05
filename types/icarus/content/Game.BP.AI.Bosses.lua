@@ -91,6 +91,7 @@
 ---@field LastDamageInstigator Controller
 ---@field MainMesh SkeletalMeshComponent
 ---@field OnTransformUpdated GameDelegate
+---@field Root SceneComponent
 ---@field TargetActor Actor
 ---@field TargetActorBlackboardKey string
 ---@field CanHitDamageTarget fun(self: BP_FactionBoss_Base_C, TargetActor: Actor?, InHit: HitResult|{}): boolean
@@ -685,6 +686,10 @@
 ---@field GetNotifyName fun(self: BP_NotifyState_SetBlackboardBool_C): string
 ---@field Received_NotifyBegin fun(self: BP_NotifyState_SetBlackboardBool_C, MeshComp: SkeletalMeshComponent?, Animation: AnimSequenceBase?, TotalDuration: number): boolean
 ---@field Received_NotifyEnd fun(self: BP_NotifyState_SetBlackboardBool_C, MeshComp: SkeletalMeshComponent?, Animation: AnimSequenceBase?): boolean
+
+---@class BP_PlantMinion_Ranged_Needles_C : SkeletalProjectile
+---@field NS_Sandworm_SpitProjectile_FX NiagaraComponent
+---@field OnProjectileDeactivated fun(self: BP_PlantMinion_Ranged_Needles_C)
 
 ---@class BP_RadBoss_Spire_C : RadBossSpire
 ---@field ArrowA ArrowComponent
