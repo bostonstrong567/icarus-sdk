@@ -1,0 +1,31 @@
+Old: the model of build 77317c40103e4ad8bc671a37efc06ade-1 written 2026-11-05 21:28
+New: the model of build a645df5622e54294acf73afbab280beb-1 written 2026-11-12 20:19
+Classes: 4 added, 0 removed, 0 renamed, 5 changed
+Structs: 0 added, 0 removed, 0 renamed, 0 changed
+Enums: 0 added, 0 removed, 0 renamed, 0 changed
++ class /Game/ASS/ITM/Saddle/SK_ITM_Bear_Saddle_AnimBlueprint.SK_ITM_Bear_Saddle_AnimBlueprint_C : AnimInstance
++ class /Game/BP/AI/Bosses/Misc/BP_PlantMinion_Spore_Spores.BP_PlantMinion_Spore_Spores_C : SkeletalProjectile
++ class /Game/BP/Objects/World/Items/BallisticPayloads/BP_Payload_PlantMinion_Spore_Spores.BP_Payload_PlantMinion_Spore_Spores_C : BP_Payload_C
++ class /Game/BP/Objects/World/Items/Deployables/AI/BP_Bear_Mount_Corpse.BP_Bear_Mount_Corpse_C : BP_GOAP_Corpse_Mount_C
+~ class /Game/BP/Quests/GreatHunts/Ape/F/BPQ_GH_Ape_F_Prepare_Fire.BPQ_GH_Ape_F_Prepare_Fire_C
+    ~ parent BPQ_Collect_Item_C -> BPQ_Collect_Item_With_Tag_C
+~ class /Game/BP/Quests/Olympus/Forest/WSStockpile2/BPQ_OLY_Forest_WS_Stockpile_Deposit_Salt.BPQ_OLY_Forest_WS_Stockpile_Deposit_Salt_C
+    ~ parent BPQ_Stockpile_Deposit_Item_C -> BPQ_Common_Deliver_C
+    + property UberGraphFrame: Struct<PointerToUberGraphFrame>
+    + property RequiredCount: Int
+    + property AmountConsumed: Int
+    + function ExecuteUbergraph_BPQ_OLY_Forest_WS_Stockpile_Deposit_Salt(EntryPoint: Int)
+    + function Setup(bFirstTime: Bool)
+~ class /Game/BP/Quests/Olympus/Forest/WSStockpile2/BPQ_OLY_Forest_WS_Stockpile_Deposit_Silica2.BPQ_OLY_Forest_WS_Stockpile_Deposit_Silica2_C
+    ~ parent BPQ_Stockpile_Deposit_Item_C -> BPQ_Common_Deliver_C
+    + property UberGraphFrame: Struct<PointerToUberGraphFrame>
+    + function ExecuteUbergraph_BPQ_OLY_Forest_WS_Stockpile_Deposit_Silica2(EntryPoint: Int)
+    + function Setup(bFirstTime: Bool)
+~ class /Game/BP/Quests/Olympus/Forest/WSStockpile2/BPQ_OLY_Forest_WS_Stockpile_Deposit_Sulfur2.BPQ_OLY_Forest_WS_Stockpile_Deposit_Sulfur2_C
+    ~ parent BPQ_Stockpile_Deposit_Item_C -> BPQ_Common_Deliver_C
+    + property UberGraphFrame: Struct<PointerToUberGraphFrame>
+    + function ExecuteUbergraph_BPQ_OLY_Forest_WS_Stockpile_Deposit_Sulfur2(EntryPoint: Int)
+    + function Setup(bFirstTime: Bool)
+~ class /Game/BP/Systems/BP_IcarusGameState.BP_IcarusGameState_C
+    + property TargetIsBoss: Bool
+    ~ function Multi_SpawnFloatingDamageNumbers(Location: Struct<Vector>, DamageType: Enum<EIcarusDamageType>, Value: Int, CriticalHit: Struct<CriticalHitAreasEnum>, Instigator: Object<Controller>) -> (Location: Struct<Vector>, DamageType: Enum<EIcarusDamageType>, Value: Int, CriticalHit: Struct<CriticalHitAreasEnum>, Instigator: Object<Controller>, IsBoss: Bool)

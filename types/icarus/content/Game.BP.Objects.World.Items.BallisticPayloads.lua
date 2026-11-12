@@ -255,6 +255,11 @@
 ---@field NS_Sandworm_SpitHit_FX NiagaraComponent
 ---@field ReceiveBeginPlay fun(self: BP_Payload_PlantMinion_Ranged_Needles_C)
 
+---@class BP_Payload_PlantMinion_Spore_Spores_C : BP_Payload_C
+---@field EffectedActors Actor[]
+---@field NS_Sandworm_SpitHit_FX NiagaraComponent
+---@field ReceiveBeginPlay fun(self: BP_Payload_PlantMinion_Spore_Spores_C)
+
 ---@class BP_Payload_Poison_C : BP_Payload_C
 ---@field ReceiveBeginPlay fun(self: BP_Payload_Poison_C)
 

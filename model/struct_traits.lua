@@ -3,7 +3,7 @@
 -- "inside": one of its fields holds such a struct by value. A list of either cannot be made longer entry by
 -- entry from Lua, because the new entries are zeroed memory: write the whole list instead.
 -- Keyed by the struct's path as the game's files spell it: look a path up in lower case, on both sides.
--- Build 77317c40103e4ad8bc671a37efc06ade-1: 1452 structs, 1371 own and 81 inside.
+-- Build a645df5622e54294acf73afbab280beb-1: 1452 structs, 1371 own and 81 inside.
 return {
   ["/Game/BP/Objects/World/Items/Deployables/Networks/BPS_FlowMeterData.BPS_FlowMeterData"] = "inside",
   ["/Game/BP/Objects/World/Items/Deployables/ProcessorPreviewData.ProcessorPreviewData"] = "inside",

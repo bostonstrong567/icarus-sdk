@@ -910,7 +910,7 @@
 ---@field Check fun(self: BPQ_GH_Ape_F_Prepare_C): boolean
 ---@field RunFlow fun(self: BPQ_GH_Ape_F_Prepare_C)
 
----@class BPQ_GH_Ape_F_Prepare_Fire_C : BPQ_Collect_Item_C
+---@class BPQ_GH_Ape_F_Prepare_Fire_C : BPQ_Collect_Item_With_Tag_C
 
 ---@class BPQ_GH_Ape_F_Prepare_Grenades_C : BPQ_Collect_Item_C
 

@@ -1,5 +1,5 @@
 // /Script/Icarus.RepGraphClassSettings
-// size 0x40, declared in Icarus/Intermediate/Build/Win64/IcarusServer/Inc/Icarus/RepGraphClassSettingsLibrary.generated.h
+// size 0x40, declared in Icarus/Source/Icarus/DataStructs/RepGraphData.h
 
 USTRUCT()
 struct FRepGraphClassSettings : public FIcarusTableRowBase

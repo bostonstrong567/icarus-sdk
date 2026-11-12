@@ -691,6 +691,10 @@
 ---@field NS_Sandworm_SpitProjectile_FX NiagaraComponent
 ---@field OnProjectileDeactivated fun(self: BP_PlantMinion_Ranged_Needles_C)
 
+---@class BP_PlantMinion_Spore_Spores_C : SkeletalProjectile
+---@field NS_Sandworm_SpitProjectile_FX NiagaraComponent
+---@field OnProjectileDeactivated fun(self: BP_PlantMinion_Spore_Spores_C)
+
 ---@class BP_RadBoss_Spire_C : RadBossSpire
 ---@field ArrowA ArrowComponent
 ---@field ArrowB ArrowComponent

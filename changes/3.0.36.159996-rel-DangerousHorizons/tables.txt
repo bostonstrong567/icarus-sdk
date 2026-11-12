@@ -1,0 +1,131 @@
+~ AI/D_AIGrowth.json: +1 -0 ~1
+    + Mount_Bear
+    ~ Axolotl
+~ AI/D_GOAPSetup.json: +0 -0 ~2
+    ~ Centipede
+    ~ Axolotl
+~ AI/D_Saddles.json: +1 -0 ~0
+    + Saddle_Bear_Standard
+~ Audio/D_AIAudioData.json: +4 -1 ~2
+    + Artillery_Creature
+    + BearMount
+    + TurtlePet
+    + Lizard
+    - ArtilleryCreature
+    ~ Rabbit
+    ~ RabbitConifer
+~ Audio/D_Vocalisations.json: +10 -0 ~0
+    + ArtilleryIdle
+    + JungleMonkeyIdle
+    + JungleMonkeyRoar
+    + BearMountAttack
+    + BearMountIdle
+    + TurtlePetIdle
+    + TurtlePetDeath
+    + Rabbit_Flinch
+    + Lizard_Idle
+    + LizardDeath
+~ Character/D_CharacterCreationData.json: +0 -0 ~10
+    ~ Hair_Color_New_1
+    ~ Hair_Color_New_2
+    ~ Hair_Color_New_3
+    ~ Hair_Color_New_4
+    ~ Hair_Color_New_6
+    ~ Hair_Color_New_17
+    ~ Hair_Color_New_9
+    ~ Hair_Color_New_11
+    ~ Hair_Color_New_12
+    ~ Hair_Color_New_16
+~ Development/D_FeatureLevels.json: +1 -0 ~0
+    + PenPals
+~ Experience/D_ExperienceEvents.json: +0 -0 ~2
+    ~ Kill_Crawler
+    ~ Skin_Crawler
+~ FieldGuide/D_FieldGuideSets.json: +1 -0 ~0
+    + Clay_Vase
+~ Items/D_ItemsStatic.json: +3 -0 ~0
+    + Workshop_Lantern
+    + AnimalCarcass_Bear_Mount
+    + PlantMinion_Spore_Spores
+~ Items/D_ItemTemplate.json: +2 -0 ~0
+    + Workshop_Lantern
+    + Milk_Glass_Bottle_Full
+~ Localization/D_Languages.json: +0 -0 ~1
+    ~ de-DE
+~ Modifiers/D_GrantedAuras.json: +1 -0 ~0
+    + AuraFearsomePresence
+~ Modifiers/D_ModifierStates.json: +2 -0 ~0
+    + GrantedAura_FearsomePresence
+    + AuraEffect_FearsomePresence
+~ Quests/D_Quests.json: +0 -0 ~1
+    ~ Oly_Forest_WS_Stockpile_Craft_Weapon
+~ Settlement/D_SettlementBuildings.json: +0 -0 ~5
+    ~ WaterTower
+    ~ Medical
+    ~ LoggingCamp
+    ~ Farm
+    ~ Builders_Hut
+~ Stats/D_Stats.json: +1 -0 ~0
+    + GrantedAuraFearsomePresence_?
+~ Talents/D_Talents.json: +25 -0 ~26
+    + Workshop_Lantern
+    + Creature_Bear_Base
+    + Creature_Bear_Health
+    + Creature_Bear_Stamina
+    + Creature_Bear_Damage
+    + Creature_Bear_Unstoppable
+    + Creature_Bear_StaminaRegen
+    + Creature_Bear_Inventory
+    + Creature_Bear_Movement
+    + Creature_Bear_Swimmer
+    + Creature_Bear_Jumping
+    + Creature_Bear_FallDamage
+    + Creature_Bear_StaminaCost
+    + Creature_Bear_Hibernator
+    + Creature_Bear_FoodSlot
+    + Creature_Bear_HealthRegen
+    + Creature_Bear_ThickPelt
+    + Creature_Bear_DamageReduction
+    + Creature_Bear_FearsomePresence
+    + Creature_Bear_HeavyPaws
+    + Creature_Bear_ConcussiveSwipe
+    + Creature_Bear_Gorge
+    + Creature_Bear_Bulwark
+    + Creature_Bear_CrushingSlam
+    + Creature_Bear_PrimeTarget
+    ~ Animal_Bed
+    ~ Water_Trough
+    ~ Saddle_Standard_Bag
+    ~ Food_Trough
+    ~ Saddle_Standard
+    ~ Wood_Cart
+    ~ CreatureComforts
+    ~ Food_Trough_Large
+    ~ Water_Trough_Large
+    ~ Food_Trough_T4
+    ~ Water_Trough_T4
+    ~ Chicken_Coop
+    ~ Animal_Bench
+    ~ Snare_Trap
+    ~ Hitching_Post
+    ~ Re_route_Creature_Comforts
+    ~ Farming_Carts
+    ~ AnimalFeedPack
+    ~ Saddle_Desert
+    ~ Saddle_Arctic
+    ~ Farming_Cart_Attachments
+    ~ Saddle_Arctic_Survival
+    ~ Saddle_Raptor
+    ~ Saddle_Mammoth
+    ~ Fertility_Serum
+    ~ Animal_Bed_Nesting
+~ Traits/D_Ballistic.json: +1 -0 ~1
+    + PlantMinion_Spore_Spores
+    ~ PlantMinion_Ranged_Needles
+~ Traits/D_Itemable.json: +1 -0 ~2
+    + Item_Captured_Juvenile_Bear
+    ~ Item_Cobalt_Ore
+    ~ Item_Fertility_Serum_Mammoth_Arctic
+~ Traits/D_Meshable.json: +2 -0 ~0
+    + Mesh_Carcass_Bear_Mount
+    + Mesh_PlantMinion_Spore_Spores

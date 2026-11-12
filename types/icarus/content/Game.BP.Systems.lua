@@ -292,6 +292,7 @@
 ---@field LastDamageNumberTime number
 ---@field LastDamageTime integer
 ---@field PendingDamageNumbers DamageNumberDetail[]
+---@field TargetIsBoss boolean
 ---@field Text string
 ---@field DequeueDamageNumber fun(self: BP_IcarusGameState_C)
 ---@field GetDamageOffset fun(self: BP_IcarusGameState_C, Offset: Vector|{})
@@ -300,7 +301,7 @@
 ---@field InitDamageOffsets fun(self: BP_IcarusGameState_C)
 ---@field Log fun(self: BP_IcarusGameState_C, Description: string)
 ---@field Multi_DamageLogging fun(self: BP_IcarusGameState_C, Actor: Actor?, DamagePacket: IcarusDamagePacket|{})
----@field Multi_SpawnFloatingDamageNumbers fun(self: BP_IcarusGameState_C, Location: Vector|{}, DamageType: EIcarusDamageType, Value: integer, CriticalHit: CriticalHitAreasEnum|{}, Instigator: Controller?)
+---@field Multi_SpawnFloatingDamageNumbers fun(self: BP_IcarusGameState_C, Location: Vector|{}, DamageType: EIcarusDamageType, Value: integer, CriticalHit: CriticalHitAreasEnum|{}, Instigator: Controller?, IsBoss: boolean)
 ---@field QuestCleanup fun(self: BP_IcarusGameState_C)
 ---@field ReceiveBeginPlay fun(self: BP_IcarusGameState_C)
 ---@field ReceiveTick fun(self: BP_IcarusGameState_C, DeltaSeconds: number)

@@ -2652,6 +2652,7 @@ BP_Beans_C
 BP_BearCub_Corpse_C
 BP_Bear_Contaminated_C
 BP_Bear_Corpse_C
+BP_Bear_Mount_Corpse_C
 BP_Bear_Statue_Bronze_C
 BP_Bear_Trophy_C
 BP_Beaver_Corpse_C
@@ -5520,6 +5521,7 @@ BP_Payload_Molotov_C
 BP_Payload_Nailgun_C
 BP_Payload_Orbital_Strike_C
 BP_Payload_PlantMinion_Ranged_Needles_C
+BP_Payload_PlantMinion_Spore_Spores_C
 BP_Payload_Poison_C
 BP_Payload_Pokeball_C
 BP_Payload_QueenSpit_FlyBy_C
@@ -5562,6 +5564,7 @@ BP_Pistol_Turret_C
 BP_Pistol_Turret_Enemy_C
 BP_PlantBoss_Elite_Corpse_C
 BP_PlantMinion_Ranged_Needles_C
+BP_PlantMinion_Spore_Spores_C
 BP_PlanterBox_SML_C
 BP_PlayerAudio_AnimNotify_Interface_C
 BP_PlayerBuildingPlacement_C
@@ -9850,6 +9853,7 @@ SK_HoppingCreature_Corpse_Animbp_C
 SK_ITM_BF_LAM_AnimBP_C
 SK_ITM_Backpack_CopyPose_AnimBP_C
 SK_ITM_Battery_Lantern_AnimBP_C
+SK_ITM_Bear_Saddle_AnimBlueprint_C
 SK_ITM_Cart_Wood_AnimBP_C
 SK_ITM_Cart_Wood_CtrlRig_C
 SK_ITM_Chainsaw_Skeleton_AnimBlueprint_C

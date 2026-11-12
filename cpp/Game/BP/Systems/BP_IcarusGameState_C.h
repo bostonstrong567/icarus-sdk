@@ -1,6 +1,6 @@
 // /Game/BP/Systems/BP_IcarusGameState.BP_IcarusGameState_C
 // Derives from: AIcarusGameStateSurvival > AIcarusGameStateBase > AGameState > AGameStateBase > AInfo > AActor > UObject
-// size 0x643, a blueprint class, blueprint
+// size 0x644, a blueprint class, blueprint
 
 UCLASS(NotPlaceable, Config=Game)
 class ABP_IcarusGameState_C : public AIcarusGameStateSurvival
@@ -21,6 +21,7 @@ public:
     UPROPERTY(EditAnywhere, BlueprintReadWrite) bool DebugBallistics;  // 0x0640, size 0x1
     UPROPERTY(EditAnywhere, BlueprintReadWrite) bool DebugCrosshair;  // 0x0641, size 0x1
     UPROPERTY(EditAnywhere, BlueprintReadWrite) bool DebugCaveVolumes;  // 0x0642, size 0x1
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) bool TargetIsBoss;  // 0x0643, size 0x1
 
     UFUNCTION(BlueprintCallable) void DequeueDamageNumber();
     UFUNCTION() void ExecuteUbergraph_BP_IcarusGameState(int32 EntryPoint);  // parameters 0x4
@@ -30,7 +31,7 @@ public:
     UFUNCTION(BlueprintCallable) void InitDamageOffsets();
     UFUNCTION(BlueprintCallable) void Log(FString Description);  // parameters 0x10
     UFUNCTION(BlueprintCallable, NetMulticast, Reliable) void Multi_DamageLogging(AActor* Actor, FIcarusDamagePacket DamagePacket);  // parameters 0xE0
-    UFUNCTION(BlueprintCallable, NetMulticast, Reliable) void Multi_SpawnFloatingDamageNumbers(FVector Location, EIcarusDamageType DamageType, int32 Value, FCriticalHitAreasEnum CriticalHit, AController* Instigator);  // parameters 0x30
+    UFUNCTION(BlueprintCallable, NetMulticast, Reliable) void Multi_SpawnFloatingDamageNumbers(FVector Location, EIcarusDamageType DamageType, int32 Value, FCriticalHitAreasEnum CriticalHit, AController* Instigator, bool IsBoss);  // parameters 0x31
     UFUNCTION(BlueprintImplementableEvent) void QuestCleanup();
     UFUNCTION(BlueprintImplementableEvent) void ReceiveBeginPlay();
     UFUNCTION(BlueprintImplementableEvent) void ReceiveTick(float DeltaSeconds);  // parameters 0x4

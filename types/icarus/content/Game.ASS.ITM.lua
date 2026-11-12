@@ -20,6 +20,11 @@
 ---@class SK_ITM_Battery_Lantern_AnimBP_C : AnimInstance
 ---@field AnimGraph fun(self: SK_ITM_Battery_Lantern_AnimBP_C, AnimGraph: PoseLink|{})
 
+---@class SK_ITM_Bear_Saddle_AnimBlueprint_C : AnimInstance
+---@field SourceMeshComponent SkeletalMeshComponent
+---@field AnimGraph fun(self: SK_ITM_Bear_Saddle_AnimBlueprint_C, AnimGraph: PoseLink|{})
+---@field BlueprintUpdateAnimation fun(self: SK_ITM_Bear_Saddle_AnimBlueprint_C, DeltaTimeX: number)
+
 ---@class SK_ITM_Cart_Wood_AnimBP_C : AnimInstance
 ---@field SourceMeshComponent SkeletalMeshComponent
 ---@field AnimGraph fun(self: SK_ITM_Cart_Wood_AnimBP_C, AnimGraph: PoseLink|{})

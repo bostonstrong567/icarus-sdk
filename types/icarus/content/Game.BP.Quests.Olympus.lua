@@ -1421,15 +1421,20 @@
 
 ---@class BPQ_OLY_Forest_WS_Stockpile_Deposit_PlatinumOre_C : BPQ_Stockpile_Deposit_Item_C
 
----@class BPQ_OLY_Forest_WS_Stockpile_Deposit_Salt_C : BPQ_Stockpile_Deposit_Item_C
+---@class BPQ_OLY_Forest_WS_Stockpile_Deposit_Salt_C : BPQ_Common_Deliver_C
+---@field AmountConsumed integer
+---@field RequiredCount integer
+---@field Setup fun(self: BPQ_OLY_Forest_WS_Stockpile_Deposit_Salt_C, bFirstTime: boolean)
 
----@class BPQ_OLY_Forest_WS_Stockpile_Deposit_Silica2_C : BPQ_Stockpile_Deposit_Item_C
+---@class BPQ_OLY_Forest_WS_Stockpile_Deposit_Silica2_C : BPQ_Common_Deliver_C
+---@field Setup fun(self: BPQ_OLY_Forest_WS_Stockpile_Deposit_Silica2_C, bFirstTime: boolean)
 
 ---@class BPQ_OLY_Forest_WS_Stockpile_Deposit_Silica_C : BPQ_Stockpile_Deposit_Item_C
 
 ---@class BPQ_OLY_Forest_WS_Stockpile_Deposit_Stone_C : BPQ_Stockpile_Deposit_Item_C
 
----@class BPQ_OLY_Forest_WS_Stockpile_Deposit_Sulfur2_C : BPQ_Stockpile_Deposit_Item_C
+---@class BPQ_OLY_Forest_WS_Stockpile_Deposit_Sulfur2_C : BPQ_Common_Deliver_C
+---@field Setup fun(self: BPQ_OLY_Forest_WS_Stockpile_Deposit_Sulfur2_C, bFirstTime: boolean)
 
 ---@class BPQ_OLY_Forest_WS_Stockpile_Deposit_Sulfur_C : BPQ_Stockpile_Deposit_Item_C
 

@@ -49,6 +49,10 @@
 ---@field GFur GFurComponent
 ---@field OnSkinnedStateUpdated fun(self: BP_Bear_Corpse_C)
 
+---@class BP_Bear_Mount_Corpse_C : BP_GOAP_Corpse_Mount_C
+---@field GFur GFurComponent
+---@field OnSkinnedStateUpdated fun(self: BP_Bear_Mount_Corpse_C)
+
 ---@class BP_Beaver_Corpse_C : BP_GOAP_Corpse_C
 ---@field GFur GFurComponent
 ---@field OnSkinnedStateUpdated fun(self: BP_Beaver_Corpse_C)
