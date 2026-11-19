@@ -56,19 +56,11 @@
 ---@field UpdateRunningEffects fun(self: BP_Electric_Dehumidifier_V2_C, ReceivingPower: boolean)
 
 ---@class BP_Workshop_Dehumidifier_C : BP_DeployableBase_C
+---@field BP_ProxyMeshComponent BP_ProxyMeshComponent_C
 ---@field FMOD_Active_Audio FMODAudioComponent
 ---@field GeneralInventory Inventory
----@field Niagara1 NiagaraComponent
----@field Niagara2 NiagaraComponent
----@field PointLight1 PointLightComponent
----@field PointLight2 PointLightComponent
----@field PointLight3 PointLightComponent
----@field PointLight4 PointLightComponent
----@field PointLight5 PointLightComponent
----@field PointLight6 PointLightComponent
----@field PointLight7 PointLightComponent
----@field Scene_Lights SceneComponent
----@field Scene_Niagara SceneComponent
+---@field Proxy_Fuel StaticMeshComponent
+---@field StaticMesh StaticMeshComponent
 ---@field GeneratorStateUpdate fun(self: BP_Workshop_Dehumidifier_C, Active: boolean)
 ---@field OnInventoryItemAdded fun(self: BP_Workshop_Dehumidifier_C, Inventory: Inventory?, Location: integer)
 ---@field ReceiveBeginPlay fun(self: BP_Workshop_Dehumidifier_C)

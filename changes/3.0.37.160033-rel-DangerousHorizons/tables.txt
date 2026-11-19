@@ -1,0 +1,116 @@
+~ Audio/D_AIAudioData.json: +1 -0 ~2
+    + Fox
+    ~ BearMount
+    ~ TurtlePet
+~ Audio/D_CraftingAudioData.json: +0 -0 ~1
+    ~ DryingRack
+~ Audio/D_FirearmAudioData.json: +1 -0 ~0
+    + Paint_Brush
+~ Audio/D_Vocalisations.json: +6 -0 ~0
+    + BearMountFlinch
+    + FoxIdle
+    + TurtlePetFlinch
+    + FoxFlinch
+    + FoxDeath
+    + FoxAttack
+~ Crafting/D_ProcessorRecipes.json: +0 -0 ~27
+    ~ Dried_Giant_Steak
+    ~ Dried_Fatty_Tbone
+    ~ Dried_Gamey_Meat
+    ~ Dried_Soft_Meat
+    ~ Dried_Stringy_Meat
+    ~ Dried_White_Meat
+    ~ Cured_Leather
+    ~ Dried_Tomato
+    ~ Dried_Avocado
+    ~ Dried_Rhubarb
+    ~ Dried_Freshwater_Fillet
+    ~ Dried_Saltwater_Fillet
+    ~ Smoked_Giant_Steak
+    ~ Smoked_Fatty_Tbone
+    ~ Smoked_Gamey_Meat
+    ~ Smoked_Stringy_Meat
+    ~ Smoked_Soft_Meat
+    ~ Smoked_White_Meat
+    ~ Smoked_Freshwater_Fillet
+    ~ Smoked_Saltwater_Fillet
+    ~ Dried_Meat_Generic
+    ~ Smoked_Meat_Generic
+    ~ Smoked_Bacon
+    ~ Dried_Kiwifruit
+    ~ Food_Smoked_Garlic
+    ~ Dried_Banana
+    ~ Food_Dried_Fish_Chunks
+~ Crafting/D_RecipeSets.json: +1 -1 ~0
+    + Roaster
+    - T4_Smoker
+~ Deployables/D_DeployableSetup.json: +1 -1 ~1
+    + Roaster
+    - Smoker_T4
+    ~ Workshop_Dehumidifier
+~ Items/D_ItemsStatic.json: +1 -0 ~1
+    + Armour_Stand_T4
+    ~ Paints
+~ Items/D_ItemTemplate.json: +1 -0 ~0
+    + Armour_Stand_T4
++ table added:   Paintings/D_PaintColours.json
+~ Tags/D_TagQueries.json: +1 -0 ~0
+    + Is_Paintable
+~ Talents/D_Talents.json: +1 -0 ~37
+    + Armor_Stand_T4
+    ~ Carpentry_Bench
+    ~ Bed_Wood
+    ~ Wood_Table
+    ~ Wood_Sign_Small
+    ~ Interior_Wood_Crate_Small
+    ~ Interior_Wood_Crate_Medium
+    ~ Interior_Wood_Cupboard
+    ~ Wood_Chair
+    ~ Fish_Wall_Mount
+    ~ Carved_Wood_Set
+    ~ Decorations_DLC_1_Paintings
+    ~ Interior_Wood_Basic
+    ~ Interior_Wood_Advanced
+    ~ Interior_Wood_Trim
+    ~ Stone_Trim
+    ~ Carpentry_Building_Reroute
+    ~ Reinforced_Wood_Basic
+    ~ Reinforced_Wood_Advanced
+    ~ Armor_Stand
+    ~ Target_Dummy
+    ~ Fortification_Stone_Wall
+    ~ Fortification_Stone_Walkway
+    ~ Fortification_Stone_Gate
+    ~ Fortification_Stone_Spikes
+    ~ Fortification_Stone_Platform
+    ~ Ranch_Gate
+    ~ Ranch_Sign
+    ~ Weapon_Rack
+    ~ Barn_Door
+    ~ Farm_Railing
+    ~ Barbed_Wire
+    ~ Creature_Bear_Base
+    ~ Creature_Bear_HeavyPaws
+    ~ Creature_Bear_ConcussiveSwipe
+    ~ Creature_Bear_Gorge
+    ~ Creature_Bear_Bulwark
+    ~ Creature_Bear_PrimeTarget
+~ Tools/D_FirearmData.json: +1 -0 ~0
+    + Paint_Brush
+~ Traits/D_Actionable.json: +0 -0 ~1
+    ~ Nailgun
+~ Traits/D_Deployable.json: +1 -1 ~0
+    + Roaster
+    - Smoker_T4
+~ Traits/D_Interactable.json: +0 -0 ~1
+    ~ Dehumidifier
+~ Traits/D_Inventory.json: +1 -1 ~0
+    + Inventory_Roaster
+    - Inventory_Smoker_T4
+~ Traits/D_Itemable.json: +1 -1 ~1
+    + Item_Roaster
+    - Item_Smoker_T4
+    ~ Item_Fertility_Serum_Mammoth_Arctic
+~ Traits/D_Processing.json: +1 -1 ~0
+    + Roaster
+    - Smoker_T4

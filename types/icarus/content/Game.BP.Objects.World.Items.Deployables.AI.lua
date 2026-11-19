@@ -657,6 +657,7 @@
 ---@field OnSkinnedStateUpdated fun(self: BP_Mount_Chew_Corpse_C)
 
 ---@class BP_Mount_Horse_Standard_Corpse_C : BP_GOAP_Corpse_Mount_C
+---@field IcarusBeginPlay fun(self: BP_Mount_Horse_Standard_Corpse_C)
 ---@field IsSkeletonUpdated fun(self: BP_Mount_Horse_Standard_Corpse_C)
 ---@field OnSkinnedStateUpdated fun(self: BP_Mount_Horse_Standard_Corpse_C)
 ---@field UpdateCosmeticMaterials fun(self: BP_Mount_Horse_Standard_Corpse_C)
@@ -939,18 +940,21 @@
 
 ---@class BP_Tame_Cat_A_Corpse_C : BP_GOAP_Corpse_C
 ---@field GFur GFurComponent
+---@field IcarusBeginPlay fun(self: BP_Tame_Cat_A_Corpse_C)
 ---@field IsSkeletonUpdated fun(self: BP_Tame_Cat_A_Corpse_C)
 ---@field OnSkinnedStateUpdated fun(self: BP_Tame_Cat_A_Corpse_C)
 ---@field UpdateCosmeticMaterials fun(self: BP_Tame_Cat_A_Corpse_C)
 
 ---@class BP_Tame_Cat_B_Corpse_C : BP_GOAP_Corpse_C
 ---@field GFur GFurComponent
+---@field IcarusBeginPlay fun(self: BP_Tame_Cat_B_Corpse_C)
 ---@field IsSkeletonUpdated fun(self: BP_Tame_Cat_B_Corpse_C)
 ---@field OnSkinnedStateUpdated fun(self: BP_Tame_Cat_B_Corpse_C)
 ---@field UpdateCosmeticMaterials fun(self: BP_Tame_Cat_B_Corpse_C)
 
 ---@class BP_Tame_Cat_C_Corpse_C : BP_GOAP_Corpse_C
 ---@field GFur GFurComponent
+---@field IcarusBeginPlay fun(self: BP_Tame_Cat_C_Corpse_C)
 ---@field IsSkeletonUpdated fun(self: BP_Tame_Cat_C_Corpse_C)
 ---@field OnSkinnedStateUpdated fun(self: BP_Tame_Cat_C_Corpse_C)
 ---@field UpdateCosmeticMaterials fun(self: BP_Tame_Cat_C_Corpse_C)
@@ -958,10 +962,12 @@
 ---@class BP_Tame_Dog_A_Corpse_C : BP_GOAP_Corpse_C
 ---@field GFur GFurComponent
 ---@field SkinVariationStat StatsEnum
+---@field IcarusBeginPlay fun(self: BP_Tame_Dog_A_Corpse_C)
 ---@field OnSkinnedStateUpdated fun(self: BP_Tame_Dog_A_Corpse_C)
 ---@field UpdateCosmeticMaterials fun(self: BP_Tame_Dog_A_Corpse_C)
 
 ---@class BP_Tame_Dog_B_Corpse_C : BP_Tame_Dog_A_Corpse_C
+---@field IcarusBeginPlay fun(self: BP_Tame_Dog_B_Corpse_C)
 ---@field OnSkinnedStateUpdated fun(self: BP_Tame_Dog_B_Corpse_C)
 ---@field UpdateCosmeticMaterials fun(self: BP_Tame_Dog_B_Corpse_C)
 
@@ -975,6 +981,7 @@
 
 ---@class BP_Tame_Dog_D_Corpse_C : BP_GOAP_Corpse_C
 ---@field GFur GFurComponent
+---@field IcarusBeginPlay fun(self: BP_Tame_Dog_D_Corpse_C)
 ---@field IsSkeletonUpdated fun(self: BP_Tame_Dog_D_Corpse_C)
 ---@field OnSkinnedStateUpdated fun(self: BP_Tame_Dog_D_Corpse_C)
 ---@field UpdateCosmeticMaterials fun(self: BP_Tame_Dog_D_Corpse_C)
@@ -982,6 +989,7 @@
 
 ---@class BP_Tame_Dog_E_Corpse_C : BP_GOAP_Corpse_C
 ---@field GFur GFurComponent
+---@field IcarusBeginPlay fun(self: BP_Tame_Dog_E_Corpse_C)
 ---@field IsSkeletonUpdated fun(self: BP_Tame_Dog_E_Corpse_C)
 ---@field OnSkinnedStateUpdated fun(self: BP_Tame_Dog_E_Corpse_C)
 ---@field UpdateCosmeticMaterials fun(self: BP_Tame_Dog_E_Corpse_C)

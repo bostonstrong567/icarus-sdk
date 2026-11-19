@@ -1086,6 +1086,7 @@
 ---@field Proxy_ClaimSettlement fun(self: BP_NetworkProxyComponentSurvival_C, StarterActor: Actor?, SettlementName: string)
 ---@field Proxy_ClientDropshipReady fun(self: BP_NetworkProxyComponentSurvival_C, Dropship: IcarusRocket?)
 ---@field Proxy_MakeCreaturesGiveBirth fun(self: BP_NetworkProxyComponentSurvival_C)
+---@field Proxy_Paint fun(self: BP_NetworkProxyComponentSurvival_C, Paintable: PaintableComponent?, NewColour: PaintColoursRowHandle|{}, Actionable: BP_ActionableBehaviour_PaintBrush_C?)
 ---@field Proxy_SelectDynamicFactionMission fun(self: BP_NetworkProxyComponentSurvival_C, Mission: FactionMissionsRowHandle|{}, MissionProspect: ProspectListRowHandle|{})
 ---@field Proxy_SelectDynamicQuest fun(self: BP_NetworkProxyComponentSurvival_C, DynamicQuest: DynamicQuestsRowHandle|{}, Communicator: BP_Mission_Communication_T2_C?)
 ---@field Proxy_SelectDynamicQuestReward fun(self: BP_NetworkProxyComponentSurvival_C, QuestRewardRow: DynamicQuestRewardsRowHandle|{}, RewardPod: BP_Reward_Transport_Pod_Selection_C?)

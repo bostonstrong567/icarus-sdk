@@ -66,6 +66,7 @@ public:
     UFUNCTION(BlueprintCallable, Server, Reliable) void Proxy_ClaimSettlement(AActor* StarterActor, FString SettlementName);  // parameters 0x18
     UFUNCTION(BlueprintCallable, Server, Reliable) void Proxy_ClientDropshipReady(AIcarusRocket* Dropship);  // parameters 0x8
     UFUNCTION(BlueprintCallable, Server, Reliable) void Proxy_MakeCreaturesGiveBirth();
+    UFUNCTION(BlueprintCallable, Server) void Proxy_Paint(UPaintableComponent* Paintable, FPaintColoursRowHandle NewColour, UBP_ActionableBehaviour_PaintBrush_C* Actionable);  // parameters 0x28
     UFUNCTION(BlueprintCallable, Server, Reliable) void Proxy_SelectDynamicFactionMission(const FFactionMissionsRowHandle& Mission, const FProspectListRowHandle& MissionProspect);  // parameters 0x30
     UFUNCTION(BlueprintCallable, Server, Reliable) void Proxy_SelectDynamicQuest(FDynamicQuestsRowHandle DynamicQuest, ABP_Mission_Communication_T2_C* Communicator);  // parameters 0x20
     UFUNCTION(BlueprintCallable, Server, Reliable) void Proxy_SelectDynamicQuestReward(FDynamicQuestRewardsRowHandle QuestRewardRow, ABP_Reward_Transport_Pod_Selection_C* RewardPod);  // parameters 0x20

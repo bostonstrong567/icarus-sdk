@@ -310,6 +310,7 @@ DELEGATE() void OnNewQuestStarted(AQuest* InitialQuest);  // parameters 0x8
 DELEGATE() void OnOpeningEvent();
 DELEGATE() void OnOrchestrationEvent();
 DELEGATE() void OnOverallApplied(EOverallSetting Value);  // parameters 0x1
+DELEGATE() void OnPaintColourChanged(FPaintColoursRowHandle NewColour);  // parameters 0x18
 DELEGATE() void OnPauseGameinEscapeMenuApplied(bool Value);  // parameters 0x1
 DELEGATE() void OnPermissionChanged(bool bNewPermissionState);  // parameters 0x1
 DELEGATE() void OnPerspectiveUpdated();

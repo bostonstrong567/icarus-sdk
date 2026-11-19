@@ -213,6 +213,7 @@ public:
     UFUNCTION(BlueprintImplementableEvent) void Validate_OreDeposit_RowHandle(const FOreDepositRowHandle& RowHandle);  // parameters 0x18
     UFUNCTION(BlueprintImplementableEvent) void Validate_Outposts_RowHandle(const FOutpostsRowHandle& RowHandle);  // parameters 0x18
     UFUNCTION(BlueprintImplementableEvent) void Validate_Oxygen_RowHandle(const FOxygenRowHandle& RowHandle);  // parameters 0x18
+    UFUNCTION(BlueprintImplementableEvent) void Validate_PaintColours_RowHandle(const FPaintColoursRowHandle& RowHandle);  // parameters 0x18
     UFUNCTION(BlueprintImplementableEvent) void Validate_Paintings_RowHandle(const FPaintingsRowHandle& RowHandle);  // parameters 0x18
     UFUNCTION(BlueprintImplementableEvent) void Validate_PlayerAccoladeCategories_RowHandle(const FPlayerAccoladeCategoriesRowHandle& RowHandle);  // parameters 0x18
     UFUNCTION(BlueprintImplementableEvent) void Validate_PlayerFootstepAudioData_RowHandle(const FPlayerFootstepAudioDataRowHandle& RowHandle);  // parameters 0x18
@@ -402,18 +403,19 @@ public:
     //   Generate_NPCWeapon_RowHandle, Generate_NationalFlags_RowHandle
     //   Generate_OptionalResourceFlows_RowHandle, Generate_OrchestrationEvents_RowHandle
     //   Generate_OrchestrationStateFlags_RowHandle, Generate_OreDeposit_RowHandle
-    //   Generate_Outposts_RowHandle, Generate_Oxygen_RowHandle, Generate_Paintings_RowHandle
-    //   Generate_PlayerAccoladeCategories_RowHandle, Generate_PlayerFootstepAudioData_RowHandle
-    //   Generate_PlayerIdentity_RowHandle, Generate_PlayerTalentModifiers_RowHandle
-    //   Generate_PlayerTrackerCategories_RowHandle, Generate_PlayerTrackers_RowHandle
-    //   Generate_PrebuiltStructures_RowHandle, Generate_PreviewCameraSettings_RowHandle
-    //   Generate_Processing_RowHandle, Generate_ProcessorRecipes_RowHandle
-    //   Generate_ProjectileTypes_RowHandle, Generate_ProspectForecast_RowHandle
-    //   Generate_ProspectList_RowHandle, Generate_ProspectStats_RowHandle
-    //   Generate_QuestEnemyModifiers_RowHandle, Generate_QuestEvents_RowHandle
-    //   Generate_QuestQueries_RowHandle, Generate_QuestVocalisationModifiers_RowHandle
-    //   Generate_QuestWeatherModifiers_RowHandle, Generate_Quests_RowHandle, Generate_QuickMove_RowHandle
-    //   Generate_RCONCommand_RowHandle, Generate_RTXGIVolumes_RowHandle, Generate_RadialMenuData_RowHandle
+    //   Generate_Outposts_RowHandle, Generate_Oxygen_RowHandle, Generate_PaintColours_RowHandle
+    //   Generate_Paintings_RowHandle, Generate_PlayerAccoladeCategories_RowHandle
+    //   Generate_PlayerFootstepAudioData_RowHandle, Generate_PlayerIdentity_RowHandle
+    //   Generate_PlayerTalentModifiers_RowHandle, Generate_PlayerTrackerCategories_RowHandle
+    //   Generate_PlayerTrackers_RowHandle, Generate_PrebuiltStructures_RowHandle
+    //   Generate_PreviewCameraSettings_RowHandle, Generate_Processing_RowHandle
+    //   Generate_ProcessorRecipes_RowHandle, Generate_ProjectileTypes_RowHandle
+    //   Generate_ProspectForecast_RowHandle, Generate_ProspectList_RowHandle
+    //   Generate_ProspectStats_RowHandle, Generate_QuestEnemyModifiers_RowHandle
+    //   Generate_QuestEvents_RowHandle, Generate_QuestQueries_RowHandle
+    //   Generate_QuestVocalisationModifiers_RowHandle, Generate_QuestWeatherModifiers_RowHandle
+    //   Generate_Quests_RowHandle, Generate_QuickMove_RowHandle, Generate_RCONCommand_RowHandle
+    //   Generate_RTXGIVolumes_RowHandle, Generate_RadialMenuData_RowHandle
     //   Generate_RadialOptions_RowHandle, Generate_RangedWeaponData_RowHandle
     //   Generate_RecipeSets_RowHandle, Generate_RecoveryBeacons_RowHandle, Generate_RefinedOil_RowHandle
     //   Generate_RepGraphClassPolicies_RowHandle, Generate_RepGraphClassSettings_RowHandle

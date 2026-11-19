@@ -3,7 +3,7 @@
 -- "inside": one of its fields holds such a struct by value. A list of either cannot be made longer entry by
 -- entry from Lua, because the new entries are zeroed memory: write the whole list instead.
 -- Keyed by the struct's path as the game's files spell it: look a path up in lower case, on both sides.
--- Build a645df5622e54294acf73afbab280beb-1: 1452 structs, 1371 own and 81 inside.
+-- Build 29e1bf97e85941eb8b81f51fb3e4d8f7-1: 1454 structs, 1373 own and 81 inside.
 return {
   ["/Game/BP/Objects/World/Items/Deployables/Networks/BPS_FlowMeterData.BPS_FlowMeterData"] = "inside",
   ["/Game/BP/Objects/World/Items/Deployables/ProcessorPreviewData.ProcessorPreviewData"] = "inside",
@@ -1072,6 +1072,8 @@ return {
   ["/Script/Icarus.OutpostsEnum"] = "own",
   ["/Script/Icarus.OxygenData"] = "own",
   ["/Script/Icarus.OxygenEnum"] = "own",
+  ["/Script/Icarus.PaintColourData"] = "own",
+  ["/Script/Icarus.PaintColoursEnum"] = "own",
   ["/Script/Icarus.PaintingData"] = "own",
   ["/Script/Icarus.PaintingsEnum"] = "own",
   ["/Script/Icarus.PersistentBlockerRecord"] = "own",

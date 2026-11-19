@@ -4,7 +4,7 @@
 -- blueprint one. Keyed by the function's path as the game's files spell it. The running game may show a name
 -- in another letter case or with a space at its end, so whatever reads this looks a path up in lower case
 -- with spaces at the end dropped, on both sides.
--- Build a645df5622e54294acf73afbab280beb-1: 318 functions (170 native, 145 blueprint, 3 delegate signatures).
+-- Build 29e1bf97e85941eb8b81f51fb3e4d8f7-1: 318 functions (170 native, 145 blueprint, 3 delegate signatures).
 return {
   ["/Script/Icarus.TalentViewsLibrary:AddRowToTalentViewsTable"] = 7144,
   ["/Script/Icarus.TalentViewsLibrary:GetTalentViewsStruct"] = 7136,

@@ -341,6 +341,7 @@
 ---@field Validate_OreDeposit_RowHandle fun(self: DataTableValidationLibrary, RowHandle: OreDepositRowHandle|{})
 ---@field Validate_Outposts_RowHandle fun(self: DataTableValidationLibrary, RowHandle: OutpostsRowHandle|{})
 ---@field Validate_Oxygen_RowHandle fun(self: DataTableValidationLibrary, RowHandle: OxygenRowHandle|{})
+---@field Validate_PaintColours_RowHandle fun(self: DataTableValidationLibrary, RowHandle: PaintColoursRowHandle|{})
 ---@field Validate_Paintings_RowHandle fun(self: DataTableValidationLibrary, RowHandle: PaintingsRowHandle|{})
 ---@field Validate_PlayerAccoladeCategories_RowHandle fun(self: DataTableValidationLibrary, RowHandle: PlayerAccoladeCategoriesRowHandle|{})
 ---@field Validate_PlayerFootstepAudioData_RowHandle fun(self: DataTableValidationLibrary, RowHandle: PlayerFootstepAudioDataRowHandle|{})

@@ -1,0 +1,72 @@
+Old: the model of build a645df5622e54294acf73afbab280beb-1 written 2026-11-12 20:19
+New: the model of build 29e1bf97e85941eb8b81f51fb3e4d8f7-1 written 2026-11-19 21:13
+Classes: 4 added, 0 removed, 1 renamed, 13 changed
+Structs: 4 added, 0 removed, 0 renamed, 0 changed
+Enums: 0 added, 0 removed, 0 renamed, 0 changed
++ class /Game/BP/Behaviours/Actionable/BP_ActionableBehaviour_PaintBrush.BP_ActionableBehaviour_PaintBrush_C : BP_ActionableBehaviour_Radial_C
++ class /Script/Icarus.PaintColoursLibrary : RowLibrary
++ class /Script/Icarus.PaintColoursTable : IcarusDataTable
++ class /Script/Icarus.PaintableComponent : ActorComponent
+> class /Game/BP/Objects/World/Items/Deployables/Cooking/BP_Smoker_T4.BP_Smoker_T4_C -> /Game/BP/Objects/World/Items/Deployables/Cooking/BP_Roaster.BP_Roaster_C
+~ class /Game/ASS/DEP/DEP_Roaster_T4/SK_DEP_Roaster_T4_Skeleton_AnimBP.SK_DEP_Roaster_T4_Skeleton_AnimBP_C
+    + property AnimGraphNode_TransitionResult_2: Struct<AnimNode_TransitionResult>
+    + property AnimGraphNode_SequencePlayer_2: Struct<AnimNode_SequencePlayer>
+    + property AnimGraphNode_StateResult_2: Struct<AnimNode_StateResult>
+~ class /Game/BP/Objects/World/Items/Deployables/AI/BP_Mount_Horse_Standard_Corpse.BP_Mount_Horse_Standard_Corpse_C
+    + property UberGraphFrame: Struct<PointerToUberGraphFrame>
+    + function ExecuteUbergraph_BP_Mount_Horse_Standard_Corpse(EntryPoint: Int)
+    + function IcarusBeginPlay()
+~ class /Game/BP/Objects/World/Items/Deployables/AI/BP_Tame_Cat_A_Corpse.BP_Tame_Cat_A_Corpse_C
+    + property UberGraphFrame: Struct<PointerToUberGraphFrame>
+    + function ExecuteUbergraph_BP_Tame_Cat_A_Corpse(EntryPoint: Int)
+    + function IcarusBeginPlay()
+~ class /Game/BP/Objects/World/Items/Deployables/AI/BP_Tame_Cat_B_Corpse.BP_Tame_Cat_B_Corpse_C
+    + property UberGraphFrame: Struct<PointerToUberGraphFrame>
+    + function ExecuteUbergraph_BP_Tame_Cat_B_Corpse(EntryPoint: Int)
+    + function IcarusBeginPlay()
+~ class /Game/BP/Objects/World/Items/Deployables/AI/BP_Tame_Cat_C_Corpse.BP_Tame_Cat_C_Corpse_C
+    + property UberGraphFrame: Struct<PointerToUberGraphFrame>
+    + function ExecuteUbergraph_BP_Tame_Cat_C_Corpse(EntryPoint: Int)
+    + function IcarusBeginPlay()
+~ class /Game/BP/Objects/World/Items/Deployables/AI/BP_Tame_Dog_A_Corpse.BP_Tame_Dog_A_Corpse_C
+    + property UberGraphFrame: Struct<PointerToUberGraphFrame>
+    + function ExecuteUbergraph_BP_Tame_Dog_A_Corpse(EntryPoint: Int)
+    + function IcarusBeginPlay()
+~ class /Game/BP/Objects/World/Items/Deployables/AI/BP_Tame_Dog_B_Corpse.BP_Tame_Dog_B_Corpse_C
+    + property UberGraphFrame: Struct<PointerToUberGraphFrame>
+    + function ExecuteUbergraph_BP_Tame_Dog_B_Corpse(EntryPoint: Int)
+    + function IcarusBeginPlay()
+~ class /Game/BP/Objects/World/Items/Deployables/AI/BP_Tame_Dog_D_Corpse.BP_Tame_Dog_D_Corpse_C
+    + property UberGraphFrame: Struct<PointerToUberGraphFrame>
+    + function ExecuteUbergraph_BP_Tame_Dog_D_Corpse(EntryPoint: Int)
+    + function IcarusBeginPlay()
+~ class /Game/BP/Objects/World/Items/Deployables/AI/BP_Tame_Dog_E_Corpse.BP_Tame_Dog_E_Corpse_C
+    + property UberGraphFrame: Struct<PointerToUberGraphFrame>
+    + function ExecuteUbergraph_BP_Tame_Dog_E_Corpse(EntryPoint: Int)
+    + function IcarusBeginPlay()
+~ class /Game/BP/Objects/World/Items/Deployables/Cooking/BP_Roaster.BP_Roaster_C
+    - property SM_DEP_Roaster_T4: Object<StaticMeshComponent>
+    > function ExecuteUbergraph_BP_Smoker_T4 -> ExecuteUbergraph_BP_Roaster(EntryPoint: Int) (similar name)
+~ class /Game/BP/Objects/World/Items/Deployables/Dehumidifier/BP_Workshop_Dehumidifier.BP_Workshop_Dehumidifier_C
+    + property StaticMesh: Object<StaticMeshComponent>
+    + property BP_ProxyMeshComponent: Object<BP_ProxyMeshComponent_C>
+    + property Proxy_Fuel: Object<StaticMeshComponent>
+    - property Niagara2: Object<NiagaraComponent>
+    - property Niagara1: Object<NiagaraComponent>
+    - property Scene_Niagara: Object<SceneComponent>
+    - property PointLight7: Object<PointLightComponent>
+    - property PointLight6: Object<PointLightComponent>
+    - property PointLight5: Object<PointLightComponent>
+    - property PointLight4: Object<PointLightComponent>
+    - property PointLight3: Object<PointLightComponent>
+    - property PointLight2: Object<PointLightComponent>
+    - property PointLight1: Object<PointLightComponent>
+    - property Scene_Lights: Object<SceneComponent>
+~ class /Game/BP/Player/BP_NetworkProxyComponentSurvival.BP_NetworkProxyComponentSurvival_C
+    + function Proxy_Paint(Paintable: Object<PaintableComponent>, NewColour: Struct<PaintColoursRowHandle>, Actionable: Object<BP_ActionableBehaviour_PaintBrush_C>)
+~ class /Script/Icarus.DataTableValidationLibrary
+    + function Validate_PaintColours_RowHandle(RowHandle: Struct<PaintColoursRowHandle>)
++ struct /Script/Icarus.PaintColourData : IcarusTableRowBase
++ struct /Script/Icarus.PaintColoursEnum : RowEnum
++ struct /Script/Icarus.PaintColoursRowHandle : RowHandle
++ struct /Script/Icarus.PaintTarget

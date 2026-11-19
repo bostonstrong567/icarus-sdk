@@ -2361,6 +2361,7 @@ BP_ActionableBehaviour_Mission_Radio_C
 BP_ActionableBehaviour_Mound_Deploy_C
 BP_ActionableBehaviour_NightVision_C
 BP_ActionableBehaviour_OpenBag_C
+BP_ActionableBehaviour_PaintBrush_C
 BP_ActionableBehaviour_Pyromancy_Flame_C
 BP_ActionableBehaviour_Radial_C
 BP_ActionableBehaviour_RadiationTracker_C
@@ -5986,6 +5987,7 @@ BP_RiverAudioComponent_C
 BP_Roast_4_C
 BP_Roast_6_C
 BP_Roast_Base_C
+BP_Roaster_C
 BP_Roat_Corpse_C
 BP_Roat_Lava_Corpse_C
 BP_Roat_Swamp_Corpse_C
@@ -6328,7 +6330,6 @@ BP_SmallTree_PineSap_01_C
 BP_SmallTree_PineSap_02_C
 BP_SmallTree_PineSap_03_C
 BP_Smoker_T3_C
-BP_Smoker_T4_C
 BP_SnareTrap_C
 BP_Snare_Trap_Base_C
 BP_SnowLeopard_Alpha_Corpse_C
@@ -9174,6 +9175,9 @@ PRO_Story6_CaveDecoration_C
 Package
 PackageLoadoutCallbackProxyGen
 PackageMap
+PaintColoursLibrary
+PaintColoursTable
+PaintableComponent
 PaintingListItem
 PaintingRecorderComponent
 PaintingRecorderInterface
