@@ -4,7 +4,7 @@
 -- blueprint one. Keyed by the function's path as the game's files spell it. The running game may show a name
 -- in another letter case or with a space at its end, so whatever reads this looks a path up in lower case
 -- with spaces at the end dropped, on both sides.
--- Build 29e1bf97e85941eb8b81f51fb3e4d8f7-1: 318 functions (170 native, 145 blueprint, 3 delegate signatures).
+-- Build 663dc4d01d8e4a539f9d2f7ad2669798-1: 318 functions (170 native, 145 blueprint, 3 delegate signatures).
 return {
   ["/Script/Icarus.TalentViewsLibrary:AddRowToTalentViewsTable"] = 7144,
   ["/Script/Icarus.TalentViewsLibrary:GetTalentViewsStruct"] = 7136,
@@ -137,13 +137,13 @@ return {
   ["/Script/Icarus.ProspectListLibrary:GetProspectListStruct"] = 752,
   ["/Game/UI/Components/UMG_InventoryItem.UMG_InventoryItem_C:HasStackContextMenuItems"] = 746,
   ["/Script/Icarus.ItemAudioDataLibrary:AddRowToItemAudioDataTable"] = 744,
+  ["/Script/Icarus.AISetupLibrary:AddRowToAISetupTable"] = 736,
   ["/Script/Icarus.ItemAudioDataLibrary:GetItemAudioDataStruct"] = 736,
+  ["/Script/Icarus.AISetupLibrary:GetAISetupStruct"] = 728,
   ["/Game/UI/Windows/UMG_InWorld_FishTooltip.UMG_InWorld_FishTooltip_C:FindFishData"] = 720,
-  ["/Script/Icarus.AISetupLibrary:AddRowToAISetupTable"] = 720,
   ["/Script/Icarus.IcarusItemFactory:SpawnItemActor"] = 720,
   ["/Script/Icarus.ProspectSubsystem:GetActiveProspectData"] = 720,
   ["/Script/Icarus.SessionFunctionLibrary:CreateIcarusSessionFromSession"] = 720,
-  ["/Script/Icarus.AISetupLibrary:GetAISetupStruct"] = 712,
   ["/Script/Icarus.InventoryItemLibrary:GetRangedWeaponData"] = 712,
   ["/Game/BP/Player/BP_IcarusPlayerControllerSpace.BP_IcarusPlayerControllerSpace_C:ExecuteJoinProspect"] = 704,
   ["/Game/BP/Behaviours/Actionable/BP_ActionableBehaviour_DeployableBase.BP_ActionableBehaviour_DeployableBase_C:Server_ValidateAndDeploy"] = 700,

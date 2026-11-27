@@ -1693,18 +1693,23 @@
 ---@field ReceiveBeginPlay fun(self: BP_ActionableBehaviour_OpenBag_C)
 
 ---@class BP_ActionableBehaviour_PaintBrush_C : BP_ActionableBehaviour_Radial_C
+---@field ActionData ActionData
 ---@field AmmoSlotIndex integer
+---@field ColourUpdated GameDelegate
 ---@field HitTraceDistance number
 ---@field PlayerCharacter IcarusPlayerCharacter
 ---@field ReloadTimer TimerHandle
 ---@field SelectedColour PaintColoursRowHandle
 ---@field BP_ActionableBehaviour_PaintBrush_AutoGenFunc fun(self: BP_ActionableBehaviour_PaintBrush_C, Result: ViewTraceResult|{}): EViewTraceResultPriority
 ---@field ConsumePaint fun(self: BP_ActionableBehaviour_PaintBrush_C)
+---@field ["Get Context Icon"] fun(self: BP_ActionableBehaviour_PaintBrush_C, Colour: PaintColoursRowHandle|{}, ColourIcon: Texture2D?)
 ---@field GetContextMenuItems fun(self: BP_ActionableBehaviour_PaintBrush_C, MenuItems: ContextMenuItemData[])
 ---@field GetPaintableActor fun(self: BP_ActionableBehaviour_PaintBrush_C, HitActor: Actor?)
 ---@field HasPaint fun(self: BP_ActionableBehaviour_PaintBrush_C, bHasPaint: boolean)
 ---@field MenuItemSelected fun(self: BP_ActionableBehaviour_PaintBrush_C, ItemIdentifier: string, ItemPayload: integer)
 ---@field OnContextMenuSegmentHighlightChanged fun(self: BP_ActionableBehaviour_PaintBrush_C, Segment: UMG_ContextMenu_Radial_Item_C?)
+---@field OnLoaded_121643BC4D9720FBAD093196E9574ED5 fun(self: BP_ActionableBehaviour_PaintBrush_C, Loaded: Object?)
+---@field OnLoaded_C65642BF40494BA5636B56937DC7D9A7 fun(self: BP_ActionableBehaviour_PaintBrush_C, Loaded: Object?)
 ---@field OpenRadialMenu fun(self: BP_ActionableBehaviour_PaintBrush_C)
 ---@field PerformAction fun(self: BP_ActionableBehaviour_PaintBrush_C, InvokingActor: Actor?, OnActionType: EActionableEventType, ActionTrigger: EActionableTrigger)
 ---@field PlayAnimation fun(self: BP_ActionableBehaviour_PaintBrush_C, TargetPlayer: IcarusPlayerCharacter?)

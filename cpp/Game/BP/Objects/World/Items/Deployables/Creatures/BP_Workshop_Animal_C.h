@@ -20,6 +20,7 @@ public:
     UFUNCTION(BlueprintCallable, BlueprintImplementableEvent) void Deployable_Interact(AActor* Interactor);  // parameters 0x8
     UFUNCTION(BlueprintCallable) void DoSpawn(AActor* Instigator);  // parameters 0x8
     UFUNCTION() void ExecuteUbergraph_BP_Workshop_Animal(int32 EntryPoint);  // parameters 0x4
+    UFUNCTION(BlueprintCallable) void Find_AISetup(FAISetupRowHandle& AISetup);  // parameters 0x18, named "Find AISetup"
     UFUNCTION(BlueprintCallable) void GetTameDataForOwningNPC(TScriptInterface<ISpawnableAI> Target, FTamesRowHandle& RowHandle, bool& Success);  // parameters 0x29
     UFUNCTION(BlueprintAuthorityOnly, BlueprintImplementableEvent) void IcarusBeginPlay();
     UFUNCTION(BlueprintCallable, NetMulticast, Reliable) void Multicast_OpenCage();

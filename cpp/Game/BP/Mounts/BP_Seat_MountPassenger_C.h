@@ -33,7 +33,6 @@ public:
     UFUNCTION(BlueprintCallable) void InitialiseWithSaddleData(FSaddlesRowHandle SaddleData);  // parameters 0x18
     UFUNCTION(BlueprintCallable, BlueprintPure, BlueprintImplementableEvent) bool IsMountSeat() const;  // parameters 0x1
     UFUNCTION(BlueprintCallable) void OnLoaded_0A1A08C94E5806B269525BB7A9CD472A(UObject* Loaded);  // parameters 0x8
-    UFUNCTION(BlueprintCallable) void OnLoaded_6B2458764B42E85DEF0B7A881529A1C5(UObject* Loaded);  // parameters 0x8
     UFUNCTION(BlueprintCallable) void OnLoaded_DBF1A82B41191A0E4B63C1837703B884(TSubclassOf<UObject> Loaded);  // parameters 0x8
     UFUNCTION(BlueprintCallable) void OnMountDeath(UActorState* ActorState);  // parameters 0x8
     UFUNCTION(BlueprintCallable) void OnMountEndPlay(AActor* Actor, TEnumAsByte<EEndPlayReason> EndPlayReason);  // parameters 0x9

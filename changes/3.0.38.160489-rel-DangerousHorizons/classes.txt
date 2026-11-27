@@ -1,0 +1,33 @@
+Old: the model of build 29e1bf97e85941eb8b81f51fb3e4d8f7-1 written 2026-11-19 21:13
+New: the model of build 663dc4d01d8e4a539f9d2f7ad2669798-1 written 2026-11-27 00:04
+Classes: 3 added, 0 removed, 0 renamed, 7 changed
+Structs: 0 added, 0 removed, 0 renamed, 2 changed
+Enums: 0 added, 0 removed, 0 renamed, 0 changed
++ class /Game/BP/Behaviours/Interactable/BP_Interactable_Security_Door_Powered.BP_Interactable_Security_Door_Powered_C : BP_Interactable_Security_Door_C
++ class /Game/BP/Objects/World/Items/Deployables/Missions/BP_Animal_Tracker.BP_Animal_Tracker_C : BP_Rad_Radio_Tower_C
++ class /Game/UI/Windows/UMG_Align_Satellite_Animals.UMG_Align_Satellite_Animals_C : UMG_IcarusLinkedActorPanel_C
+~ class /Game/BP/Behaviours/Actionable/BP_ActionableBehaviour_PaintBrush.BP_ActionableBehaviour_PaintBrush_C
+    + property ColourUpdated: MulticastInlineDelegate<ColourUpdated__DelegateSignature>
+    + property ActionData: Struct<ActionData>
+    + function ColourUpdated__DelegateSignature(Colour: Struct<PaintColoursRowHandle>)
+    + function OnLoaded_C65642BF40494BA5636B56937DC7D9A7(Loaded: Object<Object>)
+    + function OnLoaded_121643BC4D9720FBAD093196E9574ED5(Loaded: Object<Object>)
+    + function Get Context Icon(Colour: Struct<PaintColoursRowHandle>, ColourIcon: SoftObject<Texture2D>)
+~ class /Game/BP/Mounts/BP_Seat_Mount.BP_Seat_Mount_C
+    - function OnLoaded_E21A5140499D5CD5824B7BB170FB2B13(Loaded: Object<Object>)
+~ class /Game/BP/Mounts/BP_Seat_MountPassenger.BP_Seat_MountPassenger_C
+    - function OnLoaded_6B2458764B42E85DEF0B7A881529A1C5(Loaded: Object<Object>)
+~ class /Game/BP/Objects/World/Items/Deployables/Creatures/BP_Workshop_Animal.BP_Workshop_Animal_C
+    + function Find AISetup(AISetup: Struct<AISetupRowHandle>)
+~ class /Game/BP/Objects/World/Items/WorldObjects/Missions/BP_LockedDoor.BP_LockedDoor_C
+    + property Final_X: Float
+    + property Initial_X: Float
+~ class /Script/Icarus.IcarusAIBlueprintFunctionLibrary
+    + function FindAISetupForWorkshopItem(WorkshopItem: Struct<ItemsStaticRowHandle>, AISetup: Struct<AISetupRowHandle>): Bool
+~ class /Script/Icarus.IcarusTameFunctionLibrary
+    + function ApplySaddleMaterialOverrides(MeshComponent: Object<SkeletalMeshComponent>, MaterialOverrides: Map<Int, SoftObject<MaterialInterface>>)
+~ struct /Script/Icarus.AISetup
+    + property WorkshopItems: Array<Struct<ItemsStaticRowHandle>>
+~ struct /Script/Icarus.SaddleData
+    + property SkeletalMeshMaterialOverrides: Map<Int, SoftObject<MaterialInterface>>
+    - property SkeletalMeshMaterialOverride: SoftObject<MaterialInterface>

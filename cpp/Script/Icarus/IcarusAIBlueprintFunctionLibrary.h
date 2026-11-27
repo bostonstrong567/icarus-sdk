@@ -10,6 +10,7 @@ public:
     UFUNCTION(BlueprintCallable) static void ConfigureSightPerceptionAutoDetectionRange(UAIPerceptionComponent* PerceptionComponent, float AutoSuccessRangeFromLastSeenLocation);  // parameters 0xC
     UFUNCTION(BlueprintCallable) static void ConfigureSightPerceptionSense(UAIPerceptionComponent* PerceptionComponent, float MaxAge, float SightRadius, float LoseSightRadius, float PeripheralVisionAngle, float AutoSuccessRangeFromLastSeenLocation, float PointOfViewBackwardOffset, float NearClippingRadius);  // parameters 0x24
     UFUNCTION(BlueprintCallable) static void CopyAIPerceptionEventsToTarget(AController* SourceController, AController* TargetController, TSubclassOf<UAISense> SenseOverride);  // parameters 0x18
+    UFUNCTION(BlueprintCallable, BlueprintPure) static bool FindAISetupForWorkshopItem(const FItemsStaticRowHandle& WorkshopItem, FAISetupRowHandle& AISetup);  // parameters 0x31
     UFUNCTION(BlueprintCallable) static FNavAgentProperties GetBestNavPropertiesForAgent(const FNavAgentProperties& InAgentProperties);  // parameters 0x60
     UFUNCTION(BlueprintCallable) static UObject* GetBestTargetableObject(UObject* TargetObject);  // parameters 0x10
     UFUNCTION(BlueprintCallable) static AActor* GetBestValidEnemyTarget(AIcarusNPCGOAPController* Controller);  // parameters 0x10

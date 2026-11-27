@@ -1,5 +1,5 @@
 // /Script/Icarus.IcarusFoodType
-// size 0x30, declared in Icarus/Source/Icarus/Inventory/ItemTypes/IcarusFoodType.h
+// size 0x30, declared in Icarus/Intermediate/Build/Win64/IcarusServer/Inc/Icarus/FoodTypesLibrary.generated.h
 
 USTRUCT()
 struct FIcarusFoodType : public FIcarusTableRowBase

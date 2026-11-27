@@ -875,6 +875,9 @@
 ---@field CanInteract fun(self: BP_Interactable_Security_Door_C, Instigator: Actor?, HitResult: HitResult|{}): boolean
 ---@field Interact fun(self: BP_Interactable_Security_Door_C, Instigator: Actor?, HitResult: HitResult|{})
 
+---@class BP_Interactable_Security_Door_Powered_C : BP_Interactable_Security_Door_C
+---@field CanInteract fun(self: BP_Interactable_Security_Door_Powered_C, Instigator: Actor?, HitResult: HitResult|{}): boolean
+
 ---@class BP_Interactable_SettlementBuilding_C : InteractableBehaviour
 ---@field Current_Player IcarusPlayerCharacter
 ---@field CanInteract fun(self: BP_Interactable_SettlementBuilding_C, Instigator: Actor?, HitResult: HitResult|{}): boolean

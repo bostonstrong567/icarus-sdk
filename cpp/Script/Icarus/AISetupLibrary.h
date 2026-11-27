@@ -6,12 +6,12 @@ UCLASS()
 class UAISetupLibrary : public URowLibrary
 {
 public:
-    UFUNCTION(BlueprintCallable) static void AddRowToAISetupTable(FName Name, FAISetup Data, FAISetupRowHandle& NewRow, bool bOverrideExistingRow);  // parameters 0x2C9
+    UFUNCTION(BlueprintCallable) static void AddRowToAISetupTable(FName Name, FAISetup Data, FAISetupRowHandle& NewRow, bool bOverrideExistingRow);  // parameters 0x2D9
     UFUNCTION(BlueprintCallable, BlueprintPure) static void BreakAISetupEnum(FAISetupEnum Enum, FName& Name, int32& Index);  // parameters 0x1C
     UFUNCTION(BlueprintCallable) static FAISetupRowHandle CastToAISetupRowHandle(FRowHandle RowHandle, EValid& Paths);  // parameters 0x34
     UFUNCTION(BlueprintCallable, BlueprintPure) static bool EqualEqual_EnumEnum(FAISetupEnum A, FAISetupEnum B);  // parameters 0x21
     UFUNCTION(BlueprintCallable, BlueprintPure) static bool EqualEqual_FAISetupRowHandleFAISetupRowHandle(FAISetupRowHandle RowHandleA, FAISetupRowHandle RowHandleB);  // parameters 0x31
-    UFUNCTION(BlueprintCallable) static void GetAISetupStruct(FAISetupRowHandle RowHandle, FAISetup& AISetup, EValid& Paths);  // parameters 0x2C1
+    UFUNCTION(BlueprintCallable) static void GetAISetupStruct(FAISetupRowHandle RowHandle, FAISetup& AISetup, EValid& Paths);  // parameters 0x2D1
     UFUNCTION() static FName IntToName(int32 IntValue);  // parameters 0xC
     UFUNCTION(BlueprintCallable, BlueprintPure) static FAISetupEnum IntToStruct(int32 IntValue);  // parameters 0x18
     UFUNCTION() static bool IsValidName(FName NameValue);  // parameters 0x9

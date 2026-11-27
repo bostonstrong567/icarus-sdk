@@ -50,7 +50,6 @@ public:
     UFUNCTION() void InpAxisEvt_MoveRight_K2Node_InputAxisEvent_3(float AxisValue);  // parameters 0x4
     UFUNCTION(BlueprintCallable, BlueprintPure, BlueprintImplementableEvent) bool IsMountSeat() const;  // parameters 0x1
     UFUNCTION(BlueprintCallable) void OnLoaded_B88D173A4964F83FEC477F8471D4FBA7(UObject* Loaded);  // parameters 0x8
-    UFUNCTION(BlueprintCallable) void OnLoaded_E21A5140499D5CD5824B7BB170FB2B13(UObject* Loaded);  // parameters 0x8
     UFUNCTION(BlueprintCallable) void OnLoaded_ED13DDE04EB6D4E6D144218EA985DD54(TSubclassOf<UObject> Loaded);  // parameters 0x8
     UFUNCTION(BlueprintCallable) void OnMountDeath(UActorState* ActorState);  // parameters 0x8
     UFUNCTION(BlueprintCallable) void OnMountEndPlay(AActor* Actor, TEnumAsByte<EEndPlayReason> EndPlayReason);  // parameters 0x9

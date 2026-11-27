@@ -6,6 +6,7 @@
 ---@field ConfigureSightPerceptionAutoDetectionRange fun(self: IcarusAIBlueprintFunctionLibrary, PerceptionComponent: AIPerceptionComponent?, AutoSuccessRangeFromLastSeenLocation: number)
 ---@field ConfigureSightPerceptionSense fun(self: IcarusAIBlueprintFunctionLibrary, PerceptionComponent: AIPerceptionComponent?, MaxAge: number, SightRadius: number, LoseSightRadius: number, PeripheralVisionAngle: number, AutoSuccessRangeFromLastSeenLocation: number, PointOfViewBackwardOffset: number, NearClippingRadius: number)
 ---@field CopyAIPerceptionEventsToTarget fun(self: IcarusAIBlueprintFunctionLibrary, SourceController: Controller?, TargetController: Controller?, SenseOverride: Class?)
+---@field FindAISetupForWorkshopItem fun(self: IcarusAIBlueprintFunctionLibrary, WorkshopItem: ItemsStaticRowHandle|{}, AISetup: AISetupRowHandle|{}): boolean
 ---@field GetBestNavPropertiesForAgent fun(self: IcarusAIBlueprintFunctionLibrary, InAgentProperties: NavAgentProperties|{}): NavAgentProperties
 ---@field GetBestTargetableObject fun(self: IcarusAIBlueprintFunctionLibrary, TargetObject: Object?): Object
 ---@field GetBestValidEnemyTarget fun(self: IcarusAIBlueprintFunctionLibrary, Controller: IcarusNPCGOAPController?): Actor
@@ -3131,6 +3132,7 @@
 
 ---@class IcarusTameFunctionLibrary : BlueprintFunctionLibrary
 ---@field AbortTamingCharacter fun(self: IcarusTameFunctionLibrary, Character: IcarusNPCCharacter?)
+---@field ApplySaddleMaterialOverrides fun(self: IcarusTameFunctionLibrary, MeshComponent: SkeletalMeshComponent?, MaterialOverrides: table<integer, MaterialInterface>)
 ---@field InitialiseTamableCharacter fun(self: IcarusTameFunctionLibrary, Character: IcarusNPCCharacter?, TameData: TamesRowHandle|{}, bStartFollowing: boolean): boolean
 ---@field IsCharacterBeingTamed fun(self: IcarusTameFunctionLibrary, Character: IcarusNPCCharacter?): boolean
 

@@ -9,6 +9,8 @@
 ---@field OnDeviceTurnedOn fun(self: BP_Aerosol_Emitter_C)
 ---@field OnRep_Active fun(self: BP_Aerosol_Emitter_C)
 
+---@class BP_Animal_Tracker_C : BP_Rad_Radio_Tower_C
+
 ---@class BP_ApeOutpostCage2_C : BP_ApeOutpostCage_C
 ---@field AudioContext AudioContextComponent
 ---@field BP_AudioOcclusionComponent BP_AudioOcclusionComponent_C

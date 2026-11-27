@@ -227,6 +227,55 @@
 ---@field UMG_CloseButton_2 UMG_CloseButton_2_C
 ---@field WidgetSwitcher_179 WidgetSwitcher
 
+---@class UMG_Align_Satellite_Animals_C : UMG_IcarusLinkedActorPanel_C
+---@field AcceptableDistance integer
+---@field Arrow Image
+---@field Center Image
+---@field Circle Image
+---@field ColonistHasReachedTarget boolean
+---@field Colonist_Degrees integer
+---@field Colonist_Speed number
+---@field Colonist_Target integer
+---@field Completed boolean
+---@field HB_Time HorizontalBox
+---@field ["In Delta Time"] number
+---@field InputLeft boolean
+---@field InputRight boolean
+---@field Left UMG_BasicButton_2_C
+---@field Line1 Image
+---@field Line2 Image
+---@field MiniGameEndTime DateTime
+---@field MiniGameStartTime DateTime
+---@field MinigameAudio FMODEventInstance
+---@field OuterCircle Image
+---@field Player_Degrees integer
+---@field Player_Remainder number
+---@field Player_Speed number
+---@field Progress TextBlock
+---@field Progress_Speed number
+---@field Progress_Temp number
+---@field Progress_Value integer
+---@field Right UMG_BasicButton_2_C
+---@field StatusText TextBlock
+---@field Target CanvasPanel
+---@field TempValue number
+---@field Text_TimeDisplay TextBlock
+---@field TrackCone Image
+---@field UMG_CloseButton_2 UMG_CloseButton_2_C
+---@field UMG_ScaleableFrame_104 UMG_ScaleableFrame_C
+---@field ColonistReachedLocation fun(self: UMG_Align_Satellite_Animals_C)
+---@field Construct fun(self: UMG_Align_Satellite_Animals_C)
+---@field Destruct fun(self: UMG_Align_Satellite_Animals_C)
+---@field GetArcadeMachineScore fun(self: UMG_Align_Satellite_Animals_C): ArcadeMachineScore
+---@field OnInitialized fun(self: UMG_Align_Satellite_Animals_C)
+---@field OnKeyDown fun(self: UMG_Align_Satellite_Animals_C, MyGeometry: Geometry|{}, InKeyEvent: KeyEvent|{}): EventReply
+---@field OnKeyUp fun(self: UMG_Align_Satellite_Animals_C, MyGeometry: Geometry|{}, InKeyEvent: KeyEvent|{}): EventReply
+---@field OnMiniGameCompleted fun(self: UMG_Align_Satellite_Animals_C)
+---@field SetDegrees fun(self: UMG_Align_Satellite_Animals_C, NewDegrees: integer)
+---@field SubmitArcadeMachineScore fun(self: UMG_Align_Satellite_Animals_C, InputPin: BP_Colony_Arcade_Machine_C?)
+---@field Tick fun(self: UMG_Align_Satellite_Animals_C, MyGeometry: Geometry|{}, InDeltaTime: number)
+---@field UpdateArcadeMachineTime fun(self: UMG_Align_Satellite_Animals_C)
+
 ---@class UMG_Align_Satellite_Arcade_C : UMG_IcarusLinkedActorPanel_C
 ---@field AcceptableDistance integer
 ---@field Arrow Image

@@ -1190,6 +1190,8 @@
 ---@class BP_LockedDoor_C : BP_WorldObject_C
 ---@field BP_IcarusPointLight BP_IcarusPointLight_C
 ---@field BP_UIProjectionLocation BP_UIProjectionLocation_C
+---@field Final_X number
+---@field Initial_X number
 ---@field SM_Mission_Door_Lever StaticMeshComponent
 ---@field StaticMesh StaticMeshComponent
 ---@field bCanInteract boolean

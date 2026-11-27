@@ -300,6 +300,7 @@
 ---@field Relationships AIRelationshipsRowHandle
 ---@field Trophy ItemRewardsRowHandle
 ---@field ValidBaitTagQuery GameplayTagQuery
+---@field WorkshopItems ItemsStaticRowHandle[]
 ---@field bNotifySelfType boolean
 ---@field bStartWithSurvivalTickDisabled boolean
 ---@field bUseSurvivalCharacterState boolean
@@ -307,12 +308,12 @@
 ---@class AISetupEnum : RowEnum
 
 ---@class AISetupLibrary : RowLibrary
----@field AddRowToAISetupTable fun(self: AISetupLibrary, Name: string, Data: AISetup|{}, NewRow: AISetupRowHandle|{}, bOverrideExistingRow: boolean) Do not call from Lua: it needs 720 bytes and the call buffer holds 512.
+---@field AddRowToAISetupTable fun(self: AISetupLibrary, Name: string, Data: AISetup|{}, NewRow: AISetupRowHandle|{}, bOverrideExistingRow: boolean) Do not call from Lua: it needs 736 bytes and the call buffer holds 512.
 ---@field BreakAISetupEnum fun(self: AISetupLibrary, Enum: AISetupEnum|{}, Name: string, Index: integer)
 ---@field CastToAISetupRowHandle fun(self: AISetupLibrary, RowHandle: RowHandle|{}, Paths: EValid): AISetupRowHandle
 ---@field EqualEqual_EnumEnum fun(self: AISetupLibrary, A: AISetupEnum|{}, B: AISetupEnum|{}): boolean
 ---@field EqualEqual_FAISetupRowHandleFAISetupRowHandle fun(self: AISetupLibrary, RowHandleA: AISetupRowHandle|{}, RowHandleB: AISetupRowHandle|{}): boolean
----@field GetAISetupStruct fun(self: AISetupLibrary, RowHandle: AISetupRowHandle|{}, AISetup: AISetup|{}, Paths: EValid) Do not call from Lua: it needs 712 bytes and the call buffer holds 512.
+---@field GetAISetupStruct fun(self: AISetupLibrary, RowHandle: AISetupRowHandle|{}, AISetup: AISetup|{}, Paths: EValid) Do not call from Lua: it needs 728 bytes and the call buffer holds 512.
 ---@field IntToName fun(self: AISetupLibrary, IntValue: integer): string
 ---@field IntToStruct fun(self: AISetupLibrary, IntValue: integer): AISetupEnum
 ---@field IsValidName fun(self: AISetupLibrary, NameValue: string): boolean

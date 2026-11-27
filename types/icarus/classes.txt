@@ -2474,6 +2474,7 @@ BP_Animal_Bed_Wolf_C
 BP_Animal_Bed_Zebra_C
 BP_Animal_Bench_C
 BP_Animal_Nesting_Bed_C
+BP_Animal_Tracker_C
 BP_Animal_Trap_Base_C
 BP_Animal_Trap_Medium_C
 BP_Animal_Trap_Small_C
@@ -4757,6 +4758,7 @@ BP_Interactable_Remove_Plant_C
 BP_Interactable_Revive_Grave_C
 BP_Interactable_Salvage_C
 BP_Interactable_Security_Door_C
+BP_Interactable_Security_Door_Powered_C
 BP_Interactable_SettlementBuilding_C
 BP_Interactable_SettlementHub_C
 BP_Interactable_SettlementHub_Inventory_C
@@ -10272,6 +10274,7 @@ UMG_AccoladeScreen_C
 UMG_AccoladeTaskItem_C
 UMG_AccoladeTooltip_C
 UMG_Accolades_C
+UMG_Align_Satellite_Animals_C
 UMG_Align_Satellite_Arcade_C
 UMG_Align_Satellite_C
 UMG_AlterationBench_C

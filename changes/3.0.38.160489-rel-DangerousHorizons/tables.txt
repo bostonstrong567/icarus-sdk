@@ -1,0 +1,306 @@
+~ AI/D_AISetup.json: +0 -0 ~25
+    ~ Juvenile_Bear_Cub
+    ~ Chicken
+    ~ Sheep
+    ~ Kiwi
+    ~ Mount_Horse_Standard_A1
+    ~ Mount_Horse_Standard_A2
+    ~ Mount_Horse_Standard_A3
+    ~ Tame_Dog_A1
+    ~ Tame_Dog_A2
+    ~ Tame_Dog_B1
+    ~ Tame_Dog_B2
+    ~ Tame_Cat_A1
+    ~ Tame_Cat_A2
+    ~ Tame_Cat_A3
+    ~ Tame_Dog_C1
+    ~ Tame_Dog_D1
+    ~ Tame_Dog_D2
+    ~ Calf
+    ~ Chick
+    ~ Lamb
+    ~ Tame_Cat_B1
+    ~ Tame_Cat_C1
+    ~ Tame_Dog_C2
+    ~ Tame_Dog_E
+    ~ Piglet
+~ AI/D_Saddles.json: +0 -0 ~28
+    ~ Saddle_Moa_Arctic
+    ~ Saddle_Buffalo_Arctic
+    ~ Saddle_Horse_Arctic
+    ~ Saddle_Tusker_Arctic
+    ~ Saddle_Zebra_Arctic
+    ~ Saddle_Wooly_Zebra_Arctic
+    ~ Saddle_Standard_Horse_Arctic
+    ~ Saddle_MoaArctic_Arctic
+    ~ Saddle_Moa_Basic_Desert
+    ~ Saddle_Buffalo_Basic_Desert
+    ~ Saddle_Horse_Basic_Desert
+    ~ Saddle_Tusker_Basic_Desert
+    ~ Saddle_Zebra_Basic_Desert
+    ~ Saddle_Wooly_Zebra_Basic_Desert
+    ~ Saddle_Standard_Horse_Basic_Desert
+    ~ Saddle_MoaArctic_Basic_Desert
+    ~ Saddle_Moa_ArcticSurvival
+    ~ Saddle_Buffalo_ArcticSurvival
+    ~ Saddle_Horse_ArcticSurvival
+    ~ Saddle_Tusker_ArcticSurvival
+    ~ Saddle_Zebra_ArcticSurvival
+    ~ Saddle_Wooly_Zebra_ArcticSurvival
+    ~ Saddle_Standard_Horse_ArcticSurvival
+    ~ Saddle_MoaArctic_ArcticSurvival
+    ~ Saddle_Raptor_Arctic
+    ~ Saddle_Raptor_Basic_Desert
+    ~ Saddle_Slinker_Basic_Desert
+    ~ Saddle_Slinkerr_Arctic
+~ Alterations/D_Alterations.json: +1 -0 ~0
+    + Fish_Paste_Lure
+~ Animation/D_ItemAttachment.json: +1 -0 ~0
+    + Paint_Brush
+~ Audio/D_AIAudioData.json: +0 -0 ~2
+    ~ Elegant_Horse
+    ~ Jungle_Monkey
+~ Audio/D_Vocalisations.json: +5 -0 ~0
+    + ElegantHorseFlinch
+    + ElegantHorseDeath
+    + JungleMonkeyAggro
+    + JungleMonkeyFlinch
+    + JungleMonkeyDeath
+~ Building/D_BuildingStability.json: +2 -0 ~0
+    + Heavy_Glass
+    + Chainlink
+~ Deployables/D_DeployableSetup.json: +1 -0 ~1
+    + Mission_Animal_Tracker
+    ~ Prop_Dropship
+~ Development/D_FeatureLevels.json: +0 -0 ~1
+    ~ PenPals
+~ Dialogue/D_Dialogue.json: +4 -0 ~0
+    + NPC_PetTraderGreetings
+    + NPC_PetTrader_TradingInteraction
+    + NPC_PetTrader_Thanks
+    + NPC_PetTrader_Farewell
+~ Dialogue/D_DialogueSpeaker.json: +1 -0 ~0
+    + TraderMills
+~ Interactions/D_Interactions.json: +1 -0 ~0
+    + Interact_SecurityDoor_Powered
+~ Inventory/D_InventoryInfo.json: +1 -0 ~0
+    + Mount_Accessory
+~ Items/D_ItemsStatic.json: +1 -2 ~1
+    + Workshop_Dehumidifier
+    - Fish_Roll
+    - Chilled_Fish_Platter
+    ~ Armour_Stand_T4
+~ Items/D_ItemTemplate.json: +1 -2 ~0
+    + Workshop_Dehumidifier
+    - Fish_Roll
+    - Chilled_Fish_Platter
+~ Items/Types/D_BuildingTypes.json: +2 -0 ~0
+    + Chainlink
+    + HeavyGlass
+~ Localization/D_Languages.json: +0 -0 ~6
+    ~ es-419
+    ~ pt-BR
+    ~ zh-Hans
+    ~ zh-Hant
+    ~ ja-JP
+    ~ ko-KR
+~ Prebuilt/D_PrebuiltStructures.json: +1 -0 ~0
+    + NPC_WILDLIFE
+~ Prospects/D_ProspectList.json: +1 -0 ~0
+    + OLY_SQ_Wildlife
+~ Quests/D_QuestQueries.json: +3 -0 ~0
+    + SQ_NPC_RANCHER_CAGE
+    + SQ_NPC_RANCHER_DOOR
+    + SQ_NPC_RANCHER_STUCK
+~ Stats/D_Stats.json: +0 -0 ~1
+    ~ BaseMovementSpeedWhilePullingCart_+%
+~ Tags/D_TagQueries.json: +2 -0 ~0
+    + Building_Chainlink
+    + Building_HeavyGlass
+~ Talents/D_Talents.json: +1 -0 ~136
+    + Workshop_Hydrazine_Dehumidifer
+    ~ Carpentry_Bench
+    ~ Leather_Chest_Armor
+    ~ Fur_Chest_Armor
+    ~ Bed_Wood
+    ~ Wood_Table
+    ~ Wood_Sign_Small
+    ~ Ghillie_Chest
+    ~ Wood_Hedgehog_Medium
+    ~ Armor_Bench
+    ~ Masonry_Bench
+    ~ Interior_Wood_Crate_Small
+    ~ Interior_Wood_Crate_Medium
+    ~ Interior_Wood_Cupboard
+    ~ Wood_Chair
+    ~ Basic_Backpack
+    ~ Rustic_Decoration_Bench
+    ~ Animal_Bed
+    ~ Water_Trough
+    ~ Saddle_Standard_Bag
+    ~ Food_Trough
+    ~ Saddle_Standard
+    ~ Fortification_Wood_Wall
+    ~ Fortification_Wood_Gate
+    ~ Fortification_Wood_Walkway
+    ~ Fortification_Wood_Spikes
+    ~ Wood_Cart
+    ~ Fish_Wall_Mount
+    ~ Stone_Statue_Set
+    ~ Carved_Wood_Set
+    ~ Decorations_DLC_1_Geodes
+    ~ SpawnBlocker_T2
+    ~ Decorations_DLC_1_Paintings
+    ~ Heavy_Obsidian_Chest
+    ~ Basic_Rug_Set
+    ~ Masonry_Bench_T3
+    ~ Interior_Wood_Basic
+    ~ Interior_Wood_Advanced
+    ~ Interior_Wood_Trim
+    ~ Stone_Basic
+    ~ Stone_Advanced
+    ~ Stone_Trim
+    ~ Scoria_Basic
+    ~ Scoria_Advanced
+    ~ Concrete_Basic
+    ~ Concrete_Advanced
+    ~ Concrete_Trim
+    ~ Iron_Basic
+    ~ Iron_Advanced
+    ~ Iron_Trim
+    ~ Scoria_Brick_Basic
+    ~ Scoria_Brick_Advanced
+    ~ Clay_Brick_Basic
+    ~ Clay_Brick_Advanced
+    ~ Clay_Brick_Trim
+    ~ Building_Reroute
+    ~ Masonry_Reroute
+    ~ Carpentry_Building_Reroute
+    ~ Brownbear_Chest_Armor
+    ~ Industrial_Decorations
+    ~ Brutalist_Decorations
+    ~ Gold_Decorations
+    ~ Fur_Curtain
+    ~ Limestone_Basic
+    ~ Limestone_Advanced
+    ~ Beehive
+    ~ Beehive_Expansion_1
+    ~ Beehive_Breeder
+    ~ Beehive_Extractor
+    ~ Beehive_Expansion_2
+    ~ Reinforced_Wood_Basic
+    ~ Reinforced_Wood_Advanced
+    ~ Supporter_Stationeers
+    ~ Homestead_Decorations
+    ~ CreatureComforts
+    ~ Stone_Diagonal
+    ~ Scoria_Diagonal
+    ~ Food_Trough_Large
+    ~ Water_Trough_Large
+    ~ Food_Trough_T4
+    ~ Water_Trough_T4
+    ~ Chicken_Coop
+    ~ Animal_Bench
+    ~ Snare_Trap
+    ~ Hitching_Post
+    ~ Re_route_Creature_Comforts
+    ~ Farming_Carts
+    ~ AnimalFeedPack
+    ~ Steel_Roof
+    ~ Medicine_Bag
+    ~ Stone_Brick_Basic
+    ~ Stone_Brick_Advanced
+    ~ Seed_Pouch_T2
+    ~ Sandworm_Buildings
+    ~ Black_Wolf_Armor_Set
+    ~ Reinforced_Glass_Basic
+    ~ Saddle_Desert
+    ~ Saddle_Arctic
+    ~ Farming_Cart_Attachments
+    ~ Ape_ResearchEquipment
+    ~ Scorpion_Trap
+    ~ Scorpion_Hedgehog
+    ~ Stone_Sign_Small
+    ~ Armor_Stand
+    ~ Pouch_General
+    ~ Alien_Decorations
+    ~ Sandworm_Buildings_2
+    ~ Target_Dummy
+    ~ Caveworm_ArmorSet
+    ~ Saddle_Arctic_Survival
+    ~ Glass_Diagonal
+    ~ Concrete_Diagonal
+    ~ Scoria_Brick_Diagonal
+    ~ Clay_Brick_Diagonal
+    ~ Stone_Brick_Diagonal
+    ~ National_Flags
+    ~ Fortification_Stone_Wall
+    ~ Fortification_Stone_Walkway
+    ~ Fortification_Stone_Gate
+    ~ Fortification_Stone_Spikes
+    ~ Fortification_Stone_Platform
+    ~ Saddle_Raptor
+    ~ Saddle_Mammoth
+    ~ Fertility_Serum
+    ~ Homestead_Spawn_Blocker
+    ~ Metal_Grate_Floor
+    ~ Metal_Grate_Stair
+    ~ Animal_Bed_Nesting
+    ~ Flower_Set
+    ~ Flower_Pot_Set
+    ~ Ranch_Gate
+    ~ Ranch_Sign
+    ~ Weapon_Rack
+    ~ Barn_Door
+    ~ Farm_Railing
+    ~ Barbed_Wire
+    ~ Limestone_Diagonal
+~ Traits/D_Actionable.json: +0 -0 ~1
+    ~ Nailgun
+~ Traits/D_Ballistic.json: +0 -0 ~1
+    ~ PlantMinion_Spore_Spores
+~ Traits/D_Deployable.json: +1 -0 ~0
+    + Mission_Animal_Tracker
+~ Traits/D_Energy.json: +1 -0 ~0
+    + Mission_Keypad
+~ Traits/D_Focusable.json: +1 -0 ~0
+    + Focusable_1H_Paint_Brush
+~ Traits/D_Highlightable.json: +2 -0 ~0
+    + NPC_Rancher_Trader
+    + Door_Wildlife_Cage
+~ Traits/D_Interactable.json: +3 -0 ~1
+    + SecurityDoor_Powered
+    + Deployable_ArmourStand_T4
+    + Animal_Tracker
+    ~ Deployable_ArmourStand
+~ Traits/D_Inventory.json: +2 -0 ~0
+    + Fish_Pond
+    + Fish_Pond_Large
+~ Traits/D_Itemable.json: +4 -0 ~5
+    + Item_Mission_Cub_Cage
+    + Item_Mission_Cub_Cage_Teddy
+    + Item_Mission_Cub_Cage_Pickles
+    + Item_Mission_Animal_Tracker
+    ~ Item_Roaster
+    ~ Item_Plant_Boss_Vine
+    ~ Item_Plant_Boss_Flower
+    ~ Item_Workshop_Dehumidifier
+    ~ Item_NPC_Rancher
+~ Traits/D_Meshable.json: +1 -0 ~0
+    + Mesh_Mission_Cub_Cage
+~ Traits/D_Resource.json: +3 -0 ~0
+    + Mission_Keypad
+    + Fish_Pond
+    + Fish_Pond_Large
+~ Traits/D_Water.json: +2 -0 ~0
+    + Fish_Pond
+    + Fish_Pond_Large
+~ UI/D_MapIcons.json: +4 -0 ~0
+    + NPC_Rancher
+    + WILDLIFE_BEAR_A
+    + WILDLIFE_BEAR_B
+    + WILDLIFE_BEAR_C
+~ UI/D_RecoveryBeacons.json: +3 -0 ~0
+    + WILDLIFE_BEAR_A
+    + WILDLIFE_BEAR_B
+    + WILDLIFE_BEAR_C

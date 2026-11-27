@@ -6,12 +6,12 @@ UCLASS()
 class USaddlesLibrary : public URowLibrary
 {
 public:
-    UFUNCTION(BlueprintCallable) static void AddRowToSaddlesTable(FName Name, FSaddleData Data, FSaddlesRowHandle& NewRow, bool bOverrideExistingRow);  // parameters 0x171
+    UFUNCTION(BlueprintCallable) static void AddRowToSaddlesTable(FName Name, FSaddleData Data, FSaddlesRowHandle& NewRow, bool bOverrideExistingRow);  // parameters 0x199
     UFUNCTION(BlueprintCallable, BlueprintPure) static void BreakSaddlesEnum(FSaddlesEnum Enum, FName& Name, int32& Index);  // parameters 0x1C
     UFUNCTION(BlueprintCallable) static FSaddlesRowHandle CastToSaddlesRowHandle(FRowHandle RowHandle, EValid& Paths);  // parameters 0x34
     UFUNCTION(BlueprintCallable, BlueprintPure) static bool EqualEqual_EnumEnum(FSaddlesEnum A, FSaddlesEnum B);  // parameters 0x21
     UFUNCTION(BlueprintCallable, BlueprintPure) static bool EqualEqual_FSaddlesRowHandleFSaddlesRowHandle(FSaddlesRowHandle RowHandleA, FSaddlesRowHandle RowHandleB);  // parameters 0x31
-    UFUNCTION(BlueprintCallable) static void GetSaddlesStruct(FSaddlesRowHandle RowHandle, FSaddleData& Saddles, EValid& Paths);  // parameters 0x169
+    UFUNCTION(BlueprintCallable) static void GetSaddlesStruct(FSaddlesRowHandle RowHandle, FSaddleData& Saddles, EValid& Paths);  // parameters 0x191
     UFUNCTION() static FName IntToName(int32 IntValue);  // parameters 0xC
     UFUNCTION(BlueprintCallable, BlueprintPure) static FSaddlesEnum IntToStruct(int32 IntValue);  // parameters 0x18
     UFUNCTION() static bool IsValidName(FName NameValue);  // parameters 0x9

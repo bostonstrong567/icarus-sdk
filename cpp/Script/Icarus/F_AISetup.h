@@ -1,5 +1,5 @@
 // /Script/Icarus.AISetup
-// size 0x2A8, declared in Icarus/Source/Icarus/AI/AISetup.h
+// size 0x2B8, declared in Icarus/Source/Icarus/AI/AISetup.h
 
 USTRUCT()
 struct FAISetup : public FIcarusTableRowBase
@@ -33,4 +33,5 @@ public:
     UPROPERTY(EditAnywhere, BlueprintReadWrite) TArray<FCriticalHitLocation> BlacklistBones;  // 0x0280, size 0x10
     UPROPERTY(EditAnywhere, BlueprintReadWrite) int32 PercentChanceToSpawn;  // 0x0290, size 0x4
     UPROPERTY(EditAnywhere, BlueprintReadWrite) TArray<FAISetupRowHandle> AdditionalAIToSpawn;  // 0x0298, size 0x10
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) TArray<FItemsStaticRowHandle> WorkshopItems;  // 0x02A8, size 0x10
 };

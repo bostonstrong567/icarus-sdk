@@ -1,6 +1,6 @@
 // /Game/BP/Objects/World/Items/WorldObjects/Missions/BP_LockedDoor.BP_LockedDoor_C
 // Derives from: ABP_WorldObject_C > AIcarusActor > AActor > UObject
-// size 0x351, a blueprint class, blueprint
+// size 0x35C, a blueprint class, blueprint
 
 UCLASS(Config=Engine)
 class ABP_LockedDoor_C : public ABP_WorldObject_C, public IBPI_GenericAction_C
@@ -14,6 +14,8 @@ public:
     UPROPERTY(EditAnywhere, Replicated, ReplicatedUsing, SaveGame, BlueprintReadWrite) bool bIsOpen;  // 0x0348, size 0x1
     UPROPERTY(EditAnywhere, BlueprintReadWrite) float time;  // 0x034C, size 0x4
     UPROPERTY(EditAnywhere, Replicated, SaveGame, BlueprintReadWrite) bool bCanInteract;  // 0x0350, size 0x1
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) float Final_X;  // 0x0354, size 0x4
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) float Initial_X;  // 0x0358, size 0x4
 
     UFUNCTION() void ExecuteUbergraph_BP_LockedDoor(int32 EntryPoint);  // parameters 0x4
     UFUNCTION(BlueprintCallable) void ForceState();

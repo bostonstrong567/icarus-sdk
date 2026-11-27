@@ -1,5 +1,5 @@
 // /Script/IcarusGenerated.ResSettleProspect
-// size 0xA8, declared in Icarus/Intermediate/Build/Win64/IcarusServer/Inc/OnlineSubsystemIcarus/SettleProspectCallbackProxyGen.generated.h
+// size 0xA8, declared in Icarus/Source/IcarusGenerated/Public/Struct/ResSettleProspect.h
 
 USTRUCT()
 struct FResSettleProspect

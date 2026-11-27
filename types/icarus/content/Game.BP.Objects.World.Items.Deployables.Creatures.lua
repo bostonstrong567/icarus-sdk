@@ -63,6 +63,7 @@
 ---@field SkinIndex integer
 ---@field Deployable_Interact fun(self: BP_Workshop_Animal_C, Interactor: Actor?)
 ---@field DoSpawn fun(self: BP_Workshop_Animal_C, Instigator: Actor?)
+---@field ["Find AISetup"] fun(self: BP_Workshop_Animal_C, AISetup: AISetupRowHandle|{})
 ---@field GetTameDataForOwningNPC fun(self: BP_Workshop_Animal_C, Target: SpawnableAI?, RowHandle: TamesRowHandle|{}, Success: boolean)
 ---@field IcarusBeginPlay fun(self: BP_Workshop_Animal_C)
 ---@field Multicast_OpenCage fun(self: BP_Workshop_Animal_C)

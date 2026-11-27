@@ -13,7 +13,7 @@
 ---@field SaddleBlueprint Class
 ---@field SaddleTag GameplayTag
 ---@field SkeletalMesh SkeletalMesh
----@field SkeletalMeshMaterialOverride MaterialInterface
+---@field SkeletalMeshMaterialOverrides table<integer, MaterialInterface>
 ---@field SupportedMount MountsRowHandle[]
 
 ---@class SaddlesEnum : RowEnum

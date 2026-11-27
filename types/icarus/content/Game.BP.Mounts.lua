@@ -465,7 +465,6 @@
 ---@field InitialiseWithSaddleData fun(self: BP_Seat_MountPassenger_C, SaddleData: SaddlesRowHandle|{})
 ---@field IsMountSeat fun(self: BP_Seat_MountPassenger_C): boolean
 ---@field OnLoaded_0A1A08C94E5806B269525BB7A9CD472A fun(self: BP_Seat_MountPassenger_C, Loaded: Object?)
----@field OnLoaded_6B2458764B42E85DEF0B7A881529A1C5 fun(self: BP_Seat_MountPassenger_C, Loaded: Object?)
 ---@field OnLoaded_DBF1A82B41191A0E4B63C1837703B884 fun(self: BP_Seat_MountPassenger_C, Loaded: Class?)
 ---@field OnMountDeath fun(self: BP_Seat_MountPassenger_C, ActorState: ActorState?)
 ---@field OnMountEndPlay fun(self: BP_Seat_MountPassenger_C, Actor: Actor?, EndPlayReason: EEndPlayReason)
@@ -519,7 +518,6 @@
 ---@field InpAxisEvt_MoveRight_K2Node_InputAxisEvent_3 fun(self: BP_Seat_Mount_C, AxisValue: number)
 ---@field IsMountSeat fun(self: BP_Seat_Mount_C): boolean
 ---@field OnLoaded_B88D173A4964F83FEC477F8471D4FBA7 fun(self: BP_Seat_Mount_C, Loaded: Object?)
----@field OnLoaded_E21A5140499D5CD5824B7BB170FB2B13 fun(self: BP_Seat_Mount_C, Loaded: Object?)
 ---@field OnLoaded_ED13DDE04EB6D4E6D144218EA985DD54 fun(self: BP_Seat_Mount_C, Loaded: Class?)
 ---@field OnMountDeath fun(self: BP_Seat_Mount_C, ActorState: ActorState?)
 ---@field OnMountEndPlay fun(self: BP_Seat_Mount_C, Actor: Actor?, EndPlayReason: EEndPlayReason)
