@@ -12,4 +12,5 @@ public:
 
     UFUNCTION(BlueprintCallable) void IsSkeletonUpdated();
     UFUNCTION(BlueprintCallable) void OnSkinnedStateUpdated();
+    UFUNCTION(BlueprintCallable) void UpdateCosmeticMaterials();
 };

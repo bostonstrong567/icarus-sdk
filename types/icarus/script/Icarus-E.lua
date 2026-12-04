@@ -1790,6 +1790,7 @@
 ---| 24 # CorrugatedIron
 ---| 25 # Lava
 ---| 26 # Slime
+---| 27 # MetalGrate
 ---| integer
 
 ---@alias ESurveyLaserFMODParam

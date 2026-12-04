@@ -622,6 +622,7 @@
 ---@field GFurLong GFurComponent
 ---@field IsSkeletonUpdated fun(self: BP_Mammoth_Mount_Corpse_C)
 ---@field OnSkinnedStateUpdated fun(self: BP_Mammoth_Mount_Corpse_C)
+---@field UpdateCosmeticMaterials fun(self: BP_Mammoth_Mount_Corpse_C)
 
 ---@class BP_Mange_Wolf_Alpha_Corpse_C : BP_GOAP_Corpse_C
 ---@field GFur GFurComponent

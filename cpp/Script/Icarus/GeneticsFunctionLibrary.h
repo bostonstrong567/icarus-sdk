@@ -12,6 +12,8 @@ public:
     UFUNCTION(BlueprintCallable) static FAISetupRowHandle GetJuvenileSetup(AActor* Mother);  // parameters 0x20
     UFUNCTION(BlueprintCallable) static bool GetMountsRowHandleFromAISetup(const FAISetupRowHandle& AISetup, FMountsRowHandle& MountsRowHandle);  // parameters 0x31
     UFUNCTION(BlueprintCallable) static bool GetMountsRowHandleFromActor(AActor* Actor, FMountsRowHandle& MountsRowHandle);  // parameters 0x21
+    UFUNCTION(BlueprintCallable) static bool GetTameTradeScore(AActor* Creature, float& Score);  // parameters 0xD
+    UFUNCTION(BlueprintCallable) static int32 GetTameTradeValue(AActor* Creature);  // parameters 0xC
     UFUNCTION(BlueprintCallable) static bool InheritGenetics(AActor* Mother, AActor* Child);  // parameters 0x11
     UFUNCTION(BlueprintCallable) static bool RerollCreatureGenetics(AActor* Creature, bool bRerollStats, bool bRerollCosmetic, bool bRerollLineage);  // parameters 0xC
     UFUNCTION(BlueprintCallable) static bool TransferGenetics(AActor* Source, AActor* Target);  // parameters 0x11

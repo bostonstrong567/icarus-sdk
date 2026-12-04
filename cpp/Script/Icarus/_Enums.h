@@ -2569,6 +2569,7 @@ enum class ESurfaceFMODParam : uint8
     CorrugatedIron = 24,
     Lava = 25,
     Slime = 26,
+    MetalGrate = 27,
 };
 
 // /Script/Icarus.ESurveyLaserFMODParam

@@ -6,12 +6,12 @@ UCLASS()
 class UMountsLibrary : public URowLibrary
 {
 public:
-    UFUNCTION(BlueprintCallable) static void AddRowToMountsTable(FName Name, FIcarusMount Data, FMountsRowHandle& NewRow, bool bOverrideExistingRow);  // parameters 0x1E1
+    UFUNCTION(BlueprintCallable) static void AddRowToMountsTable(FName Name, FIcarusMount Data, FMountsRowHandle& NewRow, bool bOverrideExistingRow);  // parameters 0x1E9
     UFUNCTION(BlueprintCallable, BlueprintPure) static void BreakMountsEnum(FMountsEnum Enum, FName& Name, int32& Index);  // parameters 0x1C
     UFUNCTION(BlueprintCallable) static FMountsRowHandle CastToMountsRowHandle(FRowHandle RowHandle, EValid& Paths);  // parameters 0x34
     UFUNCTION(BlueprintCallable, BlueprintPure) static bool EqualEqual_EnumEnum(FMountsEnum A, FMountsEnum B);  // parameters 0x21
     UFUNCTION(BlueprintCallable, BlueprintPure) static bool EqualEqual_FMountsRowHandleFMountsRowHandle(FMountsRowHandle RowHandleA, FMountsRowHandle RowHandleB);  // parameters 0x31
-    UFUNCTION(BlueprintCallable) static void GetMountsStruct(FMountsRowHandle RowHandle, FIcarusMount& Mounts, EValid& Paths);  // parameters 0x1D9
+    UFUNCTION(BlueprintCallable) static void GetMountsStruct(FMountsRowHandle RowHandle, FIcarusMount& Mounts, EValid& Paths);  // parameters 0x1E1
     UFUNCTION() static FName IntToName(int32 IntValue);  // parameters 0xC
     UFUNCTION(BlueprintCallable, BlueprintPure) static FMountsEnum IntToStruct(int32 IntValue);  // parameters 0x18
     UFUNCTION() static bool IsValidName(FName NameValue);  // parameters 0x9

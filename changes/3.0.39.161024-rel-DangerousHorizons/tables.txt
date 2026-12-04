@@ -1,0 +1,192 @@
+~ AI/D_AIGrowth.json: +0 -0 ~4
+    ~ Tame_Cat
+    ~ Dog
+    ~ Dog_C
+    ~ Dog_D
+~ AI/D_EpicCreatures.json: +4 -0 ~0
+    + Foster_Mother_OLY
+    + Foster_Mother_STYX
+    + Foster_Mother_PRO
+    + Foster_Mother_ELY
+~ AI/D_MissionNPC.json: +2 -0 ~1
+    + Bear_Cub_A
+    + Bear_Cub_B
+    ~ Rancher
+~ AI/D_Mounts.json: +6 -2 ~33
+    + Dog_A
+    + Dog_B
+    + Dog_C
+    + Dog_D
+    + Dog_E
+    + Dog_C2
+    - Dog
+    - DogSmall
+    ~ Buffalo
+    ~ Moa
+    ~ Swamp_Bird
+    ~ SwampQuad
+    ~ Snow_Striker
+    ~ WoolyZebra
+    ~ Blueback
+    ~ Horse
+    ~ Tusker
+    ~ Wolf
+    ~ Snow_Wolf
+    ~ Wolf_Desert
+    ~ Zebra
+    ~ Chicken
+    ~ Sheep
+    ~ Wild_Boar
+    ~ Cat
+    ~ Horse_Standard
+    ~ Arctic_moa
+    ~ Cow
+    ~ Bull
+    ~ Rooster
+    ~ Ram
+    ~ Chew
+    ~ Raptor
+    ~ Raptor_Desert
+    ~ Slinker
+    ~ Storca
+    ~ Orka
+    ~ Tundra_Monkey
+    ~ WoollyMammoth
+    ~ Pig
+    ~ Kiwi
+~ AI/D_Saddles.json: +0 -0 ~2
+    ~ Saddle_Laika_Harness
+    ~ Saddle_Bear_Standard
+~ Audio/D_AIAudioData.json: +0 -0 ~4
+    ~ BearCub
+    ~ Elegant_Horse
+    ~ TurtlePet
+    ~ Lizard
+~ Audio/D_BuildableAudioData.json: +1 -0 ~0
+    + MetalGrate
+~ Audio/D_Vocalisations.json: +2 -0 ~0
+    + ElegantHorseFlee
+    + BearCubIdle
+~ Crafting/D_ProcessorRecipes.json: +2 -0 ~0
+    + Fertility_Serum_Mammoth_Arctic
+    + Fertility_Serum_Mammoth_Arctic_Exotic
+~ Development/D_FeatureLevels.json: +1 -1 ~0
+    + Ursa
+    - PenPals
+~ Dialogue/D_Dialogue.json: +13 -0 ~1
+    + NPC_PetTrader_BearMission_Intro
+    + NPC_PetTrader_BearMission_1
+    + NPC_PetTrader_BearMission_2
+    + NPC_PetTrader_BearMission_3
+    + NPC_PetTrader_BearMission_4
+    + NPC_PetTrader_BearMission_5
+    + NPC_PetTrader_BearMission_6
+    + NPC_PetTrader_BearMission_7
+    + NPC_PetTrader_BearMission_8
+    + NPC_PetTrader_BearMission_9
+    + NPC_PetTrader_BearMission_10
+    + NPC_PetTrader_BearMission_11
+    + NPC_PetTrader_BearMission_End
+    ~ NPC_PetTrader_TradingInteraction
+~ Flags/D_CharacterFlags.json: +1 -0 ~0
+    + NPC_Wildlife_TooltipOnly
+~ Interactions/D_Interactions.json: +1 -0 ~0
+    + Interact_Cub_Cage
+~ Items/D_ItemsStatic.json: +1 -0 ~3
+    + Fertility_Serum_Mammoth_Arctic
+    ~ Metal_Grate_Building
+    ~ Metal_Grate_Floor
+    ~ Metal_Grate_Stairs
+~ Items/D_ItemTemplate.json: +1 -0 ~0
+    + Fertility_Serum_Mammoth_Arctic
+~ Localization/D_Languages.json: +0 -0 ~1
+    ~ fr-FR
+~ Modifiers/D_ModifierStates.json: +0 -0 ~6
+    ~ GrantedAura_TamingSpeed
+    ~ Lithium_Axe
+    ~ Stunned
+    ~ AntiRadiation_Stew
+    ~ NPC_Radiation
+    ~ Sterile
+~ Prospects/D_ProspectList.json: +0 -1 ~0
+    - OLY_SQ_Wildlife
+~ Quests/D_QuestQueries.json: +9 -0 ~0
+    + SQ_NPC_RANCHER_NPC
+    + SQ_NPC_RANCHER_BEAR_A
+    + SQ_NPC_RANCHER_BEAR_B
+    + SQ_NPC_RANCHER_BEAR_B_BOSS
+    + SQ_NPC_RANCHER_BEAR_C
+    + SQ_NPC_RANCHER_BEAR_C_HIVE1
+    + SQ_NPC_RANCHER_BEAR_C_HIVE2
+    + SQ_NPC_RANCHER_BEAR_C_HIVE3
+    + SQ_NPC_RANCHER_BEAR_C_DELIVER
+~ Quests/D_Quests.json: +0 -0 ~12
+    ~ GH_RG_C2_Observe
+    ~ GH_RG_C2_Boss
+    ~ GH_RG_D_Cluster_Collect
+    ~ GH_Ape_C2_Prepare_Sonic
+    ~ GH_Ape_C2_Setup_Travel
+    ~ GH_Ape_E_Collect
+    ~ GH_Ape_G_Feed
+    ~ GH_IM_A_Travel
+    ~ GH_IM_A2_Targets
+    ~ GH_IM_D_Travel
+    ~ GH_IM_O1_Researchers_1_Stablise
+    ~ OLY_SQ_Fisher_Establish_Revive_Stablise
+~ Quests/D_StasisBag.json: +2 -0 ~0
+    + Wildlife_Bear_A
+    + Wildlife_Bear_B
+~ Stats/D_CharacterStartingStats.json: +0 -0 ~1
+    ~ Base_Stats
+~ Stats/D_Stats.json: +0 -0 ~3
+    ~ DysentryResistance_%
+    ~ BaseEnduranceChance_%
+    ~ WorldUnclaimRequiresOwnership_?
+~ Talents/D_Talents.json: +0 -0 ~4
+    ~ Prospect_OLY_Riverlands_Extermination
+    ~ Prospect_OLY_Riverlands_Stockpile_2
+    ~ Reinforced_Glass_Basic
+    ~ Creature_Chew_SlowResistance
+~ Traits/D_Highlightable.json: +3 -0 ~4
+    + BearCub_A
+    + BearCub_B
+    + Duke_0
+    ~ RAD_Colonist
+    ~ Mission_Backpack
+    ~ Mission_Radar
+    ~ Dead_Miner_Low_Tech
+~ Traits/D_Interactable.json: +1 -0 ~0
+    + NPC_Cub_Cage
+~ Traits/D_Itemable.json: +0 -0 ~19
+    ~ Item_Meta_Sickle_Inaris_02
+    ~ Item_Module_Basic_ExposureResist
+    ~ Item_Mission_DNA_Heated_Lysate
+    ~ Item_Mission_Examination_Table
+    ~ Item_Uranium_Inert
+    ~ Letter_to_Sol
+    ~ Item_Plant_Extract
+    ~ Item_Prop_Mouse
+    ~ Item_Sandwyrm_Wing
+    ~ Item_Fertility_Serum_Tundra_Monkey
+    ~ Item_Mission_Rad_Serum
+    ~ Item_Envirosuit_Colonist
+    ~ Item_Irradiated_Prospector_Trophy
+    ~ Item_Irradiated_Mutation_Trophy
+    ~ Item_Bandage_Poultice
+    ~ Item_Mission_Cub_Cage
+    ~ Item_Mission_Cub_Cage_Teddy
+    ~ Item_Mission_Cub_Cage_Pickles
+    ~ Item_Mission_Animal_Tracker
+~ UI/D_MapIcons.json: +1 -0 ~3
+    + Invisible
+    ~ NPC_Rancher
+    ~ WILDLIFE_BEAR_A
+    ~ WILDLIFE_BEAR_B
+~ UI/D_PreviewCameraSettings.json: +5 -0 ~0
+    + Mount_Tortoise
+    + Mount_Fox
+    + Mount_Lizard
+    + Mount_Bunny
+    + Mount_Bear
+~ World/D_Surfaces.json: +0 -0 ~1
+    ~ Metal_Grate

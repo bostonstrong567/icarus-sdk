@@ -1,0 +1,27 @@
+Old: the model of build 663dc4d01d8e4a539f9d2f7ad2669798-1 written 2026-11-27 00:04
+New: the model of build 6a7d83f66e66474382b02b6fb2a934c6-1 written 2026-12-04 01:29
+Classes: 3 added, 0 removed, 0 renamed, 6 changed
+Structs: 0 added, 0 removed, 0 renamed, 1 changed
+Enums: 0 added, 0 removed, 0 renamed, 1 changed
++ class /Game/BP/Behaviours/Interactable/BP_Interactable_Cub_Cage.BP_Interactable_Cub_Cage_C : BP_Interactable_Stasis_Bag_C
++ class /Game/BP/Objects/World/Items/WorldObjects/Missions/NPCs/BP_Mission_NPC_BearCub_A.BP_Mission_NPC_BearCub_A_C : BP_Mission_NPC_C
++ class /Game/BP/Objects/World/Items/WorldObjects/Missions/NPCs/BP_Mission_NPC_BearCub_B.BP_Mission_NPC_BearCub_B_C : BP_Mission_NPC_BearCub_A_C
+~ class /Game/BP/Behaviours/Interactable/BP_Interactable_Stasis_Bag.BP_Interactable_Stasis_Bag_C
+    + property Event: Object<FMODEvent>
+~ class /Game/BP/Mounts/BP_Mount_WoollyMammoth.BP_Mount_WoollyMammoth_C
+    + function OnGeneticsUpdated()
+    + function OnLoaded_2B8B2B624CE5F97DAE6892B774528519(Loaded: Object<Object>)
+~ class /Game/BP/Objects/World/Items/Deployables/AI/BP_Mammoth_Mount_Corpse.BP_Mammoth_Mount_Corpse_C
+    + function UpdateCosmeticMaterials()
+~ class /Game/BP/Objects/World/Items/Deployables/Fishing/BP_Aquarium.BP_Aquarium_C
+    + function UpdateEffectsState()
+~ class /Game/UI/Windows/UMG_MountTradeInfo.UMG_MountTradeInfo_C
+    + property TradeCost: Int
+~ class /Script/Icarus.GeneticsFunctionLibrary
+    + function GetTameTradeScore(Creature: Object<Actor>, Score: Float): Bool
+    + function GetTameTradeValue(Creature: Object<Actor>): Int
+~ struct /Script/Icarus.IcarusMount
+    + property TradeValueMin: Int
+    + property TradeValueMax: Int
+~ enum /Script/Icarus.ESurfaceFMODParam
+    + value MetalGrate = 27

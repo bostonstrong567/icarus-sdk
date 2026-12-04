@@ -79,6 +79,7 @@
 ---@field OnRep_FishArray fun(self: BP_Aquarium_C)
 ---@field ReceiveBeginPlay fun(self: BP_Aquarium_C)
 ---@field UpdateAllFish fun(self: BP_Aquarium_C, Inventory: Inventory?) Wax refuses this call from Lua.
+---@field UpdateEffectsState fun(self: BP_Aquarium_C)
 ---@field UpdateFishMeshes fun(self: BP_Aquarium_C)
 
 ---@class BP_Aquarium_T3_C : BP_Aquarium_C

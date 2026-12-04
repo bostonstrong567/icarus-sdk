@@ -1739,6 +1739,8 @@
 ---@field SupportedConsumptionStates EMountConsumptionBehaviourState[]
 ---@field SupportedGrazingStates EMountGrazingBehaviourState[]
 ---@field SupportedMovementStates EMountMovementBehaviourState[]
+---@field TradeValueMax integer
+---@field TradeValueMin integer
 ---@field Variations MountVariation[]
 ---@field bUseTemperature boolean
 

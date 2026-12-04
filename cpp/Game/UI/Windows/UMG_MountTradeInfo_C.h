@@ -1,6 +1,6 @@
 // /Game/UI/Windows/UMG_MountTradeInfo.UMG_MountTradeInfo_C
 // Derives from: UUserWidget > UWidget > UVisual > UObject
-// size 0x368, a blueprint class, widget
+// size 0x36C, a blueprint class, widget
 
 UCLASS(EditInlineNew, Config=Engine)
 class UUMG_MountTradeInfo_C : public UUserWidget
@@ -25,6 +25,7 @@ public:
     UPROPERTY(EditAnywhere, BlueprintReadWrite) bool IsSelected;  // 0x0348, size 0x1
     UPROPERTY(EditAnywhere, BlueprintAssignable, BlueprintReadWrite) FSelectedStateUpdated SelectedStateUpdated;  // 0x0350, size 0x10
     UPROPERTY(EditAnywhere, BlueprintReadWrite) UMaterialInstanceDynamic* DynamicPreviewMaterial;  // 0x0360, size 0x8
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) int32 TradeCost;  // 0x0368, size 0x4
 
     UFUNCTION() void BndEvt__UMG_PersistentMountInfo_Button_SelectMount_K2Node_ComponentBoundEvent_0_OnButtonClickedEvent__DelegateSignature();
     UFUNCTION(BlueprintCosmetic, BlueprintImplementableEvent) void Construct();

@@ -416,6 +416,8 @@
 ---@field IcarusBeginPlay fun(self: BP_Mount_WoollyMammoth_C)
 ---@field InitialiseSaddle fun(self: BP_Mount_WoollyMammoth_C, SaddleActorClass: Class?, SaddleItem: ItemData|{})
 ---@field Multicast_ActorDeath fun(self: BP_Mount_WoollyMammoth_C)
+---@field OnGeneticsUpdated fun(self: BP_Mount_WoollyMammoth_C)
+---@field OnLoaded_2B8B2B624CE5F97DAE6892B774528519 fun(self: BP_Mount_WoollyMammoth_C, Loaded: Object?)
 ---@field PerformAlternateAttack fun(self: BP_Mount_WoollyMammoth_C)
 ---@field RefreshStats fun(self: BP_Mount_WoollyMammoth_C)
 ---@field StatsUpdated fun(self: BP_Mount_WoollyMammoth_C)

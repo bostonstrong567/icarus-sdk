@@ -2030,6 +2030,16 @@
 ---@field UnregisterDialogueSpeaker fun(self: BP_Mission_NPC_Base_C)
 ---@field UpdateHighlightable fun(self: BP_Mission_NPC_Base_C, Highlightable: HighlightableComponent?, Component: PrimitiveComponent?, bHighlighted: boolean)
 
+---@class BP_Mission_NPC_BearCub_A_C : BP_Mission_NPC_C
+---@field BPC_RecoveryBeacon BPC_RecoveryBeacon_C
+---@field GFur GFurComponent
+---@field IcarusMapIcon IcarusMapIconComponent
+---@field bShowMapIcon boolean
+---@field OnRep_bShowMapIcon fun(self: BP_Mission_NPC_BearCub_A_C)
+---@field WorldObject_Interact fun(self: BP_Mission_NPC_BearCub_A_C, Instigator: Actor?)
+
+---@class BP_Mission_NPC_BearCub_B_C : BP_Mission_NPC_BearCub_A_C
+
 ---@class BP_Mission_NPC_C : BP_Mission_NPC_Base_C
 ---@field DebuffCount integer
 ---@field Dialogue_Healed DialoguePoolRowHandle

@@ -557,6 +557,8 @@
 ---@field GetJuvenileSetup fun(self: GeneticsFunctionLibrary, Mother: Actor?): AISetupRowHandle
 ---@field GetMountsRowHandleFromAISetup fun(self: GeneticsFunctionLibrary, AISetup: AISetupRowHandle|{}, MountsRowHandle: MountsRowHandle|{}): boolean
 ---@field GetMountsRowHandleFromActor fun(self: GeneticsFunctionLibrary, Actor: Actor?, MountsRowHandle: MountsRowHandle|{}): boolean
+---@field GetTameTradeScore fun(self: GeneticsFunctionLibrary, Creature: Actor?, Score: number): boolean
+---@field GetTameTradeValue fun(self: GeneticsFunctionLibrary, Creature: Actor?): integer
 ---@field InheritGenetics fun(self: GeneticsFunctionLibrary, Mother: Actor?, Child: Actor?): boolean
 ---@field RerollCreatureGenetics fun(self: GeneticsFunctionLibrary, Creature: Actor?, bRerollStats: boolean, bRerollCosmetic: boolean, bRerollLineage: boolean): boolean
 ---@field TransferGenetics fun(self: GeneticsFunctionLibrary, Source: Actor?, Target: Actor?): boolean

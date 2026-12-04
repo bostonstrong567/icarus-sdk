@@ -3410,6 +3410,7 @@
 ---@field TextBlock_MountLevelAndType TextBlock
 ---@field TextBlock_MountName TextBlock
 ---@field TopGlow Image
+---@field TradeCost integer
 ---@field Umg_GeneticLineage Umg_GeneticLineage_C
 ---@field Umg_GeneticValues Umg_GeneticValues_C
 ---@field Construct fun(self: UMG_MountTradeInfo_C)

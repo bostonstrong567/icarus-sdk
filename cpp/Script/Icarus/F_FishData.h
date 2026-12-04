@@ -1,5 +1,5 @@
 // /Script/Icarus.FishData
-// size 0xE0, declared in Icarus/Source/Icarus/Systems/Fishing/FishData.h
+// size 0xE0, declared in Icarus/Source/Icarus/IcarusGenerated/FishData/FishDataRowHandle.h
 
 USTRUCT()
 struct FFishData : public FIcarusTableRowBase

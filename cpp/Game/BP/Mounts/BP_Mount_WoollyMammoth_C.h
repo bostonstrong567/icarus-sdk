@@ -30,6 +30,8 @@ public:
     UFUNCTION(BlueprintImplementableEvent) void IcarusBeginPlay();
     UFUNCTION(BlueprintCallable) void InitialiseSaddle(TSubclassOf<AActor> SaddleActorClass, FItemData SaddleItem);  // parameters 0x1F8
     UFUNCTION(BlueprintCallable, NetMulticast, Reliable) void Multicast_ActorDeath();
+    UFUNCTION(BlueprintCallable) void OnGeneticsUpdated();
+    UFUNCTION(BlueprintCallable) void OnLoaded_2B8B2B624CE5F97DAE6892B774528519(UObject* Loaded);  // parameters 0x8
     UFUNCTION(BlueprintCallable) void PerformAlternateAttack();
     UFUNCTION(BlueprintCallable) void RefreshStats();
     UFUNCTION(BlueprintCallable) void StatsUpdated();

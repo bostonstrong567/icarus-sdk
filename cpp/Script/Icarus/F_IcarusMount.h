@@ -1,5 +1,5 @@
 // /Script/Icarus.IcarusMount
-// size 0x1C0, declared in Icarus/Source/Icarus/AI/Mounts/IcarusMount.h
+// size 0x1C8, declared in Icarus/Source/Icarus/AI/Mounts/IcarusMount.h
 
 USTRUCT()
 struct FIcarusMount : public FIcarusTableRowBase
@@ -27,4 +27,6 @@ public:
     UPROPERTY(EditAnywhere, BlueprintReadWrite) FVector2D ComfortableTemperatureRange;  // 0x01AC, size 0x8
     UPROPERTY(EditAnywhere, BlueprintReadWrite) int32 ColdTemperatureResistance;  // 0x01B4, size 0x4
     UPROPERTY(EditAnywhere, BlueprintReadWrite) int32 HotTemperatureResistance;  // 0x01B8, size 0x4
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) int32 TradeValueMin;  // 0x01BC, size 0x4
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) int32 TradeValueMax;  // 0x01C0, size 0x4
 };

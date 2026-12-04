@@ -51,5 +51,6 @@ public:
     UFUNCTION(BlueprintCallable) void OnRep_FishArray();
     UFUNCTION(BlueprintImplementableEvent) void ReceiveBeginPlay();
     UFUNCTION(BlueprintCallable) void UpdateAllFish(UInventory* Inventory);  // parameters 0x8
+    UFUNCTION(BlueprintCallable) void UpdateEffectsState();
     UFUNCTION(BlueprintCallable) void UpdateFishMeshes();
 };

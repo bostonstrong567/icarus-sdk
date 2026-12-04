@@ -155,6 +155,9 @@
 ---@field Interact fun(self: BP_Interactable_Craft_Fishing_C, Instigator: Actor?, HitResult: HitResult|{})
 ---@field ReceiveBeginPlay fun(self: BP_Interactable_Craft_Fishing_C)
 
+---@class BP_Interactable_Cub_Cage_C : BP_Interactable_Stasis_Bag_C
+---@field CanInteract fun(self: BP_Interactable_Cub_Cage_C, Instigator: Actor?, HitResult: HitResult|{}): boolean
+
 ---@class BP_Interactable_Destory_CropMound_C : InteractableBehaviour
 ---@field Current_Player IcarusPlayerCharacter
 ---@field Deployable BP_DeployableBase_C
@@ -945,6 +948,7 @@
 
 ---@class BP_Interactable_Stasis_Bag_C : InteractableBehaviour
 ---@field Current_Player IcarusPlayerCharacter
+---@field Event FMODEvent
 ---@field ItemTemplate ItemTemplateRowHandle
 ---@field CanInteract fun(self: BP_Interactable_Stasis_Bag_C, Instigator: Actor?, HitResult: HitResult|{}): boolean Wax refuses this call from Lua.
 ---@field GetItem fun(self: BP_Interactable_Stasis_Bag_C, Value: ItemTemplateRowHandle|{}): boolean
