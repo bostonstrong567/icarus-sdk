@@ -681,6 +681,15 @@
 ---@field ReceiveEndPlay fun(self: BP_SkeletalItem_Nailgun_C, EndPlayReason: EEndPlayReason)
 ---@field ReceiveTick fun(self: BP_SkeletalItem_Nailgun_C, DeltaSeconds: number)
 
+---@class BP_SkeletalItem_PaintRoller_C : BP_SkeletalItem_Paintbrush_C
+
+---@class BP_SkeletalItem_Paintbrush_C : SkeletalItem
+---@field BP_UIProjectionComponent_Building BP_UIProjectionComponent_Building_C
+---@field MaterialInstance MaterialInstanceDynamic
+---@field BP_SkeletalItem_BuildingHammer_AutoGenFunc fun(self: BP_SkeletalItem_Paintbrush_C, Result: ViewTraceResult|{}): EViewTraceResultPriority
+---@field OnColourUpdated fun(self: BP_SkeletalItem_Paintbrush_C, Colour: PaintColoursRowHandle|{})
+---@field ReceiveBeginPlay fun(self: BP_SkeletalItem_Paintbrush_C)
+
 ---@class BP_SkeletalItem_Pistol_CHAC_C : BP_SkeletalItem_SGL_Pistol_C
 
 ---@class BP_SkeletalItem_Pistol_T4_C : SkeletalItem

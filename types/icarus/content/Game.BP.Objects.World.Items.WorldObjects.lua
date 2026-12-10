@@ -1334,6 +1334,15 @@
 ---@field SkeletalMesh SkeletalMeshComponent
 ---@field SkeletalMesh1 SkeletalMeshComponent
 
+---@class BP_Mission_Bear_Delivered_C : BP_ContainerBase_C
+---@field GFur GFurComponent
+---@field SaddleSkeletalMesh SkeletalMeshComponent
+---@field SkeletalMesh1 SkeletalMeshComponent
+
+---@class BP_Mission_Bear_Delivery_C : BP_ContainerBase_C
+---@field SaddleSkeletalMesh SkeletalMeshComponent
+---@field SkeletalMesh1 SkeletalMeshComponent
+
 ---@class BP_Mission_Biological_Containment_C : BP_Faction_Mission_Crate_C
 ---@field ActivationMist NiagaraComponent
 ---@field BP_UIProjectionLocation BP_UIProjectionLocation_C
@@ -2194,6 +2203,20 @@
 ---@class BP_Mission_NPC_RG_Miner4_C : BP_Mission_NPC_C
 ---@field Decal_Blood DecalComponent
 ---@field WorldObject_Interact fun(self: BP_Mission_NPC_RG_Miner4_C, Instigator: Actor?)
+
+---@class BP_Mission_NPC_Rancher_C : BP_Mission_NPC_C
+---@field Armour_Arms SkeletalMeshComponent
+---@field Armour_Chest SkeletalMeshComponent
+---@field Armour_Feet SkeletalMeshComponent
+---@field Armour_Head SkeletalMeshComponent
+---@field Armour_Legs SkeletalMeshComponent
+---@field BP_GFur_3RD_BrownBear_Arms BP_GFur_3RD_BrownBear_Arms_C
+---@field BP_GFur_3RD_BrownBear_Chest BP_GFur_3RD_BrownBear_Chest_C
+---@field BP_GFur_3RD_BrownBear_Feet BP_GFur_3RD_BrownBear_Feet_C
+---@field Head SkeletalMeshComponent
+---@field IcarusMapIcon IcarusMapIconComponent
+---@field SkeletalMesh SkeletalMeshComponent
+---@field UserConstructionScript fun(self: BP_Mission_NPC_Rancher_C)
 
 ---@class BP_Mission_NPC_Rescue1_C : BP_Mission_NPC_C
 ---@field ReceiveTick fun(self: BP_Mission_NPC_Rescue1_C, DeltaSeconds: number)
@@ -3256,6 +3279,13 @@
 ---@field Sphere StaticMeshComponent
 ---@field TargetID integer
 ---@field WorldObject_Interact fun(self: BP_Teleport_C, Instigator: Actor?)
+
+---@class BP_Wildlife_Cage_Door_C : BP_SecurityDoor_C
+---@field BP_IcarusSplineConnectionComponent_Electric BP_IcarusSplineConnectionComponent_Electric_C
+---@field ResourceComponent ResourceComponent
+---@field SphereHelper_Electric StaticMeshComponent
+---@field SplineConnectors SceneComponent
+---@field StaticMesh3 StaticMeshComponent
 
 ---@class BP_Wolf_Cave_C : BP_WorldObject_C
 ---@field BP_Decal_Blood_Deployable_WorldObject ChildActorComponent

@@ -1,6 +1,6 @@
 // /Game/ASS/CHA/Human/3RD/CHA_3RD_MAL_01_AnimBP.CHA_3RD_MAL_01_AnimBP_C
 // Derives from: UIcarusCharacterAnimInstance > UIcarusAnimInstance > UAnimInstance > UObject
-// size 0xB740, a blueprint class, anim
+// size 0xBB68, a blueprint class, anim
 
 UCLASS(Transient, Config=Engine)
 class UCHA_3RD_MAL_01_AnimBP_C : public UIcarusCharacterAnimInstance, public IAnim_VehicleLayerInterface_C
@@ -25,10 +25,10 @@ public:
     UPROPERTY() FAnimNode_BlendListByBool AnimGraphNode_BlendListByBool_21;  // 0x0AD8, size 0xA0
     UPROPERTY() FAnimNode_UseCachedPose AnimGraphNode_UseCachedPose_20;  // 0x0B78, size 0x28
     UPROPERTY() FAnimNode_MakeDynamicAdditive AnimGraphNode_MakeDynamicAdditive_3;  // 0x0BA0, size 0x38
-    UPROPERTY() FAnimNode_ConvertLocalToComponentSpace AnimGraphNode_LocalToComponentSpace_16;  // 0x0BD8, size 0x20
+    UPROPERTY() FAnimNode_ConvertLocalToComponentSpace AnimGraphNode_LocalToComponentSpace_17;  // 0x0BD8, size 0x20
     UPROPERTY() FAnimNode_LookAt AnimGraphNode_LookAt;  // 0x0C00, size 0x1B0
     UPROPERTY() FAnimNode_BlendListByBool AnimGraphNode_BlendListByBool_20;  // 0x0DB0, size 0xA0
-    UPROPERTY() FAnimNode_ConvertComponentToLocalSpace AnimGraphNode_ComponentToLocalSpace_16;  // 0x0E50, size 0x20
+    UPROPERTY() FAnimNode_ConvertComponentToLocalSpace AnimGraphNode_ComponentToLocalSpace_17;  // 0x0E50, size 0x20
     UPROPERTY() FAnimNode_SaveCachedPose AnimGraphNode_SaveCachedPose_9;  // 0x0E70, size 0x158
     UPROPERTY() FAnimNode_UseCachedPose AnimGraphNode_UseCachedPose_19;  // 0x0FC8, size 0x28
     UPROPERTY() FAnimNode_UseCachedPose AnimGraphNode_UseCachedPose_18;  // 0x0FF0, size 0x28
@@ -58,15 +58,15 @@ public:
     UPROPERTY() FAnimNode_TransitionResult AnimGraphNode_TransitionResult_45;  // 0x1B60, size 0x28
     UPROPERTY() FAnimNode_BankWarp AnimGraphNode_BankWarp_1;  // 0x1B88, size 0xA0
     UPROPERTY() FAnimNode_AccelerationWarp AnimGraphNode_AccelerationWarp_1;  // 0x1C28, size 0x70
-    UPROPERTY() FAnimNode_ConvertComponentToLocalSpace AnimGraphNode_ComponentToLocalSpace_15;  // 0x1C98, size 0x20
-    UPROPERTY() FAnimNode_ConvertLocalToComponentSpace AnimGraphNode_LocalToComponentSpace_15;  // 0x1CB8, size 0x20
+    UPROPERTY() FAnimNode_ConvertComponentToLocalSpace AnimGraphNode_ComponentToLocalSpace_16;  // 0x1C98, size 0x20
+    UPROPERTY() FAnimNode_ConvertLocalToComponentSpace AnimGraphNode_LocalToComponentSpace_16;  // 0x1CB8, size 0x20
     UPROPERTY() FAnimNode_StrideWarp AnimGraphNode_StrideWarp_5;  // 0x1CE0, size 0x190
     UPROPERTY() FAnimNode_SequencePlayer AnimGraphNode_SequencePlayer_27;  // 0x1E70, size 0x80
     UPROPERTY() FAnimNode_OrientationWarp AnimGraphNode_OrientationWarp_12;  // 0x1EF0, size 0x90
     UPROPERTY() FAnimNode_StateResult AnimGraphNode_StateResult_35;  // 0x1F80, size 0x30
     UPROPERTY() FAnimNode_TransitionResult AnimGraphNode_TransitionResult_44;  // 0x1FB0, size 0x28
-    UPROPERTY() FAnimNode_ConvertComponentToLocalSpace AnimGraphNode_ComponentToLocalSpace_14;  // 0x1FD8, size 0x20
-    UPROPERTY() FAnimNode_ConvertLocalToComponentSpace AnimGraphNode_LocalToComponentSpace_14;  // 0x1FF8, size 0x20
+    UPROPERTY() FAnimNode_ConvertComponentToLocalSpace AnimGraphNode_ComponentToLocalSpace_15;  // 0x1FD8, size 0x20
+    UPROPERTY() FAnimNode_ConvertLocalToComponentSpace AnimGraphNode_LocalToComponentSpace_15;  // 0x1FF8, size 0x20
     UPROPERTY() FAnimNode_StrideWarp AnimGraphNode_StrideWarp_4;  // 0x2020, size 0x190
     UPROPERTY() FAnimNode_SequenceEvaluator AnimGraphNode_SequenceEvaluator_26;  // 0x21B0, size 0x50
     UPROPERTY() FAnimNode_SequenceEvaluator AnimGraphNode_SequenceEvaluator_25;  // 0x2200, size 0x50
@@ -93,8 +93,8 @@ public:
     UPROPERTY() FAnimNode_SequencePlayer AnimGraphNode_SequencePlayer_21;  // 0x2A20, size 0x80
     UPROPERTY() FAnimNode_SequencePlayer AnimGraphNode_SequencePlayer_20;  // 0x2AA0, size 0x80
     UPROPERTY() FAnimNode_SequencePlayer AnimGraphNode_SequencePlayer_19;  // 0x2B20, size 0x80
-    UPROPERTY() FAnimNode_ConvertComponentToLocalSpace AnimGraphNode_ComponentToLocalSpace_13;  // 0x2BA0, size 0x20
-    UPROPERTY() FAnimNode_ConvertLocalToComponentSpace AnimGraphNode_LocalToComponentSpace_13;  // 0x2BC0, size 0x20
+    UPROPERTY() FAnimNode_ConvertComponentToLocalSpace AnimGraphNode_ComponentToLocalSpace_14;  // 0x2BA0, size 0x20
+    UPROPERTY() FAnimNode_ConvertLocalToComponentSpace AnimGraphNode_LocalToComponentSpace_14;  // 0x2BC0, size 0x20
     UPROPERTY() FAnimNode_StrideWarp AnimGraphNode_StrideWarp_3;  // 0x2BE0, size 0x190
     UPROPERTY() FAnimNode_OrientationWarp AnimGraphNode_OrientationWarp_8;  // 0x2D70, size 0x90
     UPROPERTY() FAnimNode_BlendListByEnum AnimGraphNode_BlendListByEnum_2;  // 0x2E00, size 0xB0
@@ -106,8 +106,8 @@ public:
     UPROPERTY() FAnimNode_SequencePlayer AnimGraphNode_SequencePlayer_15;  // 0x30F0, size 0x80
     UPROPERTY() FAnimNode_OrientationWarp AnimGraphNode_OrientationWarp_6;  // 0x3170, size 0x90
     UPROPERTY() FAnimNode_OrientationWarp AnimGraphNode_OrientationWarp_5;  // 0x3200, size 0x90
-    UPROPERTY() FAnimNode_ConvertComponentToLocalSpace AnimGraphNode_ComponentToLocalSpace_12;  // 0x3290, size 0x20
-    UPROPERTY() FAnimNode_ConvertLocalToComponentSpace AnimGraphNode_LocalToComponentSpace_12;  // 0x32B0, size 0x20
+    UPROPERTY() FAnimNode_ConvertComponentToLocalSpace AnimGraphNode_ComponentToLocalSpace_13;  // 0x3290, size 0x20
+    UPROPERTY() FAnimNode_ConvertLocalToComponentSpace AnimGraphNode_LocalToComponentSpace_13;  // 0x32B0, size 0x20
     UPROPERTY() FAnimNode_StrideWarp AnimGraphNode_StrideWarp_2;  // 0x32D0, size 0x190
     UPROPERTY() FAnimNode_OrientationWarp AnimGraphNode_OrientationWarp_4;  // 0x3460, size 0x90
     UPROPERTY() FAnimNode_BlendListByEnum AnimGraphNode_BlendListByEnum_1;  // 0x34F0, size 0xB0
@@ -117,8 +117,8 @@ public:
     UPROPERTY() FAnimNode_OrientationWarp AnimGraphNode_OrientationWarp_1;  // 0x36F0, size 0x90
     UPROPERTY() FAnimNode_BankWarp AnimGraphNode_BankWarp;  // 0x3780, size 0xA0
     UPROPERTY() FAnimNode_AccelerationWarp AnimGraphNode_AccelerationWarp;  // 0x3820, size 0x70
-    UPROPERTY() FAnimNode_ConvertComponentToLocalSpace AnimGraphNode_ComponentToLocalSpace_11;  // 0x3890, size 0x20
-    UPROPERTY() FAnimNode_ConvertLocalToComponentSpace AnimGraphNode_LocalToComponentSpace_11;  // 0x38B0, size 0x20
+    UPROPERTY() FAnimNode_ConvertComponentToLocalSpace AnimGraphNode_ComponentToLocalSpace_12;  // 0x3890, size 0x20
+    UPROPERTY() FAnimNode_ConvertLocalToComponentSpace AnimGraphNode_LocalToComponentSpace_12;  // 0x38B0, size 0x20
     UPROPERTY() FAnimNode_StrideWarp AnimGraphNode_StrideWarp_1;  // 0x38D0, size 0x190
     UPROPERTY() FAnimNode_SequencePlayer AnimGraphNode_SequencePlayer_14;  // 0x3A60, size 0x80
     UPROPERTY() FAnimNode_SequencePlayer AnimGraphNode_SequencePlayer_13;  // 0x3AE0, size 0x80
@@ -134,8 +134,8 @@ public:
     UPROPERTY() FAnimNode_SequencePlayer AnimGraphNode_SequencePlayer_8;  // 0x4010, size 0x80
     UPROPERTY() FAnimNode_SequencePlayer AnimGraphNode_SequencePlayer_7;  // 0x4090, size 0x80
     UPROPERTY() FAnimNode_BlendListByBool AnimGraphNode_BlendListByBool_16;  // 0x4110, size 0xA0
-    UPROPERTY() FAnimNode_ConvertComponentToLocalSpace AnimGraphNode_ComponentToLocalSpace_10;  // 0x41B0, size 0x20
-    UPROPERTY() FAnimNode_ConvertLocalToComponentSpace AnimGraphNode_LocalToComponentSpace_10;  // 0x41D0, size 0x20
+    UPROPERTY() FAnimNode_ConvertComponentToLocalSpace AnimGraphNode_ComponentToLocalSpace_11;  // 0x41B0, size 0x20
+    UPROPERTY() FAnimNode_ConvertLocalToComponentSpace AnimGraphNode_LocalToComponentSpace_11;  // 0x41D0, size 0x20
     UPROPERTY() FAnimNode_StrideWarp AnimGraphNode_StrideWarp;  // 0x41F0, size 0x190
     UPROPERTY() FAnimNode_StateResult AnimGraphNode_StateResult_26;  // 0x4380, size 0x30
     UPROPERTY() FAnimNode_StateMachine AnimGraphNode_StateMachine_6;  // 0x43B0, size 0xB0
@@ -144,8 +144,8 @@ public:
     UPROPERTY() FAnimNode_BlendListByBool AnimGraphNode_BlendListByBool_15;  // 0x4580, size 0xA0
     UPROPERTY() FAnimNode_SlopeWarp AnimGraphNode_SlopeWarp;  // 0x4620, size 0x1B0
     UPROPERTY() FAnimNode_LegIK AnimGraphNode_LegIK;  // 0x47D0, size 0xF8
-    UPROPERTY() FAnimNode_ConvertLocalToComponentSpace AnimGraphNode_LocalToComponentSpace_9;  // 0x48C8, size 0x20
-    UPROPERTY() FAnimNode_ConvertComponentToLocalSpace AnimGraphNode_ComponentToLocalSpace_9;  // 0x48E8, size 0x20
+    UPROPERTY() FAnimNode_ConvertLocalToComponentSpace AnimGraphNode_LocalToComponentSpace_10;  // 0x48C8, size 0x20
+    UPROPERTY() FAnimNode_ConvertComponentToLocalSpace AnimGraphNode_ComponentToLocalSpace_10;  // 0x48E8, size 0x20
     UPROPERTY() FAnimNode_Root AnimGraphNode_Root_4;  // 0x4908, size 0x30
     UPROPERTY() FAnimNode_LinkedAnimLayer AnimGraphNode_LinkedAnimLayer_4;  // 0x4938, size 0xB0
     UPROPERTY() FAnimNode_LinkedAnimLayer AnimGraphNode_LinkedAnimLayer_3;  // 0x49E8, size 0xB0
@@ -156,25 +156,25 @@ public:
     UPROPERTY() FAnimNode_UseCachedPose AnimGraphNode_UseCachedPose_11;  // 0x4E10, size 0x28
     UPROPERTY() FAnimNode_UseCachedPose AnimGraphNode_UseCachedPose_10;  // 0x4E38, size 0x28
     UPROPERTY() FAnimNode_ModifyBone AnimGraphNode_ModifyBone_5;  // 0x4E60, size 0x108
-    UPROPERTY() FAnimNode_ConvertLocalToComponentSpace AnimGraphNode_LocalToComponentSpace_8;  // 0x4F68, size 0x20
+    UPROPERTY() FAnimNode_ConvertLocalToComponentSpace AnimGraphNode_LocalToComponentSpace_9;  // 0x4F68, size 0x20
     UPROPERTY() FAnimNode_Slot AnimGraphNode_Slot_6;  // 0x4F88, size 0x48
     UPROPERTY() FAnimNode_ModifyBone AnimGraphNode_ModifyBone_4;  // 0x4FD0, size 0x108
     UPROPERTY() FAnimNode_BlendListByBool AnimGraphNode_BlendListByBool_14;  // 0x50D8, size 0xA0
-    UPROPERTY() FAnimNode_ConvertComponentToLocalSpace AnimGraphNode_ComponentToLocalSpace_8;  // 0x5178, size 0x20
+    UPROPERTY() FAnimNode_ConvertComponentToLocalSpace AnimGraphNode_ComponentToLocalSpace_9;  // 0x5178, size 0x20
     UPROPERTY() FAnimNode_SaveCachedPose AnimGraphNode_SaveCachedPose_6;  // 0x5198, size 0x158
     UPROPERTY() FAnimNode_UseCachedPose AnimGraphNode_UseCachedPose_9;  // 0x52F0, size 0x28
-    UPROPERTY() FAnimNode_ConvertComponentToLocalSpace AnimGraphNode_ComponentToLocalSpace_7;  // 0x5318, size 0x20
-    UPROPERTY() FAnimNode_ConvertLocalToComponentSpace AnimGraphNode_LocalToComponentSpace_7;  // 0x5338, size 0x20
+    UPROPERTY() FAnimNode_ConvertComponentToLocalSpace AnimGraphNode_ComponentToLocalSpace_8;  // 0x5318, size 0x20
+    UPROPERTY() FAnimNode_ConvertLocalToComponentSpace AnimGraphNode_LocalToComponentSpace_8;  // 0x5338, size 0x20
     UPROPERTY() FAnimNode_UseCachedPose AnimGraphNode_UseCachedPose_8;  // 0x5358, size 0x28
     UPROPERTY() FAnimNode_BlendListByBool AnimGraphNode_BlendListByBool_13;  // 0x5380, size 0xA0
     UPROPERTY() FAnimNode_Inertialization AnimGraphNode_Inertialization;  // 0x5420, size 0x70
     UPROPERTY() FAnimNode_TransitionResult AnimGraphNode_TransitionResult_39;  // 0x5490, size 0x28
-    UPROPERTY() FAnimNode_ConvertLocalToComponentSpace AnimGraphNode_LocalToComponentSpace_6;  // 0x54B8, size 0x20
-    UPROPERTY() FAnimNode_ConvertComponentToLocalSpace AnimGraphNode_ComponentToLocalSpace_6;  // 0x54D8, size 0x20
+    UPROPERTY() FAnimNode_ConvertLocalToComponentSpace AnimGraphNode_LocalToComponentSpace_7;  // 0x54B8, size 0x20
+    UPROPERTY() FAnimNode_ConvertComponentToLocalSpace AnimGraphNode_ComponentToLocalSpace_7;  // 0x54D8, size 0x20
     UPROPERTY() FAnimNode_SequenceEvaluator AnimGraphNode_SequenceEvaluator_24;  // 0x54F8, size 0x50
     UPROPERTY() FAnimNode_StateResult AnimGraphNode_StateResult_25;  // 0x5548, size 0x30
-    UPROPERTY() FAnimNode_ConvertComponentToLocalSpace AnimGraphNode_ComponentToLocalSpace_5;  // 0x5578, size 0x20
-    UPROPERTY() FAnimNode_ConvertLocalToComponentSpace AnimGraphNode_LocalToComponentSpace_5;  // 0x5598, size 0x20
+    UPROPERTY() FAnimNode_ConvertComponentToLocalSpace AnimGraphNode_ComponentToLocalSpace_6;  // 0x5578, size 0x20
+    UPROPERTY() FAnimNode_ConvertLocalToComponentSpace AnimGraphNode_LocalToComponentSpace_6;  // 0x5598, size 0x20
     UPROPERTY() FAnimNode_ModifyBone AnimGraphNode_ModifyBone_3;  // 0x55B8, size 0x108
     UPROPERTY() FAnimNode_SequenceEvaluator AnimGraphNode_SequenceEvaluator_23;  // 0x56C0, size 0x50
     UPROPERTY() FAnimNode_StateResult AnimGraphNode_StateResult_24;  // 0x5710, size 0x30
@@ -191,18 +191,18 @@ public:
     UPROPERTY() FAnimNode_Slot AnimGraphNode_Slot_3;  // 0x5E58, size 0x48
     UPROPERTY() FAnimNode_LinkedAnimLayer AnimGraphNode_LinkedAnimLayer;  // 0x5EA0, size 0xB0
     UPROPERTY() FAnimNode_ModifyBone AnimGraphNode_ModifyBone_2;  // 0x5F50, size 0x108
-    UPROPERTY() FAnimNode_ConvertComponentToLocalSpace AnimGraphNode_ComponentToLocalSpace_4;  // 0x6058, size 0x20
-    UPROPERTY() FAnimNode_ConvertLocalToComponentSpace AnimGraphNode_LocalToComponentSpace_4;  // 0x6078, size 0x20
+    UPROPERTY() FAnimNode_ConvertComponentToLocalSpace AnimGraphNode_ComponentToLocalSpace_5;  // 0x6058, size 0x20
+    UPROPERTY() FAnimNode_ConvertLocalToComponentSpace AnimGraphNode_LocalToComponentSpace_5;  // 0x6078, size 0x20
     UPROPERTY() FAnimNode_SaveCachedPose AnimGraphNode_SaveCachedPose_5;  // 0x6098, size 0x158
     UPROPERTY() FAnimNode_SaveCachedPose AnimGraphNode_SaveCachedPose_4;  // 0x61F0, size 0x158
     UPROPERTY() FAnimNode_LinkedInputPose AnimGraphNode_LinkedInputPose_3;  // 0x6348, size 0x118
     UPROPERTY() FAnimNode_ModifyBone AnimGraphNode_ModifyBone_1;  // 0x6460, size 0x108
     UPROPERTY() FAnimNode_Slot AnimGraphNode_Slot_2;  // 0x6568, size 0x48
-    UPROPERTY() FAnimNode_ConvertComponentToLocalSpace AnimGraphNode_ComponentToLocalSpace_3;  // 0x65B0, size 0x20
+    UPROPERTY() FAnimNode_ConvertComponentToLocalSpace AnimGraphNode_ComponentToLocalSpace_4;  // 0x65B0, size 0x20
     UPROPERTY() FAnimNode_ModifyBone AnimGraphNode_ModifyBone;  // 0x65D0, size 0x108
-    UPROPERTY() FAnimNode_ConvertLocalToComponentSpace AnimGraphNode_LocalToComponentSpace_3;  // 0x66D8, size 0x20
-    UPROPERTY() FAnimNode_ConvertLocalToComponentSpace AnimGraphNode_LocalToComponentSpace_2;  // 0x66F8, size 0x20
-    UPROPERTY() FAnimNode_ConvertComponentToLocalSpace AnimGraphNode_ComponentToLocalSpace_2;  // 0x6718, size 0x20
+    UPROPERTY() FAnimNode_ConvertLocalToComponentSpace AnimGraphNode_LocalToComponentSpace_4;  // 0x66D8, size 0x20
+    UPROPERTY() FAnimNode_ConvertLocalToComponentSpace AnimGraphNode_LocalToComponentSpace_3;  // 0x66F8, size 0x20
+    UPROPERTY() FAnimNode_ConvertComponentToLocalSpace AnimGraphNode_ComponentToLocalSpace_3;  // 0x6718, size 0x20
     UPROPERTY() FAnimNode_Fabrik AnimGraphNode_Fabrik;  // 0x6740, size 0x190
     UPROPERTY() FAnimNode_ControlRig AnimGraphNode_ControlRig;  // 0x68D0, size 0x368
     UPROPERTY() FAnimNode_LayeredBoneBlend AnimGraphNode_LayeredBoneBlend_4;  // 0x6C38, size 0xC0
@@ -213,15 +213,15 @@ public:
     UPROPERTY() FAnimNode_UseCachedPose AnimGraphNode_UseCachedPose_4;  // 0x6FF8, size 0x28
     UPROPERTY() FAnimNode_UseCachedPose AnimGraphNode_UseCachedPose_3;  // 0x7020, size 0x28
     UPROPERTY() FAnimNode_BlendListByBool AnimGraphNode_BlendListByBool_11;  // 0x7048, size 0xA0
-    UPROPERTY() FAnimNode_ConvertComponentToLocalSpace AnimGraphNode_ComponentToLocalSpace_1;  // 0x70E8, size 0x20
+    UPROPERTY() FAnimNode_ConvertComponentToLocalSpace AnimGraphNode_ComponentToLocalSpace_2;  // 0x70E8, size 0x20
     UPROPERTY() FAnimNode_SaveCachedPose AnimGraphNode_SaveCachedPose_1;  // 0x7108, size 0x158
-    UPROPERTY() FAnimNode_ConvertComponentToLocalSpace AnimGraphNode_ComponentToLocalSpace;  // 0x7260, size 0x20
+    UPROPERTY() FAnimNode_ConvertComponentToLocalSpace AnimGraphNode_ComponentToLocalSpace_1;  // 0x7260, size 0x20
     UPROPERTY() FAnimNode_UseCachedPose AnimGraphNode_UseCachedPose_2;  // 0x7280, size 0x28
     UPROPERTY() FAnimNode_UseCachedPose AnimGraphNode_UseCachedPose_1;  // 0x72A8, size 0x28
     UPROPERTY() FAnimNode_LayeredBoneBlend AnimGraphNode_LayeredBoneBlend_3;  // 0x72D0, size 0xC0
-    UPROPERTY() FAnimNode_ConvertLocalToComponentSpace AnimGraphNode_LocalToComponentSpace_1;  // 0x7390, size 0x20
+    UPROPERTY() FAnimNode_ConvertLocalToComponentSpace AnimGraphNode_LocalToComponentSpace_2;  // 0x7390, size 0x20
     UPROPERTY() FAnimNode_BlendListByBool AnimGraphNode_BlendListByBool_10;  // 0x73B0, size 0xA0
-    UPROPERTY() FAnimNode_ConvertLocalToComponentSpace AnimGraphNode_LocalToComponentSpace;  // 0x7450, size 0x20
+    UPROPERTY() FAnimNode_ConvertLocalToComponentSpace AnimGraphNode_LocalToComponentSpace_1;  // 0x7450, size 0x20
     UPROPERTY() FAnimNode_AnimDynamics AnimGraphNode_AnimDynamics;  // 0x7470, size 0x440
     UPROPERTY() FAnimNode_UseCachedPose AnimGraphNode_UseCachedPose;  // 0x78B0, size 0x28
     UPROPERTY() FAnimNode_LinkedInputPose AnimGraphNode_LinkedInputPose_2;  // 0x78D8, size 0x118
@@ -301,158 +301,165 @@ public:
     UPROPERTY() FAnimNode_StateResult AnimGraphNode_StateResult_15;  // 0x9310, size 0x30
     UPROPERTY() FAnimNode_StateMachine AnimGraphNode_StateMachine_3;  // 0x9340, size 0xB0
     UPROPERTY() FAnimNode_StateResult AnimGraphNode_StateResult_14;  // 0x93F0, size 0x30
-    UPROPERTY() FAnimNode_SequencePlayer AnimGraphNode_SequencePlayer_2;  // 0x9420, size 0x80
-    UPROPERTY() FAnimNode_StateResult AnimGraphNode_StateResult_13;  // 0x94A0, size 0x30
-    UPROPERTY() FAnimNode_TransitionResult AnimGraphNode_TransitionResult_11;  // 0x94D0, size 0x28
-    UPROPERTY() FAnimNode_TransitionResult AnimGraphNode_TransitionResult_10;  // 0x94F8, size 0x28
-    UPROPERTY() FAnimNode_TransitionResult AnimGraphNode_TransitionResult_9;  // 0x9520, size 0x28
-    UPROPERTY() FAnimNode_TransitionResult AnimGraphNode_TransitionResult_8;  // 0x9548, size 0x28
-    UPROPERTY() FAnimNode_LayeredBoneBlend AnimGraphNode_LayeredBoneBlend_2;  // 0x9570, size 0xC0
-    UPROPERTY() FAnimNode_Slot AnimGraphNode_Slot_1;  // 0x9630, size 0x48
-    UPROPERTY() FAnimNode_BlendSpaceEvaluator AnimGraphNode_BlendSpaceEvaluator;  // 0x9678, size 0xF0
-    UPROPERTY() FAnimNode_StateResult AnimGraphNode_StateResult_12;  // 0x9768, size 0x30
-    UPROPERTY() FAnimNode_BlendSpacePlayer AnimGraphNode_BlendSpacePlayer_3;  // 0x9798, size 0xE8
-    UPROPERTY() FAnimNode_StateResult AnimGraphNode_StateResult_11;  // 0x9880, size 0x30
-    UPROPERTY() FAnimNode_BlendListByBool AnimGraphNode_BlendListByBool_1;  // 0x98B0, size 0xA0
-    UPROPERTY() FAnimNode_TwoWayBlend AnimGraphNode_TwoWayBlend_3;  // 0x9950, size 0xC8
-    UPROPERTY() FAnimNode_TwoWayBlend AnimGraphNode_TwoWayBlend_2;  // 0x9A18, size 0xC8
-    UPROPERTY() FAnimNode_SequenceEvaluator AnimGraphNode_SequenceEvaluator_5;  // 0x9AE0, size 0x50
-    UPROPERTY() FAnimNode_SequenceEvaluator AnimGraphNode_SequenceEvaluator_4;  // 0x9B30, size 0x50
-    UPROPERTY() FAnimNode_SequenceEvaluator AnimGraphNode_SequenceEvaluator_3;  // 0x9B80, size 0x50
-    UPROPERTY() FAnimNode_SequenceEvaluator AnimGraphNode_SequenceEvaluator_2;  // 0x9BD0, size 0x50
-    UPROPERTY() FAnimNode_StateResult AnimGraphNode_StateResult_10;  // 0x9C20, size 0x30
-    UPROPERTY() FAnimNode_BlendSpacePlayer AnimGraphNode_BlendSpacePlayer_2;  // 0x9C50, size 0xE8
-    UPROPERTY() FAnimNode_StateResult AnimGraphNode_StateResult_9;  // 0x9D38, size 0x30
-    UPROPERTY() FAnimNode_LayeredBoneBlend AnimGraphNode_LayeredBoneBlend_1;  // 0x9D68, size 0xC0
-    UPROPERTY() FAnimNode_Slot AnimGraphNode_Slot;  // 0x9E28, size 0x48
-    UPROPERTY() FAnimNode_SequencePlayer AnimGraphNode_SequencePlayer_1;  // 0x9E70, size 0x80
-    UPROPERTY() FAnimNode_StateResult AnimGraphNode_StateResult_8;  // 0x9EF0, size 0x30
-    UPROPERTY() FAnimNode_StateMachine AnimGraphNode_StateMachine_2;  // 0x9F20, size 0xB0
-    UPROPERTY() FAnimNode_StateResult AnimGraphNode_StateResult_7;  // 0x9FD0, size 0x30
-    UPROPERTY() FAnimNode_BlendSpacePlayer AnimGraphNode_BlendSpacePlayer_1;  // 0xA000, size 0xE8
-    UPROPERTY() FAnimNode_LayeredBoneBlend AnimGraphNode_LayeredBoneBlend;  // 0xA0E8, size 0xC0
-    UPROPERTY() FAnimNode_SequencePlayer AnimGraphNode_SequencePlayer;  // 0xA1A8, size 0x80
-    UPROPERTY() FAnimNode_StateResult AnimGraphNode_StateResult_6;  // 0xA228, size 0x30
-    UPROPERTY() FAnimNode_SequenceEvaluator AnimGraphNode_SequenceEvaluator_1;  // 0xA258, size 0x50
-    UPROPERTY() FAnimNode_StateResult AnimGraphNode_StateResult_5;  // 0xA2A8, size 0x30
-    UPROPERTY() FAnimNode_TransitionResult AnimGraphNode_TransitionResult_7;  // 0xA2D8, size 0x28
-    UPROPERTY() FAnimNode_TransitionResult AnimGraphNode_TransitionResult_6;  // 0xA300, size 0x28
-    UPROPERTY() FAnimNode_TransitionResult AnimGraphNode_TransitionResult_5;  // 0xA328, size 0x28
-    UPROPERTY() FAnimNode_TransitionResult AnimGraphNode_TransitionResult_4;  // 0xA350, size 0x28
-    UPROPERTY() FAnimNode_TransitionResult AnimGraphNode_TransitionResult_3;  // 0xA378, size 0x28
-    UPROPERTY() FAnimNode_TransitionResult AnimGraphNode_TransitionResult_2;  // 0xA3A0, size 0x28
-    UPROPERTY() FAnimNode_TransitionResult AnimGraphNode_TransitionResult_1;  // 0xA3C8, size 0x28
-    UPROPERTY() FAnimNode_TransitionResult AnimGraphNode_TransitionResult;  // 0xA3F0, size 0x28
-    UPROPERTY() FAnimNode_BlendSpacePlayer AnimGraphNode_BlendSpacePlayer;  // 0xA418, size 0xE8
-    UPROPERTY() FAnimNode_StateResult AnimGraphNode_StateResult_4;  // 0xA500, size 0x30
-    UPROPERTY() FAnimNode_TwoWayBlend AnimGraphNode_TwoWayBlend_1;  // 0xA530, size 0xC8
-    UPROPERTY() FAnimNode_TwoWayBlend AnimGraphNode_TwoWayBlend;  // 0xA5F8, size 0xC8
-    UPROPERTY() FAnimNode_BlendListByBool AnimGraphNode_BlendListByBool;  // 0xA6C0, size 0xA0
-    UPROPERTY() FAnimNode_StateResult AnimGraphNode_StateResult_3;  // 0xA760, size 0x30
-    UPROPERTY() FAnimNode_StateResult AnimGraphNode_StateResult_2;  // 0xA790, size 0x30
-    UPROPERTY() FAnimNode_SequenceEvaluator AnimGraphNode_SequenceEvaluator;  // 0xA7C0, size 0x50
-    UPROPERTY() FAnimNode_StateResult AnimGraphNode_StateResult_1;  // 0xA810, size 0x30
-    UPROPERTY() FAnimNode_StateMachine AnimGraphNode_StateMachine_1;  // 0xA840, size 0xB0
-    UPROPERTY() FAnimNode_StateResult AnimGraphNode_StateResult;  // 0xA8F0, size 0x30
-    UPROPERTY() FAnimNode_StateMachine AnimGraphNode_StateMachine;  // 0xA920, size 0xB0
-    UPROPERTY() FAnimNode_Root AnimGraphNode_Root_2;  // 0xA9D0, size 0x30
-    UPROPERTY() FAnimNode_LinkedInputPose AnimGraphNode_LinkedInputPose_1;  // 0xAA00, size 0x118
-    UPROPERTY() FAnimNode_Root AnimGraphNode_Root_1;  // 0xAB18, size 0x30
-    UPROPERTY() FAnimNode_SaveCachedPose AnimGraphNode_SaveCachedPose;  // 0xAB48, size 0x158
-    UPROPERTY() FAnimNode_LinkedInputPose AnimGraphNode_LinkedInputPose;  // 0xACA0, size 0x118
-    UPROPERTY() FAnimNode_Root AnimGraphNode_Root;  // 0xADB8, size 0x30
-    UPROPERTY() bool __CustomProperty_AddArms_7667C348430AC508E2F6A29487FE43D7;  // 0xADE8, size 0x1
-    UPROPERTY() float __CustomProperty_SpineBlend_7667C348430AC508E2F6A29487FE43D7;  // 0xADEC, size 0x4
-    UPROPERTY() FTransform __CustomProperty_RelativeBackpackTransform_1619509E456A952A8EEDB39B8043559E;  // 0xADF0, size 0x30
-    UPROPERTY() float __CustomProperty_SpineBlend_965CFA8D48FCE926D6EC1FA6F6360D47;  // 0xAE20, size 0x4
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) float Speed;  // 0xAE24, size 0x4
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) float Direction;  // 0xAE28, size 0x4
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) ABP_IcarusPlayerCharacterSurvival_C* CharacterRef;  // 0xAE30, size 0x8
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) bool IsCrouched;  // 0xAE38, size 0x1
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) bool IsJumping;  // 0xAE39, size 0x1
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) bool IsGrounded;  // 0xAE3A, size 0x1
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) bool RequestedJump;  // 0xAE3B, size 0x1
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) bool IsFalling;  // 0xAE3C, size 0x1
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) float AimPitch;  // 0xAE40, size 0x4
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) float DrawStrength;  // 0xAE44, size 0x4
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) float AimYaw;  // 0xAE48, size 0x4
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) bool IsADS;  // 0xAE4C, size 0x1
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) EAnimOverlayState OverlayState;  // 0xAE4D, size 0x1
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) bool IsReloading;  // 0xAE4E, size 0x1
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) bool RecentlyFiredArrow;  // 0xAE4F, size 0x1
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) bool IsFiring;  // 0xAE50, size 0x1
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) bool ArrowKnocked;  // 0xAE51, size 0x1
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) TSoftObjectPtr<UBlendSpace> ItemLocoBS_TP;  // 0xAE58, size 0x28
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) float SmoothSpeed;  // 0xAE80, size 0x4
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) bool IsThirdPerson;  // 0xAE84, size 0x1
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) FVector CurrentVelocity;  // 0xAE88, size 0xC
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) float DeltaSeconds;  // 0xAE94, size 0x4
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) FRotator PreviousRotation;  // 0xAE98, size 0xC
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) float YawRotationRate;  // 0xAEA4, size 0x4
-    UPROPERTY(EditAnywhere, Instanced, BlueprintReadWrite) UBP_ActionableBehaviour_Throwable_C* ThrowableRef;  // 0xAEA8, size 0x8
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) float ThrowStrength;  // 0xAEB0, size 0x4
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) bool IsSwimming;  // 0xAEB4, size 0x1
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) float CapsuleHalfHeight;  // 0xAEB8, size 0x4
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) float UpperBodyLocoAdditiveStrength;  // 0xAEBC, size 0x4
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) FFocusableData CachedFocusedData;  // 0xAEC0, size 0x1F0
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) TArray<UObject*> StoredFocusableAnims;  // 0xB0B0, size 0x10
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) FFirearm3PAnimData AnimData;  // 0xB0C0, size 0x140
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) bool HasAmmo;  // 0xB200, size 0x1
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) bool FirearmFiring;  // 0xB201, size 0x1
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) bool UsingLadder;  // 0xB202, size 0x1
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) FRotator LadderRotation;  // 0xB204, size 0xC
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) bool IsCasting;  // 0xB210, size 0x1
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) bool Casted;  // 0xB211, size 0x1
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) bool Reeling;  // 0xB212, size 0x1
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) float LocomotionPlayRate;  // 0xB214, size 0x4
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) float RelativeDirection;  // 0xB218, size 0x4
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) TEnumAsByte<CardinalDirection> CardinalDirection;  // 0xB21C, size 0x1
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) float JogDirectionBlendTime;  // 0xB220, size 0x4
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) float StrideScale;  // 0xB224, size 0x4
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) float StrideTwist;  // 0xB228, size 0x4
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) float AccelerationLean;  // 0xB22C, size 0x4
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) float StrideBank;  // 0xB230, size 0x4
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) bool Accelerating;  // 0xB234, size 0x1
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) float CrouchWalkDirectionBlendTime;  // 0xB238, size 0x4
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) FRotator LastRotation;  // 0xB23C, size 0xC
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) float AccelLeanDelta;  // 0xB248, size 0x4
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) FTransform PlayerLocationCache;  // 0xB250, size 0x30
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) float LadderPosition;  // 0xB280, size 0x4
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) bool OldLadder;  // 0xB284, size 0x1
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) bool SpearThrown;  // 0xB285, size 0x1
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) FVector SlopeLocation;  // 0xB288, size 0xC
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) FVector SlopeNormal;  // 0xB294, size 0xC
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) bool UseOverlayIdle;  // 0xB2A0, size 0x1
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) float AttackMontagePosition;  // 0xB2A4, size 0x4
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) bool WantsToThrow;  // 0xB2A8, size 0x1
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) float AutoPitchSlotWeight;  // 0xB2AC, size 0x4
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) bool EnableFullBodyActionMontage;  // 0xB2B0, size 0x1
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) float HitReactionYaw;  // 0xB2B4, size 0x4
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) float HitReactionWeight;  // 0xB2B8, size 0x4
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) UAnimSequence* HitFAnimSequence;  // 0xB2C0, size 0x8
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) UBlendSpaceBase* HitReactionAimOffset;  // 0xB2C8, size 0x8
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) float HitReactionPosition;  // 0xB2D0, size 0x4
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) UAnimSequence* CorpseCarryAnim;  // 0xB2D8, size 0x8
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) FTransform ItemAttachOffset;  // 0xB2E0, size 0x30
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) float LandedTimeStamp;  // 0xB310, size 0x4
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) FItemAnimationData CachedItemAnimData;  // 0xB318, size 0x360
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) float HideLegs;  // 0xB678, size 0x4
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) float SpineBendAlpha;  // 0xB67C, size 0x4
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) UAnimSequenceBase* SpearCrouchAim;  // 0xB680, size 0x8
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) UAnimSequenceBase* SpearCrouchAimDraw;  // 0xB688, size 0x8
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) UAnimSequenceBase* SpearAim;  // 0xB690, size 0x8
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) UAnimSequenceBase* SpearAimDraw;  // 0xB698, size 0x8
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) bool Apply_Automatic_Spine_Bend;  // 0xB6A0, size 0x1, named "Apply Automatic Spine Bend"
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) FName AttachOffsetSocket;  // 0xB6A4, size 0x8
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) FVector GripSocketLocation;  // 0xB6AC, size 0xC
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) FRotator GripSocketRotation;  // 0xB6B8, size 0xC
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) float IKAlpha;  // 0xB6C4, size 0x4
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) float IKAlpha_New;  // 0xB6C8, size 0x4
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) bool ApplyLeftShoulderRotationWhileIdle;  // 0xB6CC, size 0x1
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) FTransform BackpackAttachmentRelativeOffset;  // 0xB6D0, size 0x30
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) FTransform LightSocketTransform;  // 0xB700, size 0x30
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) AActor* LightAttachActor;  // 0xB730, size 0x8
-    UPROPERTY(EditAnywhere, Instanced, BlueprintReadWrite) UFocusableComponent* CurrentFocusable;  // 0xB738, size 0x8
+    UPROPERTY() FAnimNode_ConvertComponentToLocalSpace AnimGraphNode_ComponentToLocalSpace;  // 0x9420, size 0x20
+    UPROPERTY() FAnimNode_TwoBoneIK AnimGraphNode_TwoBoneIK_1;  // 0x9440, size 0x1E0
+    UPROPERTY() FAnimNode_TwoBoneIK AnimGraphNode_TwoBoneIK;  // 0x9620, size 0x1E0
+    UPROPERTY() FAnimNode_ConvertLocalToComponentSpace AnimGraphNode_LocalToComponentSpace;  // 0x9800, size 0x20
+    UPROPERTY() FAnimNode_SequencePlayer AnimGraphNode_SequencePlayer_2;  // 0x9820, size 0x80
+    UPROPERTY() FAnimNode_StateResult AnimGraphNode_StateResult_13;  // 0x98A0, size 0x30
+    UPROPERTY() FAnimNode_TransitionResult AnimGraphNode_TransitionResult_11;  // 0x98D0, size 0x28
+    UPROPERTY() FAnimNode_TransitionResult AnimGraphNode_TransitionResult_10;  // 0x98F8, size 0x28
+    UPROPERTY() FAnimNode_TransitionResult AnimGraphNode_TransitionResult_9;  // 0x9920, size 0x28
+    UPROPERTY() FAnimNode_TransitionResult AnimGraphNode_TransitionResult_8;  // 0x9948, size 0x28
+    UPROPERTY() FAnimNode_LayeredBoneBlend AnimGraphNode_LayeredBoneBlend_2;  // 0x9970, size 0xC0
+    UPROPERTY() FAnimNode_Slot AnimGraphNode_Slot_1;  // 0x9A30, size 0x48
+    UPROPERTY() FAnimNode_BlendSpaceEvaluator AnimGraphNode_BlendSpaceEvaluator;  // 0x9A78, size 0xF0
+    UPROPERTY() FAnimNode_StateResult AnimGraphNode_StateResult_12;  // 0x9B68, size 0x30
+    UPROPERTY() FAnimNode_BlendSpacePlayer AnimGraphNode_BlendSpacePlayer_3;  // 0x9B98, size 0xE8
+    UPROPERTY() FAnimNode_StateResult AnimGraphNode_StateResult_11;  // 0x9C80, size 0x30
+    UPROPERTY() FAnimNode_BlendListByBool AnimGraphNode_BlendListByBool_1;  // 0x9CB0, size 0xA0
+    UPROPERTY() FAnimNode_TwoWayBlend AnimGraphNode_TwoWayBlend_3;  // 0x9D50, size 0xC8
+    UPROPERTY() FAnimNode_TwoWayBlend AnimGraphNode_TwoWayBlend_2;  // 0x9E18, size 0xC8
+    UPROPERTY() FAnimNode_SequenceEvaluator AnimGraphNode_SequenceEvaluator_5;  // 0x9EE0, size 0x50
+    UPROPERTY() FAnimNode_SequenceEvaluator AnimGraphNode_SequenceEvaluator_4;  // 0x9F30, size 0x50
+    UPROPERTY() FAnimNode_SequenceEvaluator AnimGraphNode_SequenceEvaluator_3;  // 0x9F80, size 0x50
+    UPROPERTY() FAnimNode_SequenceEvaluator AnimGraphNode_SequenceEvaluator_2;  // 0x9FD0, size 0x50
+    UPROPERTY() FAnimNode_StateResult AnimGraphNode_StateResult_10;  // 0xA020, size 0x30
+    UPROPERTY() FAnimNode_BlendSpacePlayer AnimGraphNode_BlendSpacePlayer_2;  // 0xA050, size 0xE8
+    UPROPERTY() FAnimNode_StateResult AnimGraphNode_StateResult_9;  // 0xA138, size 0x30
+    UPROPERTY() FAnimNode_LayeredBoneBlend AnimGraphNode_LayeredBoneBlend_1;  // 0xA168, size 0xC0
+    UPROPERTY() FAnimNode_Slot AnimGraphNode_Slot;  // 0xA228, size 0x48
+    UPROPERTY() FAnimNode_SequencePlayer AnimGraphNode_SequencePlayer_1;  // 0xA270, size 0x80
+    UPROPERTY() FAnimNode_StateResult AnimGraphNode_StateResult_8;  // 0xA2F0, size 0x30
+    UPROPERTY() FAnimNode_StateMachine AnimGraphNode_StateMachine_2;  // 0xA320, size 0xB0
+    UPROPERTY() FAnimNode_StateResult AnimGraphNode_StateResult_7;  // 0xA3D0, size 0x30
+    UPROPERTY() FAnimNode_BlendSpacePlayer AnimGraphNode_BlendSpacePlayer_1;  // 0xA400, size 0xE8
+    UPROPERTY() FAnimNode_LayeredBoneBlend AnimGraphNode_LayeredBoneBlend;  // 0xA4E8, size 0xC0
+    UPROPERTY() FAnimNode_SequencePlayer AnimGraphNode_SequencePlayer;  // 0xA5A8, size 0x80
+    UPROPERTY() FAnimNode_StateResult AnimGraphNode_StateResult_6;  // 0xA628, size 0x30
+    UPROPERTY() FAnimNode_SequenceEvaluator AnimGraphNode_SequenceEvaluator_1;  // 0xA658, size 0x50
+    UPROPERTY() FAnimNode_StateResult AnimGraphNode_StateResult_5;  // 0xA6A8, size 0x30
+    UPROPERTY() FAnimNode_TransitionResult AnimGraphNode_TransitionResult_7;  // 0xA6D8, size 0x28
+    UPROPERTY() FAnimNode_TransitionResult AnimGraphNode_TransitionResult_6;  // 0xA700, size 0x28
+    UPROPERTY() FAnimNode_TransitionResult AnimGraphNode_TransitionResult_5;  // 0xA728, size 0x28
+    UPROPERTY() FAnimNode_TransitionResult AnimGraphNode_TransitionResult_4;  // 0xA750, size 0x28
+    UPROPERTY() FAnimNode_TransitionResult AnimGraphNode_TransitionResult_3;  // 0xA778, size 0x28
+    UPROPERTY() FAnimNode_TransitionResult AnimGraphNode_TransitionResult_2;  // 0xA7A0, size 0x28
+    UPROPERTY() FAnimNode_TransitionResult AnimGraphNode_TransitionResult_1;  // 0xA7C8, size 0x28
+    UPROPERTY() FAnimNode_TransitionResult AnimGraphNode_TransitionResult;  // 0xA7F0, size 0x28
+    UPROPERTY() FAnimNode_BlendSpacePlayer AnimGraphNode_BlendSpacePlayer;  // 0xA818, size 0xE8
+    UPROPERTY() FAnimNode_StateResult AnimGraphNode_StateResult_4;  // 0xA900, size 0x30
+    UPROPERTY() FAnimNode_TwoWayBlend AnimGraphNode_TwoWayBlend_1;  // 0xA930, size 0xC8
+    UPROPERTY() FAnimNode_TwoWayBlend AnimGraphNode_TwoWayBlend;  // 0xA9F8, size 0xC8
+    UPROPERTY() FAnimNode_BlendListByBool AnimGraphNode_BlendListByBool;  // 0xAAC0, size 0xA0
+    UPROPERTY() FAnimNode_StateResult AnimGraphNode_StateResult_3;  // 0xAB60, size 0x30
+    UPROPERTY() FAnimNode_StateResult AnimGraphNode_StateResult_2;  // 0xAB90, size 0x30
+    UPROPERTY() FAnimNode_SequenceEvaluator AnimGraphNode_SequenceEvaluator;  // 0xABC0, size 0x50
+    UPROPERTY() FAnimNode_StateResult AnimGraphNode_StateResult_1;  // 0xAC10, size 0x30
+    UPROPERTY() FAnimNode_StateMachine AnimGraphNode_StateMachine_1;  // 0xAC40, size 0xB0
+    UPROPERTY() FAnimNode_StateResult AnimGraphNode_StateResult;  // 0xACF0, size 0x30
+    UPROPERTY() FAnimNode_StateMachine AnimGraphNode_StateMachine;  // 0xAD20, size 0xB0
+    UPROPERTY() FAnimNode_Root AnimGraphNode_Root_2;  // 0xADD0, size 0x30
+    UPROPERTY() FAnimNode_LinkedInputPose AnimGraphNode_LinkedInputPose_1;  // 0xAE00, size 0x118
+    UPROPERTY() FAnimNode_Root AnimGraphNode_Root_1;  // 0xAF18, size 0x30
+    UPROPERTY() FAnimNode_SaveCachedPose AnimGraphNode_SaveCachedPose;  // 0xAF48, size 0x158
+    UPROPERTY() FAnimNode_LinkedInputPose AnimGraphNode_LinkedInputPose;  // 0xB0A0, size 0x118
+    UPROPERTY() FAnimNode_Root AnimGraphNode_Root;  // 0xB1B8, size 0x30
+    UPROPERTY() bool __CustomProperty_AddArms_7667C348430AC508E2F6A29487FE43D7;  // 0xB1E8, size 0x1
+    UPROPERTY() float __CustomProperty_SpineBlend_7667C348430AC508E2F6A29487FE43D7;  // 0xB1EC, size 0x4
+    UPROPERTY() FTransform __CustomProperty_RelativeBackpackTransform_1619509E456A952A8EEDB39B8043559E;  // 0xB1F0, size 0x30
+    UPROPERTY() float __CustomProperty_SpineBlend_965CFA8D48FCE926D6EC1FA6F6360D47;  // 0xB220, size 0x4
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) float Speed;  // 0xB224, size 0x4
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) float Direction;  // 0xB228, size 0x4
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) ABP_IcarusPlayerCharacterSurvival_C* CharacterRef;  // 0xB230, size 0x8
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) bool IsCrouched;  // 0xB238, size 0x1
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) bool IsJumping;  // 0xB239, size 0x1
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) bool IsGrounded;  // 0xB23A, size 0x1
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) bool RequestedJump;  // 0xB23B, size 0x1
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) bool IsFalling;  // 0xB23C, size 0x1
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) float AimPitch;  // 0xB240, size 0x4
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) float DrawStrength;  // 0xB244, size 0x4
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) float AimYaw;  // 0xB248, size 0x4
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) bool IsADS;  // 0xB24C, size 0x1
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) EAnimOverlayState OverlayState;  // 0xB24D, size 0x1
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) bool IsReloading;  // 0xB24E, size 0x1
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) bool RecentlyFiredArrow;  // 0xB24F, size 0x1
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) bool IsFiring;  // 0xB250, size 0x1
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) bool ArrowKnocked;  // 0xB251, size 0x1
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) TSoftObjectPtr<UBlendSpace> ItemLocoBS_TP;  // 0xB258, size 0x28
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) float SmoothSpeed;  // 0xB280, size 0x4
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) bool IsThirdPerson;  // 0xB284, size 0x1
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) FVector CurrentVelocity;  // 0xB288, size 0xC
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) float DeltaSeconds;  // 0xB294, size 0x4
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) FRotator PreviousRotation;  // 0xB298, size 0xC
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) float YawRotationRate;  // 0xB2A4, size 0x4
+    UPROPERTY(EditAnywhere, Instanced, BlueprintReadWrite) UBP_ActionableBehaviour_Throwable_C* ThrowableRef;  // 0xB2A8, size 0x8
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) float ThrowStrength;  // 0xB2B0, size 0x4
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) bool IsSwimming;  // 0xB2B4, size 0x1
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) float CapsuleHalfHeight;  // 0xB2B8, size 0x4
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) float UpperBodyLocoAdditiveStrength;  // 0xB2BC, size 0x4
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) FFocusableData CachedFocusedData;  // 0xB2C0, size 0x1F0
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) TArray<UObject*> StoredFocusableAnims;  // 0xB4B0, size 0x10
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) FFirearm3PAnimData AnimData;  // 0xB4C0, size 0x140
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) bool HasAmmo;  // 0xB600, size 0x1
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) bool FirearmFiring;  // 0xB601, size 0x1
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) bool UsingLadder;  // 0xB602, size 0x1
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) FRotator LadderRotation;  // 0xB604, size 0xC
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) bool IsCasting;  // 0xB610, size 0x1
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) bool Casted;  // 0xB611, size 0x1
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) bool Reeling;  // 0xB612, size 0x1
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) float LocomotionPlayRate;  // 0xB614, size 0x4
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) float RelativeDirection;  // 0xB618, size 0x4
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) TEnumAsByte<CardinalDirection> CardinalDirection;  // 0xB61C, size 0x1
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) float JogDirectionBlendTime;  // 0xB620, size 0x4
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) float StrideScale;  // 0xB624, size 0x4
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) float StrideTwist;  // 0xB628, size 0x4
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) float AccelerationLean;  // 0xB62C, size 0x4
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) float StrideBank;  // 0xB630, size 0x4
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) bool Accelerating;  // 0xB634, size 0x1
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) float CrouchWalkDirectionBlendTime;  // 0xB638, size 0x4
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) FRotator LastRotation;  // 0xB63C, size 0xC
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) float AccelLeanDelta;  // 0xB648, size 0x4
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) FTransform PlayerLocationCache;  // 0xB650, size 0x30
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) float LadderPosition;  // 0xB680, size 0x4
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) bool OldLadder;  // 0xB684, size 0x1
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) bool SpearThrown;  // 0xB685, size 0x1
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) FVector SlopeLocation;  // 0xB688, size 0xC
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) FVector SlopeNormal;  // 0xB694, size 0xC
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) bool UseOverlayIdle;  // 0xB6A0, size 0x1
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) float AttackMontagePosition;  // 0xB6A4, size 0x4
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) bool WantsToThrow;  // 0xB6A8, size 0x1
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) float AutoPitchSlotWeight;  // 0xB6AC, size 0x4
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) bool EnableFullBodyActionMontage;  // 0xB6B0, size 0x1
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) float HitReactionYaw;  // 0xB6B4, size 0x4
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) float HitReactionWeight;  // 0xB6B8, size 0x4
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) UAnimSequence* HitFAnimSequence;  // 0xB6C0, size 0x8
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) UBlendSpaceBase* HitReactionAimOffset;  // 0xB6C8, size 0x8
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) float HitReactionPosition;  // 0xB6D0, size 0x4
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) UAnimSequence* CorpseCarryAnim;  // 0xB6D8, size 0x8
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) FTransform ItemAttachOffset;  // 0xB6E0, size 0x30
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) float LandedTimeStamp;  // 0xB710, size 0x4
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) FItemAnimationData CachedItemAnimData;  // 0xB718, size 0x360
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) float HideLegs;  // 0xBA78, size 0x4
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) float SpineBendAlpha;  // 0xBA7C, size 0x4
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) UAnimSequenceBase* SpearCrouchAim;  // 0xBA80, size 0x8
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) UAnimSequenceBase* SpearCrouchAimDraw;  // 0xBA88, size 0x8
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) UAnimSequenceBase* SpearAim;  // 0xBA90, size 0x8
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) UAnimSequenceBase* SpearAimDraw;  // 0xBA98, size 0x8
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) bool Apply_Automatic_Spine_Bend;  // 0xBAA0, size 0x1, named "Apply Automatic Spine Bend"
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) FName AttachOffsetSocket;  // 0xBAA4, size 0x8
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) FVector GripSocketLocation;  // 0xBAAC, size 0xC
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) FRotator GripSocketRotation;  // 0xBAB8, size 0xC
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) float IKAlpha;  // 0xBAC4, size 0x4
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) float IKAlpha_New;  // 0xBAC8, size 0x4
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) bool ApplyLeftShoulderRotationWhileIdle;  // 0xBACC, size 0x1
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) FTransform BackpackAttachmentRelativeOffset;  // 0xBAD0, size 0x30
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) FTransform LightSocketTransform;  // 0xBB00, size 0x30
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) AActor* LightAttachActor;  // 0xBB30, size 0x8
+    UPROPERTY(EditAnywhere, Instanced, BlueprintReadWrite) UFocusableComponent* CurrentFocusable;  // 0xBB38, size 0x8
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) TArray<FName> CorpseHandIKTargets;  // 0xBB40, size 0x10
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) FVector CorpseHandIKTarget_L;  // 0xBB50, size 0xC
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) FVector CorpseHandIKTarget_R;  // 0xBB5C, size 0xC
 
     UFUNCTION(BlueprintCallable) void AnimGraph(FPoseLink& AnimGraph);  // parameters 0x10
     UFUNCTION(BlueprintCallable) void BaseLayer(FPoseLink& BaseLayer);  // parameters 0x10
@@ -557,6 +564,8 @@ public:
     UFUNCTION() void EvaluateGraphExposedInputs_ExecuteUbergraph_CHA_3RD_MAL_01_AnimBP_AnimGraphNode_TransitionResult_E1CB02254E7ACF93C4922BB90B249D6D();
     UFUNCTION() void EvaluateGraphExposedInputs_ExecuteUbergraph_CHA_3RD_MAL_01_AnimBP_AnimGraphNode_TransitionResult_EC5710934BFFEBC77F5FAD8CF1C7B1E6();
     UFUNCTION() void EvaluateGraphExposedInputs_ExecuteUbergraph_CHA_3RD_MAL_01_AnimBP_AnimGraphNode_TransitionResult_ECC663A24654001E51A954B667033E17();
+    UFUNCTION() void EvaluateGraphExposedInputs_ExecuteUbergraph_CHA_3RD_MAL_01_AnimBP_AnimGraphNode_TwoBoneIK_158CD6A348F8A5E832954A9AA33606BD();
+    UFUNCTION() void EvaluateGraphExposedInputs_ExecuteUbergraph_CHA_3RD_MAL_01_AnimBP_AnimGraphNode_TwoBoneIK_49D0AC3348A1B6C6E9ACC9A742A9E73B();
     UFUNCTION() void EvaluateGraphExposedInputs_ExecuteUbergraph_CHA_3RD_MAL_01_AnimBP_AnimGraphNode_TwoWayBlend_13352FE34BD99B7805731FB21795BA24();
     UFUNCTION() void ExecuteUbergraph_CHA_3RD_MAL_01_AnimBP(int32 EntryPoint);  // parameters 0x4
     UFUNCTION(BlueprintCallable, BlueprintPure) UAnimSequence* GetIdleAnimation() const;  // parameters 0x8

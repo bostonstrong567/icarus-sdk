@@ -82,6 +82,7 @@ public:
     UFUNCTION(BlueprintCallable, Server, Reliable) void Proxy_UpdateSignText(FText Text, FLinearColor Color, ADeployable* SignDeployable, FItemableRowHandle IconRowHandle);  // parameters 0x48
     UFUNCTION(BlueprintCallable, Server) void SERVER_RefillInteract(UBP_Interactable_Refill_WaterSource_C* RefillInteractable);  // parameters 0x8
     UFUNCTION(BlueprintCallable, Server, Reliable) void SERVER_WaterInteract(UBP_Interactable_Drink_WaterSource_C* WaterInteractable);  // parameters 0x8
+    UFUNCTION(BlueprintCallable) void SellMount(AActor* Mount, AActor* Trader, int32 Ren);  // parameters 0x14
     UFUNCTION(BlueprintCallable, Server, Reliable) void Server_ToggleAISpawning();
     UFUNCTION(BlueprintCallable, Server, Reliable) void Server_Toggle_Boss_Dens();
     UFUNCTION(BlueprintCallable, Client) void SetCanInteractOverride(bool GraveFound, UBP_Interactable_Revive_Grave_C* interactable);  // parameters 0x10

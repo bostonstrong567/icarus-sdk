@@ -1102,6 +1102,7 @@
 ---@field Proxy_UpdateSignText fun(self: BP_NetworkProxyComponentSurvival_C, Text: string, Color: LinearColor|{}, SignDeployable: Deployable?, IconRowHandle: ItemableRowHandle|{})
 ---@field SERVER_RefillInteract fun(self: BP_NetworkProxyComponentSurvival_C, RefillInteractable: BP_Interactable_Refill_WaterSource_C?)
 ---@field SERVER_WaterInteract fun(self: BP_NetworkProxyComponentSurvival_C, WaterInteractable: BP_Interactable_Drink_WaterSource_C?)
+---@field SellMount fun(self: BP_NetworkProxyComponentSurvival_C, Mount: Actor?, Trader: Actor?, Ren: integer)
 ---@field Server_ToggleAISpawning fun(self: BP_NetworkProxyComponentSurvival_C)
 ---@field Server_Toggle_Boss_Dens fun(self: BP_NetworkProxyComponentSurvival_C)
 ---@field SetCanInteractOverride fun(self: BP_NetworkProxyComponentSurvival_C, GraveFound: boolean, interactable: BP_Interactable_Revive_Grave_C?)

@@ -1,6 +1,6 @@
 // /Script/Icarus.IcarusPlayerCharacter
 // Derives from: AIcarusCharacter > ACharacter > APawn > AActor > UObject
-// size 0xBA0, declared in Icarus/Source/Icarus/Characters/IcarusPlayerCharacter.h
+// size 0xC00, declared in Icarus/Source/Icarus/Characters/IcarusPlayerCharacter.h
 
 UCLASS(Config=Game)
 class AIcarusPlayerCharacter : public AIcarusCharacter
@@ -12,47 +12,51 @@ public:
     UPROPERTY(EditAnywhere, Replicated, Instanced, BlueprintReadWrite) UInventoryComponent* InventoryComponent;  // 0x0758, size 0x8
     UPROPERTY(EditAnywhere, Instanced, BlueprintReadWrite) UInventory* EquipmentInventory;  // 0x0760, size 0x8
     UPROPERTY(EditAnywhere) ASeatBase* AttachedToSeat;  // 0x0768, size 0x8
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) AActor* LookAtBedActor;  // 0x0770, size 0x8
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) UCurveFloat* SleepEffectivenessCurve;  // 0x0778, size 0x8
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) UCurveFloat* SleepDurationCurve;  // 0x0780, size 0x8
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) TWeakObjectPtr<APawn> PossessedPhotoCamera;  // 0x0788, size 0x8
-    UPROPERTY(EditAnywhere, Replicated, BlueprintReadWrite) bool BlockInputActions;  // 0x0790, size 0x1
-    UPROPERTY(Replicated, BlueprintReadOnly) FRotator ReplicatedControlRotation;  // 0x0794, size 0xC
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) bool bDisableActiveInteractable;  // 0x07A0, size 0x1
-    UPROPERTY(EditAnywhere, BlueprintReadOnly) FHitResult CachedActiveInteractableHit;  // 0x07A4, size 0x88
-    UPROPERTY(EditAnywhere, BlueprintReadOnly) FHitResult CachedActiveHighlightableHit;  // 0x082C, size 0x88
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) FHitResult CachedContextImageHit;  // 0x08B4, size 0x88
-    UPROPERTY(EditAnywhere, BlueprintReadOnly) FInteractableHitLookup CachedInteractableHitLookup;  // 0x0940, size 0x40
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) float InteractionTraceDistance;  // 0x0980, size 0x4
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) FCharacterStartingStatsRowHandle CharacterSetup;  // 0x0984, size 0x18
-    UPROPERTY(BlueprintReadOnly) TMap<int32, FArmourComponentData> EquippedArmourData;  // 0x09A0, size 0x50
-    bool bEnvirosuitBuiltWithRebreather;  // 0x09F0, not reflected
-    bool bEnvirosuitBuiltReworked;  // 0x09F1, not reflected
-    UPROPERTY(BlueprintAssignable) FArmourEquipmentUpdatedSignature OnArmourEquipmentUpdated;  // 0x09F8, size 0x10
-    UPROPERTY(EditAnywhere, Replicated, ReplicatedUsing, BlueprintReadWrite) bool IsMale;  // 0x0A08, size 0x1
-    UPROPERTY(Replicated, ReplicatedUsing, BlueprintReadOnly) bool bIsReworkedCharacter;  // 0x0A09, size 0x1
-    UPROPERTY(Replicated, ReplicatedUsing) FFocusedItemData FocusedItemData;  // 0x0A10, size 0x10
-    UPROPERTY(EditAnywhere, Instanced, BlueprintReadOnly) UAudioContextPlayerComponent* AudioContext;  // 0x0A20, size 0x8
-    UPROPERTY(EditAnywhere, Instanced, BlueprintReadOnly) UPlayerVocalisationComponent* VocalisationComponent;  // 0x0A28, size 0x8
-    UPROPERTY(Instanced) UPlayerModifierAudioComponent* ModifierAudioComponent;  // 0x0A30, size 0x8
-    UPROPERTY(EditAnywhere, Instanced, BlueprintReadOnly) UPlayerFeedbackAudioComponent* PlayerFeedbackAudioComponent;  // 0x0A38, size 0x8
-    UPROPERTY(EditAnywhere, Replicated, ReplicatedUsing, BlueprintReadOnly) FCharacterVoicesRowHandle Voice;  // 0x0A40, size 0x18
-    UPROPERTY(EditAnywhere, Replicated, BlueprintReadWrite) int32 RespawnCount;  // 0x0A58, size 0x4
-    UPROPERTY(EditAnywhere, Replicated, BlueprintReadWrite) bool HasGrantedLoadout;  // 0x0A5C, size 0x1
-    UPROPERTY(BlueprintAssignable) FPlayerCrouchUpdatedSignature PlayerCrouchUpdated;  // 0x0A60, size 0x10
-    UPROPERTY(EditAnywhere, Replicated, BlueprintReadOnly) ADeployable* CurrentlyInteractingWithDeployable;  // 0x0A70, size 0x8
-    UPROPERTY(EditAnywhere, Instanced, BlueprintReadWrite) UIcarusMapIconComponent* PlayerMapIcon;  // 0x0A78, size 0x8
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) FName EyeSocketName;  // 0x0A80, size 0x8
-    UPROPERTY(EditAnywhere, Replicated, ReplicatedUsing, BlueprintReadWrite) TArray<FItemsStaticRowHandle> CosmeticArmourOverrides;  // 0x0A88, size 0x10
-    UPROPERTY(BlueprintReadWrite) bool bPlayerUIHidden;  // 0x0B90, size 0x1
+    TMap<TWeakObjectPtr<UModifierStateComponent,FWeakObjectPtr>,bool,FDefaultSetAllocator,TDefaultMapHashableKeyFuncs<TWeakObjectPtr<UModifierStateComponent,FWeakObjectPtr>,bool,0> > PendingLocalModifierNotifies;  // 0x0770, not reflected
+    bool bReplayingModifierNotifies;  // 0x07C0, not reflected
+    bool bReplayedNotifyAudioHandled;  // 0x07C1, not reflected
+    FTimerHandle PendingModifierNotifyRetryHandle;  // 0x07C8, not reflected
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) AActor* LookAtBedActor;  // 0x07D0, size 0x8
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) UCurveFloat* SleepEffectivenessCurve;  // 0x07D8, size 0x8
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) UCurveFloat* SleepDurationCurve;  // 0x07E0, size 0x8
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) TWeakObjectPtr<APawn> PossessedPhotoCamera;  // 0x07E8, size 0x8
+    UPROPERTY(EditAnywhere, Replicated, BlueprintReadWrite) bool BlockInputActions;  // 0x07F0, size 0x1
+    UPROPERTY(Replicated, BlueprintReadOnly) FRotator ReplicatedControlRotation;  // 0x07F4, size 0xC
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) bool bDisableActiveInteractable;  // 0x0800, size 0x1
+    UPROPERTY(EditAnywhere, BlueprintReadOnly) FHitResult CachedActiveInteractableHit;  // 0x0804, size 0x88
+    UPROPERTY(EditAnywhere, BlueprintReadOnly) FHitResult CachedActiveHighlightableHit;  // 0x088C, size 0x88
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) FHitResult CachedContextImageHit;  // 0x0914, size 0x88
+    UPROPERTY(EditAnywhere, BlueprintReadOnly) FInteractableHitLookup CachedInteractableHitLookup;  // 0x09A0, size 0x40
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) float InteractionTraceDistance;  // 0x09E0, size 0x4
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) FCharacterStartingStatsRowHandle CharacterSetup;  // 0x09E4, size 0x18
+    UPROPERTY(BlueprintReadOnly) TMap<int32, FArmourComponentData> EquippedArmourData;  // 0x0A00, size 0x50
+    bool bEnvirosuitBuiltWithRebreather;  // 0x0A50, not reflected
+    bool bEnvirosuitBuiltReworked;  // 0x0A51, not reflected
+    UPROPERTY(BlueprintAssignable) FArmourEquipmentUpdatedSignature OnArmourEquipmentUpdated;  // 0x0A58, size 0x10
+    UPROPERTY(EditAnywhere, Replicated, ReplicatedUsing, BlueprintReadWrite) bool IsMale;  // 0x0A68, size 0x1
+    UPROPERTY(Replicated, ReplicatedUsing, BlueprintReadOnly) bool bIsReworkedCharacter;  // 0x0A69, size 0x1
+    UPROPERTY(Replicated, ReplicatedUsing) FFocusedItemData FocusedItemData;  // 0x0A70, size 0x10
+    UPROPERTY(EditAnywhere, Instanced, BlueprintReadOnly) UAudioContextPlayerComponent* AudioContext;  // 0x0A80, size 0x8
+    UPROPERTY(EditAnywhere, Instanced, BlueprintReadOnly) UPlayerVocalisationComponent* VocalisationComponent;  // 0x0A88, size 0x8
+    UPROPERTY(Instanced) UPlayerModifierAudioComponent* ModifierAudioComponent;  // 0x0A90, size 0x8
+    UPROPERTY(EditAnywhere, Instanced, BlueprintReadOnly) UPlayerFeedbackAudioComponent* PlayerFeedbackAudioComponent;  // 0x0A98, size 0x8
+    UPROPERTY(EditAnywhere, Replicated, ReplicatedUsing, BlueprintReadOnly) FCharacterVoicesRowHandle Voice;  // 0x0AA0, size 0x18
+    UPROPERTY(EditAnywhere, Replicated, BlueprintReadWrite) int32 RespawnCount;  // 0x0AB8, size 0x4
+    UPROPERTY(EditAnywhere, Replicated, BlueprintReadWrite) bool HasGrantedLoadout;  // 0x0ABC, size 0x1
+    UPROPERTY(BlueprintAssignable) FPlayerCrouchUpdatedSignature PlayerCrouchUpdated;  // 0x0AC0, size 0x10
+    UPROPERTY(EditAnywhere, Replicated, BlueprintReadOnly) ADeployable* CurrentlyInteractingWithDeployable;  // 0x0AD0, size 0x8
+    UPROPERTY(EditAnywhere, Instanced, BlueprintReadWrite) UIcarusMapIconComponent* PlayerMapIcon;  // 0x0AD8, size 0x8
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) FName EyeSocketName;  // 0x0AE0, size 0x8
+    UPROPERTY(EditAnywhere, Replicated, ReplicatedUsing, BlueprintReadWrite) TArray<FItemsStaticRowHandle> CosmeticArmourOverrides;  // 0x0AE8, size 0x10
+    UPROPERTY(BlueprintReadWrite) bool bPlayerUIHidden;  // 0x0BF0, size 0x1
 private:
     float LastCachedInteractableHitTime;  // 0x074C, not reflected
     float MinTimeBetweenReplicatedHitUpdates;  // 0x0750, not reflected
-    FStreamableManager StreamableManager;  // 0x0A98, not reflected
-    bool HasSetupCosmetics;  // 0x0B80, not reflected
-    bool bNeedsArmourUpdate;  // 0x0B81, not reflected
-    bool bNeedsCosmeticArmourRefresh;  // 0x0B82, not reflected
-    UPROPERTY() APlayerState* CachedPlayerState;  // 0x0B88, size 0x8
+    FStreamableManager StreamableManager;  // 0x0AF8, not reflected
+    bool HasSetupCosmetics;  // 0x0BE0, not reflected
+    bool bNeedsArmourUpdate;  // 0x0BE1, not reflected
+    bool bNeedsCosmeticArmourRefresh;  // 0x0BE2, not reflected
+    UPROPERTY() APlayerState* CachedPlayerState;  // 0x0BE8, size 0x8
 public:
     UFUNCTION() void CheckShouldRefreshEquipmentInventory(UInventory* Inventory, int32 UpdatedSlotNum);  // parameters 0xC
     UFUNCTION(BlueprintCallable) void ClearEquipmentInventory();

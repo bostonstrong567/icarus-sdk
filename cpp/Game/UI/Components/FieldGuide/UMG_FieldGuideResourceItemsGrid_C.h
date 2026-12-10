@@ -1,6 +1,6 @@
 // /Game/UI/Components/FieldGuide/UMG_FieldGuideResourceItemsGrid.UMG_FieldGuideResourceItemsGrid_C
 // Derives from: UFieldGuidePageWidgetBase > UFieldGuideItemWidgetBase > UUserWidget > UWidget > UVisual > UObject
-// size 0x351, a blueprint class, widget
+// size 0x359, a blueprint class, widget
 
 UCLASS(EditInlineNew, Config=Engine)
 class UUMG_FieldGuideResourceItemsGrid_C : public UFieldGuidePageWidgetBase
@@ -14,9 +14,10 @@ public:
     UPROPERTY(Instanced, BlueprintReadWrite) UUMG_IcarusGrid_C* Grid;  // 0x0310, size 0x8
     UPROPERTY(Instanced, BlueprintReadWrite) UUMG_FieldGuide_DLCCheckbox_C* HomesteadDLC;  // 0x0318, size 0x8
     UPROPERTY(Instanced, BlueprintReadWrite) UUMG_FieldGuide_DLCCheckbox_C* NewFrontiersDLC;  // 0x0320, size 0x8
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) TArray<FFeatureLevelsRowHandle> FeatureLevelFilter;  // 0x0328, size 0x10
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) FFeatureLevelsRowHandle FeatureLevel;  // 0x0338, size 0x18
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) bool Is_Checked;  // 0x0350, size 0x1, named "Is Checked"
+    UPROPERTY(Instanced, BlueprintReadWrite) UUMG_FieldGuide_DLCCheckbox_C* PennPalsDLC;  // 0x0328, size 0x8
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) TArray<FFeatureLevelsRowHandle> FeatureLevelFilter;  // 0x0330, size 0x10
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) FFeatureLevelsRowHandle FeatureLevel;  // 0x0340, size 0x18
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) bool Is_Checked;  // 0x0358, size 0x1, named "Is Checked"
 
     UFUNCTION(BlueprintCosmetic, BlueprintImplementableEvent) void Construct();
     UFUNCTION(BlueprintCallable) void DLCBoxClicked(bool Active, FFeatureLevelsRowHandle FeatureLevel);  // parameters 0x1C

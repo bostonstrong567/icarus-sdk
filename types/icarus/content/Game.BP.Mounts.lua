@@ -223,6 +223,20 @@
 ---@field UserConstructionScript fun(self: BP_Mount_Base_C)
 ---@field ValidateGenetics fun(self: BP_Mount_Base_C)
 
+---@class BP_Mount_Bear_C : BP_Mount_Base_C
+---@field HandsTarget SceneComponent
+---@field PetTarget SceneComponent
+---@field GetHandsTargetLocation fun(self: BP_Mount_Bear_C, SeatLocation: Vector|{}): Vector
+---@field GetMontageForGameplayTag fun(self: BP_Mount_Bear_C, Tag: GameplayTag|{}, Section: string): AnimMontage
+---@field PerformAlternateAttack fun(self: BP_Mount_Bear_C)
+
+---@class BP_Mount_Bear_Mission_C : BP_Mount_Bear_C
+---@field BPC_RecoveryBeacon BPC_RecoveryBeacon_C
+---@field IcarusMapIcon IcarusMapIconComponent
+---@field bShowMapIcon boolean
+---@field OnRep_bShowMapIcon fun(self: BP_Mount_Bear_Mission_C)
+---@field ReceiveBeginPlay fun(self: BP_Mount_Bear_Mission_C)
+
 ---@class BP_Mount_Blueback_C : BP_Mount_Base_C
 ---@field HandsTarget SceneComponent
 ---@field GetHandsTargetLocation fun(self: BP_Mount_Blueback_C, SeatLocation: Vector|{}): Vector
@@ -608,6 +622,13 @@
 ---@field FindFloorAngle fun(self: BP_Tame_Boar_C, Angle: number)
 ---@field GetMontageForAction fun(self: BP_Tame_Boar_C, Action: Class?, ActionMontage: AnimMontage?, MontageSection: string, MontageNotify: string): boolean
 
+---@class BP_Tame_Bunny_A_C : BP_Tame_Base_C
+---@field PetTarget SceneComponent
+---@field UpdateCosmeticMaterials fun(self: BP_Tame_Bunny_A_C)
+
+---@class BP_Tame_Bunny_B_C : BP_Tame_Base_C
+---@field PetTarget SceneComponent
+
 ---@class BP_Tame_Cat_B_C : BP_Tame_Base_C
 ---@field ChargeAbortSection string
 ---@field IsSweepingChargeDamage boolean
@@ -701,6 +722,14 @@
 ---@field SecondaryHitCooldown number
 ---@field SweepHitActors table<Actor, number>
 
+---@class BP_Tame_Fox_A_C : BP_Tame_Base_C
+---@field PetTarget SceneComponent
+---@field UpdateCosmeticMaterials fun(self: BP_Tame_Fox_A_C)
+
+---@class BP_Tame_Lizard_A_C : BP_Tame_Base_C
+---@field PetTarget SceneComponent
+---@field UpdateCosmeticMaterials fun(self: BP_Tame_Lizard_A_C)
+
 ---@class BP_Tame_Pig_C : BP_Tame_Base_C
 ---@field Alert SceneComponent
 ---@field DesiredShelterRadius integer
@@ -746,6 +775,10 @@
 ---@field TryShearWool fun(self: BP_Tame_Sheep_C, Shearer: IcarusPlayerCharacter?, Success: boolean) Wax refuses this call from Lua.
 ---@field UpdateStatValues fun(self: BP_Tame_Sheep_C)
 ---@field UpdateWoolCosmetics fun(self: BP_Tame_Sheep_C)
+
+---@class BP_Tame_Tortoise_A_C : BP_Tame_Base_C
+---@field PetTarget SceneComponent
+---@field UpdateCosmeticMaterials fun(self: BP_Tame_Tortoise_A_C)
 
 ---@class BP_Tamed_Kiwi_C : BP_Tame_Base_C
 ---@field ChargeAbortSection string

@@ -407,6 +407,29 @@
 ---@field OnBecomeInteractedWith fun(self: BP_NPC_Norex_C)
 ---@field OnProcessingCompleted fun(self: BP_NPC_Norex_C, Item: ProcessingItem|{})
 
+---@class BP_NPC_Rancher_C : BP_NPC_Trader_C
+---@field Armour_Arms SkeletalMeshComponent
+---@field Armour_Chest SkeletalMeshComponent
+---@field Armour_Feet SkeletalMeshComponent
+---@field Armour_Head SkeletalMeshComponent
+---@field Armour_Legs SkeletalMeshComponent
+---@field BP_GFur_3RD_BrownBear_Arms BP_GFur_3RD_BrownBear_Arms_C
+---@field BP_GFur_3RD_BrownBear_Chest BP_GFur_3RD_BrownBear_Chest_C
+---@field BP_GFur_3RD_BrownBear_Feet BP_GFur_3RD_BrownBear_Feet_C
+---@field RenUpdated GameDelegate
+---@field Ren_Current integer
+---@field Ren_Max integer
+---@field SkeletalMesh SkeletalMeshComponent
+---@field ["Add Ren"] fun(self: BP_NPC_Rancher_C, Ren_Current: integer)
+---@field AddRenTick fun(self: BP_NPC_Rancher_C)
+---@field Cleanup fun(self: BP_NPC_Rancher_C)
+---@field IcarusBeginPlay fun(self: BP_NPC_Rancher_C)
+---@field InpActEvt_AltInteract_K2Node_InputActionEvent_0 fun(self: BP_NPC_Rancher_C, Key: Key|{})
+---@field Invite fun(self: BP_NPC_Rancher_C)
+---@field OnBecomeInteractedWith fun(self: BP_NPC_Rancher_C)
+---@field OnProcessingCompleted fun(self: BP_NPC_Rancher_C, Item: ProcessingItem|{})
+---@field OnRep_Ren_Current fun(self: BP_NPC_Rancher_C)
+
 ---@class BP_NPC_Trader_C : BP_ProcessorBase_C
 ---@field BP_UIProjectionLocation BP_UIProjectionLocation_C
 ---@field CleanupDistance number

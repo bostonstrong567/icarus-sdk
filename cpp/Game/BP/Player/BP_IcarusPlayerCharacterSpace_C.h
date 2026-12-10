@@ -1,62 +1,62 @@
 // /Game/BP/Player/BP_IcarusPlayerCharacterSpace.BP_IcarusPlayerCharacterSpace_C
 // Derives from: AIcarusPlayerCharacterSpace > AIcarusPlayerCharacter > AIcarusCharacter > ACharacter > APawn > AActor > UObject
-// size 0x10B0, a blueprint class, blueprint
+// size 0x1110, a blueprint class, blueprint
 
 UCLASS(Config=Game)
 class ABP_IcarusPlayerCharacterSpace_C : public AIcarusPlayerCharacterSpace
 {
 public:
-    UPROPERTY(Transient) FPointerToUberGraphFrame UberGraphFrame;  // 0x0BA0, size 0x8
-    UPROPERTY(Instanced, BlueprintReadWrite) UBP_ItemManipulationComponent_C* BP_ItemManipulationComponent;  // 0x0BA8, size 0x8
-    UPROPERTY(Instanced, BlueprintReadWrite) UPhysicsConstraintComponent* PhysicsConstraintR;  // 0x0BB0, size 0x8
-    UPROPERTY(Instanced, BlueprintReadWrite) UPhysicsConstraintComponent* PhysicsConstraintL;  // 0x0BB8, size 0x8
-    UPROPERTY(Instanced, BlueprintReadWrite) UPostProcessComponent* HighlightablePostProcess;  // 0x0BC0, size 0x8
-    UPROPERTY(Instanced, BlueprintReadWrite) UWidgetComponent* PlayerNameWidget;  // 0x0BC8, size 0x8
-    UPROPERTY(Instanced, BlueprintReadWrite) UCameraComponent* Camera;  // 0x0BD0, size 0x8
-    UPROPERTY(Instanced, BlueprintReadWrite) UParticleSystemComponent* ParticleSystem;  // 0x0BD8, size 0x8
-    UPROPERTY(Instanced, BlueprintReadWrite) UPhysicalAnimationComponent* PhysicalAnimation;  // 0x0BE0, size 0x8
-    UPROPERTY(EditAnywhere, BlueprintReadOnly) bool DebuggingMovement;  // 0x0BE8, size 0x1
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) float RotationSpeed;  // 0x0BEC, size 0x4
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) bool SprintPressed;  // 0x0BF0, size 0x1
-    UPROPERTY(EditAnywhere, Replicated, BlueprintReadWrite) FVector ReplicatedLocation;  // 0x0BF4, size 0xC
-    UPROPERTY(EditAnywhere, Replicated, BlueprintReadWrite) FVector ReplicatedVelocity;  // 0x0C00, size 0xC
-    UPROPERTY(EditAnywhere, Instanced, BlueprintReadWrite) UPrimitiveComponent* Current_Hit_Component;  // 0x0C10, size 0x8, named "Current Hit Component"
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) bool NearSurface;  // 0x0C18, size 0x1
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) FTimerHandle InteractionTimer;  // 0x0C20, size 0x8
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) FItemData RightHandItem_Data;  // 0x0C28, size 0x1F0
-    UPROPERTY(EditAnywhere, Replicated, ReplicatedUsing, BlueprintReadWrite) AIcarusItem* FocusedItem;  // 0x0E18, size 0x8
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) U_3RD_CHA_RIG_Space_AnimBP_C* AnimInstanceBP;  // 0x0E20, size 0x8
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) float ControllerRoll;  // 0x0E28, size 0x4
-    UPROPERTY(EditAnywhere, BlueprintReadOnly) float RollAccelerationWhenGripped;  // 0x0E2C, size 0x4
-    UPROPERTY(EditAnywhere, BlueprintReadOnly) float RollAccelerationWhenFloating;  // 0x0E30, size 0x4
-    UPROPERTY(EditAnywhere, BlueprintReadOnly) float RollDecelerationWhenFloating;  // 0x0E34, size 0x4
-    UPROPERTY(EditAnywhere, BlueprintReadOnly) int32 TouchCheckCount;  // 0x0E38, size 0x4
-    UPROPERTY(EditAnywhere, BlueprintReadOnly) float TouchTurnRatio;  // 0x0E3C, size 0x4
-    UPROPERTY(EditAnywhere, BlueprintReadOnly) float TouchForwardConeRatio;  // 0x0E40, size 0x4
-    UPROPERTY(EditAnywhere, BlueprintReadOnly) float TouchTraceLength;  // 0x0E44, size 0x4
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) float SquareArmRange;  // 0x0E48, size 0x4
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) float GripMagnetismStrength;  // 0x0E4C, size 0x4
-    UPROPERTY(EditAnywhere, Transient, BlueprintReadWrite) float ThrowTime;  // 0x0E50, size 0x4
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) float ThrowSpeed;  // 0x0E54, size 0x4
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) float GrippingMoveSpeed;  // 0x0E58, size 0x4
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) float GrippingSprintSpeed;  // 0x0E5C, size 0x4
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) UCurveFloat* GripOrientationStrengthCurve;  // 0x0E60, size 0x8
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) bool LookLocked;  // 0x0E68, size 0x1
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) float Acceleration;  // 0x0E6C, size 0x4
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) float FloatingAcceleration;  // 0x0E70, size 0x4
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) float Deceleration;  // 0x0E74, size 0x4
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) float FloatingDeceleration;  // 0x0E78, size 0x4
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) float FloatingSpeed;  // 0x0E7C, size 0x4
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) float Use6DOFMovement;  // 0x0E80, size 0x4
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) FVector OffsetVelocity;  // 0x0E84, size 0xC
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) bool Grounded;  // 0x0E90, size 0x1
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) float GroundedMoveSpeed;  // 0x0E94, size 0x4
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) float GroundedSprintSpeed;  // 0x0E98, size 0x4
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) FVector GroundUpAxis;  // 0x0E9C, size 0xC
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) float GroundUpStrength;  // 0x0EA8, size 0x4
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) FRotator TargetRotation;  // 0x0EAC, size 0xC
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) bool DebuggingPrediction;  // 0x0EB8, size 0x1
-    UPROPERTY(EditAnywhere, BlueprintReadWrite) FItemData InventoryItem;  // 0x0EC0, size 0x1F0
+    UPROPERTY(Transient) FPointerToUberGraphFrame UberGraphFrame;  // 0x0C00, size 0x8
+    UPROPERTY(Instanced, BlueprintReadWrite) UBP_ItemManipulationComponent_C* BP_ItemManipulationComponent;  // 0x0C08, size 0x8
+    UPROPERTY(Instanced, BlueprintReadWrite) UPhysicsConstraintComponent* PhysicsConstraintR;  // 0x0C10, size 0x8
+    UPROPERTY(Instanced, BlueprintReadWrite) UPhysicsConstraintComponent* PhysicsConstraintL;  // 0x0C18, size 0x8
+    UPROPERTY(Instanced, BlueprintReadWrite) UPostProcessComponent* HighlightablePostProcess;  // 0x0C20, size 0x8
+    UPROPERTY(Instanced, BlueprintReadWrite) UWidgetComponent* PlayerNameWidget;  // 0x0C28, size 0x8
+    UPROPERTY(Instanced, BlueprintReadWrite) UCameraComponent* Camera;  // 0x0C30, size 0x8
+    UPROPERTY(Instanced, BlueprintReadWrite) UParticleSystemComponent* ParticleSystem;  // 0x0C38, size 0x8
+    UPROPERTY(Instanced, BlueprintReadWrite) UPhysicalAnimationComponent* PhysicalAnimation;  // 0x0C40, size 0x8
+    UPROPERTY(EditAnywhere, BlueprintReadOnly) bool DebuggingMovement;  // 0x0C48, size 0x1
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) float RotationSpeed;  // 0x0C4C, size 0x4
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) bool SprintPressed;  // 0x0C50, size 0x1
+    UPROPERTY(EditAnywhere, Replicated, BlueprintReadWrite) FVector ReplicatedLocation;  // 0x0C54, size 0xC
+    UPROPERTY(EditAnywhere, Replicated, BlueprintReadWrite) FVector ReplicatedVelocity;  // 0x0C60, size 0xC
+    UPROPERTY(EditAnywhere, Instanced, BlueprintReadWrite) UPrimitiveComponent* Current_Hit_Component;  // 0x0C70, size 0x8, named "Current Hit Component"
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) bool NearSurface;  // 0x0C78, size 0x1
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) FTimerHandle InteractionTimer;  // 0x0C80, size 0x8
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) FItemData RightHandItem_Data;  // 0x0C88, size 0x1F0
+    UPROPERTY(EditAnywhere, Replicated, ReplicatedUsing, BlueprintReadWrite) AIcarusItem* FocusedItem;  // 0x0E78, size 0x8
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) U_3RD_CHA_RIG_Space_AnimBP_C* AnimInstanceBP;  // 0x0E80, size 0x8
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) float ControllerRoll;  // 0x0E88, size 0x4
+    UPROPERTY(EditAnywhere, BlueprintReadOnly) float RollAccelerationWhenGripped;  // 0x0E8C, size 0x4
+    UPROPERTY(EditAnywhere, BlueprintReadOnly) float RollAccelerationWhenFloating;  // 0x0E90, size 0x4
+    UPROPERTY(EditAnywhere, BlueprintReadOnly) float RollDecelerationWhenFloating;  // 0x0E94, size 0x4
+    UPROPERTY(EditAnywhere, BlueprintReadOnly) int32 TouchCheckCount;  // 0x0E98, size 0x4
+    UPROPERTY(EditAnywhere, BlueprintReadOnly) float TouchTurnRatio;  // 0x0E9C, size 0x4
+    UPROPERTY(EditAnywhere, BlueprintReadOnly) float TouchForwardConeRatio;  // 0x0EA0, size 0x4
+    UPROPERTY(EditAnywhere, BlueprintReadOnly) float TouchTraceLength;  // 0x0EA4, size 0x4
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) float SquareArmRange;  // 0x0EA8, size 0x4
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) float GripMagnetismStrength;  // 0x0EAC, size 0x4
+    UPROPERTY(EditAnywhere, Transient, BlueprintReadWrite) float ThrowTime;  // 0x0EB0, size 0x4
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) float ThrowSpeed;  // 0x0EB4, size 0x4
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) float GrippingMoveSpeed;  // 0x0EB8, size 0x4
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) float GrippingSprintSpeed;  // 0x0EBC, size 0x4
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) UCurveFloat* GripOrientationStrengthCurve;  // 0x0EC0, size 0x8
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) bool LookLocked;  // 0x0EC8, size 0x1
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) float Acceleration;  // 0x0ECC, size 0x4
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) float FloatingAcceleration;  // 0x0ED0, size 0x4
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) float Deceleration;  // 0x0ED4, size 0x4
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) float FloatingDeceleration;  // 0x0ED8, size 0x4
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) float FloatingSpeed;  // 0x0EDC, size 0x4
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) float Use6DOFMovement;  // 0x0EE0, size 0x4
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) FVector OffsetVelocity;  // 0x0EE4, size 0xC
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) bool Grounded;  // 0x0EF0, size 0x1
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) float GroundedMoveSpeed;  // 0x0EF4, size 0x4
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) float GroundedSprintSpeed;  // 0x0EF8, size 0x4
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) FVector GroundUpAxis;  // 0x0EFC, size 0xC
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) float GroundUpStrength;  // 0x0F08, size 0x4
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) FRotator TargetRotation;  // 0x0F0C, size 0xC
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) bool DebuggingPrediction;  // 0x0F18, size 0x1
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) FItemData InventoryItem;  // 0x0F20, size 0x1F0
 
     UFUNCTION(BlueprintCallable) void AddGripTargetMagnetism(bool ForLeftHand, bool StillHasValidGripTargets, FVector& MagnetismVector, bool& MagnetismActive);  // parameters 0x11
     UFUNCTION(BlueprintCallable) void AddReactionImpulseToGrippedComponent(bool ForLeftHand, FVector Impulse);  // parameters 0x10

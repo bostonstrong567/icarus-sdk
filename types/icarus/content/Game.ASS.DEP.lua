@@ -18,6 +18,7 @@
 
 ---@class SK_DEP_Armor_Stand_T4_Case_AnimBP_C : AnimInstance
 ---@field ["Case Open"] boolean
+---@field HasInit boolean
 ---@field ["Is Interacting"] boolean
 ---@field AnimGraph fun(self: SK_DEP_Armor_Stand_T4_Case_AnimBP_C, AnimGraph: PoseLink|{})
 ---@field BlueprintUpdateAnimation fun(self: SK_DEP_Armor_Stand_T4_Case_AnimBP_C, DeltaTimeX: number)

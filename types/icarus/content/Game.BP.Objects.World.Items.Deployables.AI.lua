@@ -337,6 +337,7 @@
 ---@field ExoticParticleSystem NiagaraComponent
 ---@field FPCarryPhysicsAsset PhysicsAsset
 ---@field HackyFixForClients Vector
+---@field HandIKTargets string[]
 ---@field HarvestBonesSound FMODEvent
 ---@field HasBeenSkinned boolean
 ---@field HittableRewards ItemData[]
@@ -939,6 +940,18 @@
 ---@class BP_Swamp_Slug_Corpse_Enzyme_C : BP_GOAP_Corpse_C
 ---@field ReceiveBeginPlay fun(self: BP_Swamp_Slug_Corpse_Enzyme_C)
 
+---@class BP_Tame_Bunny_A_Corpse_C : BP_GOAP_Corpse_C
+---@field GFur GFurComponent
+---@field IcarusBeginPlay fun(self: BP_Tame_Bunny_A_Corpse_C)
+---@field OnSkinnedStateUpdated fun(self: BP_Tame_Bunny_A_Corpse_C)
+---@field UpdateCosmeticMaterials fun(self: BP_Tame_Bunny_A_Corpse_C)
+
+---@class BP_Tame_Bunny_B_Corpse_C : BP_GOAP_Corpse_C
+---@field GFur GFurComponent
+---@field IcarusBeginPlay fun(self: BP_Tame_Bunny_B_Corpse_C)
+---@field OnSkinnedStateUpdated fun(self: BP_Tame_Bunny_B_Corpse_C)
+---@field UpdateCosmeticMaterials fun(self: BP_Tame_Bunny_B_Corpse_C)
+
 ---@class BP_Tame_Cat_A_Corpse_C : BP_GOAP_Corpse_C
 ---@field GFur GFurComponent
 ---@field IcarusBeginPlay fun(self: BP_Tame_Cat_A_Corpse_C)
@@ -995,6 +1008,24 @@
 ---@field OnSkinnedStateUpdated fun(self: BP_Tame_Dog_E_Corpse_C)
 ---@field UpdateCosmeticMaterials fun(self: BP_Tame_Dog_E_Corpse_C)
 ---@field UpdateSkeletalMeshCarryPhysics fun(self: BP_Tame_Dog_E_Corpse_C, SkeletalMeshComponent: SkeletalMeshComponent?)
+
+---@class BP_Tame_Fox_A_Corpse_C : BP_GOAP_Corpse_C
+---@field GFur GFurComponent
+---@field IcarusBeginPlay fun(self: BP_Tame_Fox_A_Corpse_C)
+---@field OnSkinnedStateUpdated fun(self: BP_Tame_Fox_A_Corpse_C)
+---@field UpdateCosmeticMaterials fun(self: BP_Tame_Fox_A_Corpse_C)
+
+---@class BP_Tame_Lizard_A_Corpse_C : BP_GOAP_Corpse_C
+---@field CorpseMaterialOverride MaterialInterface
+---@field IcarusBeginPlay fun(self: BP_Tame_Lizard_A_Corpse_C)
+---@field OnSkinnedStateUpdated fun(self: BP_Tame_Lizard_A_Corpse_C)
+---@field UpdateCosmeticMaterials fun(self: BP_Tame_Lizard_A_Corpse_C)
+
+---@class BP_Tame_Tortoise_A_Corpse_C : BP_GOAP_Corpse_C
+---@field IcarusBeginPlay fun(self: BP_Tame_Tortoise_A_Corpse_C)
+---@field IsSkeletonUpdated fun(self: BP_Tame_Tortoise_A_Corpse_C)
+---@field OnSkinnedStateUpdated fun(self: BP_Tame_Tortoise_A_Corpse_C)
+---@field UpdateCosmeticMaterials fun(self: BP_Tame_Tortoise_A_Corpse_C)
 
 ---@class BP_Tropical_Bird_Corpse_C : BP_GOAP_Corpse_C
 ---@field ReceiveBeginPlay fun(self: BP_Tropical_Bird_Corpse_C)

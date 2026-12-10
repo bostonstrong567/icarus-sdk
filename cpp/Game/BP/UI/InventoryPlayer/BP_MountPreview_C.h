@@ -23,7 +23,10 @@ public:
     UFUNCTION() void ExecuteUbergraph_BP_MountPreview(int32 EntryPoint);  // parameters 0x4
     UFUNCTION(BlueprintCallable) void ForceLOD_OnSkeletalMesh(USkinnedMeshComponent* InSkinnedMeshComponent, bool ForceLOD_0);  // parameters 0x9
     UFUNCTION(BlueprintCallable, BlueprintPure) void GetMount(AIcarusMountCharacter*& Mount);  // parameters 0x8
+    UFUNCTION(BlueprintCallable) void GetSaddleData(FSaddleData& Saddles, bool& Valid);  // parameters 0x179
     UFUNCTION(BlueprintCallable) void GetShowOnlyComponents(TArray<UPrimitiveComponent*>& OutComponents);  // parameters 0x10
+    UFUNCTION(BlueprintCallable) void OnLoaded_E85DB20540526C2CA48CCDB7DA6ACF38(UObject* Loaded);  // parameters 0x8
+    UFUNCTION(BlueprintCallable) void OnMountInventoryUpdated(UInventory* Inventory, int32 Location);  // parameters 0xC
     UFUNCTION(BlueprintImplementableEvent) void ReceiveEndPlay(TEnumAsByte<EEndPlayReason> EndPlayReason);  // parameters 0x1
     UFUNCTION(BlueprintImplementableEvent) void ReceiveTick(float DeltaSeconds);  // parameters 0x4
     UFUNCTION(BlueprintCallable, BlueprintPure) void ResolveVisibility(bool& Visible);  // parameters 0x1

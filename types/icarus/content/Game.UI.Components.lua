@@ -4227,6 +4227,7 @@
 ---@field TitleText TextBlock
 ---@field PreConstruct fun(self: UMG_Titlebar_C, IsDesignTime: boolean)
 ---@field Tick fun(self: UMG_Titlebar_C, MyGeometry: Geometry|{}, InDeltaTime: number)
+---@field UpdateText fun(self: UMG_Titlebar_C, Text: string)
 
 ---@class UMG_ToggleButtonBase_C : UMG_ButtonBase_C
 ---@field CachedImageButtonStyle ButtonStyle

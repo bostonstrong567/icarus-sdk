@@ -431,6 +431,7 @@
 ---@field UMG_Inventory UMG_Inventory_C
 ---@field UMG_PlayerInventory UMG_PlayerInventory_C
 ---@field UMG_ScaleableFrame_104 UMG_ScaleableFrame_C
+---@field UMG_Titlebar UMG_Titlebar_C
 ---@field Construct fun(self: UMG_Aquarium_C)
 ---@field LinkedActorDestroyed fun(self: UMG_Aquarium_C, DestroyedActor: Actor?)
 ---@field SetupObjectInventory fun(self: UMG_Aquarium_C, ContainerInventory: Inventory?)
@@ -3379,6 +3380,7 @@
 ---@field Umg_GeneticsDisplay Umg_GeneticsDisplay_C
 ---@field ClosePopup fun(self: UMG_MountInterface_V2_C)
 ---@field Construct fun(self: UMG_MountInterface_V2_C)
+---@field Destruct fun(self: UMG_MountInterface_V2_C)
 ---@field InitMountWidgets fun(self: UMG_MountInterface_V2_C, LinkedActor: Actor?) Wax refuses this call from Lua.
 ---@field LinkedActorDestroyed fun(self: UMG_MountInterface_V2_C, DestroyedActor: Actor?)
 ---@field MountTalentModelUpdated fun(self: UMG_MountInterface_V2_C, Model: TalentModelInterface_Const?)
@@ -3395,11 +3397,11 @@
 
 ---@class UMG_MountTradeInfo_C : UserWidget
 ---@field Background Image
+---@field BorderSelected Border
 ---@field Border_Selected Border
 ---@field Button_SelectMount Button
 ---@field Cost TextBlock
 ---@field DynamicPreviewMaterial MaterialInstanceDynamic
----@field Gradient Image
 ---@field Image_89 Image
 ---@field Image_MountPreview Image
 ---@field IsSelected boolean

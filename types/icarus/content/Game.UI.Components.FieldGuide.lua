@@ -817,6 +817,7 @@
 ---@field HomesteadDLC UMG_FieldGuide_DLCCheckbox_C
 ---@field ["Is Checked"] boolean
 ---@field NewFrontiersDLC UMG_FieldGuide_DLCCheckbox_C
+---@field PennPalsDLC UMG_FieldGuide_DLCCheckbox_C
 ---@field Construct fun(self: UMG_FieldGuideResourceItemsGrid_C)
 ---@field DLCBoxClicked fun(self: UMG_FieldGuideResourceItemsGrid_C, Active: boolean, FeatureLevel: FeatureLevelsRowHandle|{})
 ---@field InitFieldGuideView fun(self: UMG_FieldGuideResourceItemsGrid_C, ItemIn: ItemsStaticRowHandle|{}, CategoryIn: FieldGuideCategoriesRowHandle|{}, SubcategoryIn: FieldGuideSubcategoriesRowHandle|{})
@@ -949,6 +950,7 @@
 ---@field FeatureLevel FeatureLevelsRowHandle
 ---@field FeatureLevelCheckbox CheckBox
 ---@field FeatureLevelText TextBlock
+---@field TextOverride string
 ---@field Construct fun(self: UMG_FieldGuide_DLCCheckbox_C)
 ---@field PreConstruct fun(self: UMG_FieldGuide_DLCCheckbox_C, IsDesignTime: boolean)
 

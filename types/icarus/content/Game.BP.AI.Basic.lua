@@ -656,6 +656,8 @@
 ---@field P_WoodChips ParticleSystemComponent
 ---@field OnDestroyedStateUpdated fun(self: BP_WildBeeHive_Tree_C)
 
+---@class BP_WildBeeHive_Tree_Mission_C : BP_WildBeeHive_Tree_C
+
 ---@class BP_WildKiwiNest_C : BP_Nest_Base_C
 ---@field AdditionalSpawnTimer TimerHandle
 ---@field AggressiveBlackboardKey string

@@ -10,9 +10,9 @@ public:
     UPROPERTY(Transient, BlueprintReadOnly) UWidgetAnimation* OnSelected;  // 0x0268, size 0x8
     UPROPERTY(Instanced, BlueprintReadWrite) UImage* Background;  // 0x0270, size 0x8
     UPROPERTY(Instanced, BlueprintReadWrite) UBorder* Border_Selected;  // 0x0278, size 0x8
-    UPROPERTY(Instanced, BlueprintReadWrite) UButton* Button_SelectMount;  // 0x0280, size 0x8
-    UPROPERTY(Instanced, BlueprintReadWrite) UTextBlock* Cost;  // 0x0288, size 0x8
-    UPROPERTY(Instanced, BlueprintReadWrite) UImage* Gradient;  // 0x0290, size 0x8
+    UPROPERTY(Instanced, BlueprintReadWrite) UBorder* BorderSelected;  // 0x0280, size 0x8
+    UPROPERTY(Instanced, BlueprintReadWrite) UButton* Button_SelectMount;  // 0x0288, size 0x8
+    UPROPERTY(Instanced, BlueprintReadWrite) UTextBlock* Cost;  // 0x0290, size 0x8
     UPROPERTY(Instanced, BlueprintReadWrite) UImage* Image_89;  // 0x0298, size 0x8
     UPROPERTY(Instanced, BlueprintReadWrite) UImage* Image_MountPreview;  // 0x02A0, size 0x8
     UPROPERTY(Instanced, BlueprintReadWrite) UImage* Phenotype;  // 0x02A8, size 0x8

@@ -14,4 +14,5 @@ public:
     UFUNCTION() void ExecuteUbergraph_UMG_Titlebar(int32 EntryPoint);  // parameters 0x4
     UFUNCTION(BlueprintCosmetic, BlueprintImplementableEvent) void PreConstruct(bool IsDesignTime);  // parameters 0x1
     UFUNCTION(BlueprintCosmetic, BlueprintImplementableEvent) void Tick(FGeometry MyGeometry, float InDeltaTime);  // parameters 0x3C
+    UFUNCTION(BlueprintCallable) void UpdateText(FText Text);  // parameters 0x18
 };

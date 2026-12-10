@@ -826,23 +826,42 @@
 ---@field VerticalBox_Cargo VerticalBox
 
 ---@class UMG_MountTrade_C : UMG_IcarusLinkedActorPanel_C
+---@field Close_Button UMG_BasicButton_2_C
 ---@field CurrentCount integer
 ---@field GeneratedIcons TextureRenderTarget2D[]
+---@field Image Image
 ---@field Image_89 Image
 ---@field LoadedData MountSaveData[]
 ---@field ["Mount Trade Info"] UMG_MountTradeInfo_C[]
 ---@field RenText TextBlock
+---@field SellContainer Border
+---@field SellCreatureDescription string
+---@field SellCreatures UMG_BasicButton_2_C
+---@field Text_NoMountAvailable TextBlock
 ---@field TitleText TextBlock
----@field UMG_BasicButton_2 UMG_BasicButton_2_C
+---@field TraderRen TextBlock
+---@field TraderRenContainer Border
 ---@field UMG_DeviceInventory UMG_DeviceInventory_C
 ---@field UMG_IcarusGrid UMG_IcarusGrid_C
 ---@field UMG_PlayerInventory UMG_PlayerInventory_C
 ---@field UMG_ScaleableFrame UMG_ScaleableFrame_C
+---@field AreMountsReadyToSell fun(self: UMG_MountTrade_C, Ready: boolean)
+---@field CancelMounts fun(self: UMG_MountTrade_C)
+---@field CheckCreatures fun(self: UMG_MountTrade_C)
 ---@field Construct fun(self: UMG_MountTrade_C)
+---@field DoNothing fun(self: UMG_MountTrade_C)
+---@field EmptyMountInventories fun(self: UMG_MountTrade_C)
 ---@field GenerateNearbyMountData fun(self: UMG_MountTrade_C, MountIcons: TextureRenderTarget2D[]): MountSaveData[]
+---@field GetSelectedMountActors fun(self: UMG_MountTrade_C, SelectedMounts: BP_Mount_Base_C[])
 ---@field GetSelectedMounts fun(self: UMG_MountTrade_C, SelectedMountData: MountSaveData[])
+---@field GetSelectedTotal fun(self: UMG_MountTrade_C, Ren: integer)
+---@field GetTraderCurrent fun(self: UMG_MountTrade_C, Ren: integer)
+---@field InventoryUpdated fun(self: UMG_MountTrade_C)
 ---@field OnMountSelected fun(self: UMG_MountTrade_C, MountTradeInfo: UMG_MountTradeInfo_C?, Selected: boolean)
+---@field OnYes fun(self: UMG_MountTrade_C)
 ---@field RefreshMounts fun(self: UMG_MountTrade_C)
+---@field SellMounts fun(self: UMG_MountTrade_C)
+---@field TraderRenUpdated fun(self: UMG_MountTrade_C)
 ---@field TriggerRefresh fun(self: UMG_MountTrade_C)
 
 ---@class UMG_NetworkDebugInfo_C : UserWidget

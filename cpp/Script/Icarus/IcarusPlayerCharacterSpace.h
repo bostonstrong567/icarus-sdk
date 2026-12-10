@@ -1,10 +1,10 @@
 // /Script/Icarus.IcarusPlayerCharacterSpace
 // Derives from: AIcarusPlayerCharacter > AIcarusCharacter > ACharacter > APawn > AActor > UObject
-// size 0xBA0, declared in Icarus/Source/Icarus/Characters/IcarusPlayerCharacterSpace.h
+// size 0xC00, declared in Icarus/Source/Icarus/Characters/IcarusPlayerCharacterSpace.h
 
 UCLASS(Config=Game)
 class AIcarusPlayerCharacterSpace : public AIcarusPlayerCharacter
 {
 public:
-    UPROPERTY(EditAnywhere, Instanced, BlueprintReadWrite) UInventory* MainInventory;  // 0x0B98, size 0x8
+    UPROPERTY(EditAnywhere, Instanced, BlueprintReadWrite) UInventory* MainInventory;  // 0x0BF8, size 0x8
 };

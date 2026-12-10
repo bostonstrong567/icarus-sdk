@@ -59,6 +59,19 @@
 ---@field RunOperations fun(self: BPQ_Collect_Note_List_C, DeltaSeconds: number)
 ---@field Setup fun(self: BPQ_Collect_Note_List_C, bFirstTime: boolean)
 
+---@class BPQ_Common_Arrival_Subquests_C : Quest
+---@field PlayersInRange IcarusPlayerCharacter[]
+---@field Sphere SphereComponent
+---@field CharacterCheck fun(self: BPQ_Common_Arrival_Subquests_C, Object: Object?, AsIcarus_Player_Character: IcarusPlayerCharacter?)
+---@field Check fun(self: BPQ_Common_Arrival_Subquests_C): boolean
+---@field LocationReached fun(self: BPQ_Common_Arrival_Subquests_C)
+---@field PlayerEntered fun(self: BPQ_Common_Arrival_Subquests_C, PlayerCharacter: IcarusPlayerCharacter?)
+---@field PlayerLeft fun(self: BPQ_Common_Arrival_Subquests_C, PlayerCharacter: IcarusPlayerCharacter?)
+---@field ReceiveBeginPlay fun(self: BPQ_Common_Arrival_Subquests_C)
+---@field ReceiveQuestEnded fun(self: BPQ_Common_Arrival_Subquests_C, bWasAbandoned: boolean)
+---@field RunFlow fun(self: BPQ_Common_Arrival_Subquests_C)
+---@field RunSubQuests fun(self: BPQ_Common_Arrival_Subquests_C)
+
 ---@class BPQ_Common_CatchFish_C : Quest
 ---@field DefaultSceneRoot SceneComponent
 ---@field FishRow ItemsStaticRowHandle

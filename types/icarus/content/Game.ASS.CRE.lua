@@ -721,6 +721,9 @@
 ---@field OffsetTargetLocation Vector
 ---@field TorsoLookAtTargetLocation Vector
 
+---@class SK_CRE_Kea_Skeleton_AnimBP_C : AnimInstance
+---@field AnimGraph fun(self: SK_CRE_Kea_Skeleton_AnimBP_C, AnimGraph: PoseLink|{})
+
 ---@class SK_CRE_Kiwi_Anim_BP_C : IcarusCreatureAnimInstance
 ---@field AnimGraph fun(self: SK_CRE_Kiwi_Anim_BP_C, AnimGraph: PoseLink|{})
 ---@field EvaluateGraphExposedInputs_ExecuteUbergraph_SK_CRE_Kiwi_Anim_BP_AnimGraphNode_BlendListByBool_E97BD098480909FC328420872D095C4C fun(self: SK_CRE_Kiwi_Anim_BP_C)
@@ -808,6 +811,8 @@
 ---@field EvaluateGraphExposedInputs_ExecuteUbergraph_SK_CRE_LavaBroodling_Skeleton_AnimBP_AnimGraphNode_TwoWayBlend_C5C4264A446D901A06BD3E984683621D fun(self: SK_CRE_LavaBroodling_Skeleton_AnimBP_C)
 
 ---@class SK_CRE_LavaBroodling_WorldSpawn_AnimBP_C : SK_CRE_LavaBroodling_Skeleton_AnimBP_C
+
+---@class SK_CRE_Lizard_AnimBP_C : SK_CRE_Komodo_AnimBP_C
 
 ---@class SK_CRE_Mammoth_AnimBP_C : IcarusCreatureAnimInstance
 ---@field AnimGraph fun(self: SK_CRE_Mammoth_AnimBP_C, AnimGraph: PoseLink|{})
@@ -965,6 +970,13 @@
 ---@field LookAtDistanceBlendStart number
 ---@field LookAtTargetLocation Vector
 ---@field Target Vector
+
+---@class SK_CRE_PAS_Rabbit_LookAt_CtrlRig_C : ControlRig
+---@field AdditionalTargetHeight number
+---@field DoLookAt boolean
+---@field LookAtDistanceBlendEnd number
+---@field LookAtDistanceBlendStart number
+---@field LookAtTargetLocation Vector
 
 ---@class SK_CRE_PlantBoss_Elite_Dead_AnimBP_C : IcarusCorpseAnimInstance
 ---@field AnimGraph fun(self: SK_CRE_PlantBoss_Elite_Dead_AnimBP_C, AnimGraph: PoseLink|{})
@@ -1512,6 +1524,8 @@
 
 ---@class SK_CRE_Thurston_CtrlRig_C : ControlRig
 
+---@class SK_CRE_Tortoise_AnimBP_C : SK_CRE_Tank_AnimBP_C
+
 ---@class SK_CRE_Tundra_Monkey_AnimBP_C : IcarusCreatureAnimInstance
 ---@field ["Has Stick"] boolean
 ---@field ["In Tree"] boolean
@@ -1678,6 +1692,8 @@
 ---@field FakeVelocity Vector
 ---@field AnimGraph fun(self: SK_Desert_Wolf_Dead_AnimBP_C, AnimGraph: PoseLink|{})
 
+---@class SK_Fox_Tamed_AnimBP_C : SK_Wolf_Tamed_AnimBP_C
+
 ---@class SK_HoppingCreature_Corpse_Animbp_C : IcarusCorpseAnimInstance
 ---@field AnimGraph fun(self: SK_HoppingCreature_Corpse_Animbp_C, AnimGraph: PoseLink|{})
 
@@ -1719,6 +1735,15 @@
 
 ---@class Striker_Dead_AnimBP_C : IcarusCorpseAnimInstance
 ---@field AnimGraph fun(self: Striker_Dead_AnimBP_C, AnimGraph: PoseLink|{})
+
+---@class Tame_Bunny_AnimBP_C : IcarusCreatureAnimInstance
+---@field HasViewTarget boolean
+---@field UseSimulatedEars boolean
+---@field ViewTargetLocation Vector
+---@field AnimGraph fun(self: Tame_Bunny_AnimBP_C, AnimGraph: PoseLink|{})
+---@field BlueprintUpdateAnimation fun(self: Tame_Bunny_AnimBP_C, DeltaTimeX: number)
+---@field EvaluateGraphExposedInputs_ExecuteUbergraph_Tame_Bunny_AnimBP_AnimGraphNode_BlendSpacePlayer_E02D94234979747AB11BB1AC6009DA47 fun(self: Tame_Bunny_AnimBP_C)
+---@field EvaluateGraphExposedInputs_ExecuteUbergraph_Tame_Bunny_AnimBP_AnimGraphNode_ControlRig_8108116B4A1A8D418C7856811B21CFD5 fun(self: Tame_Bunny_AnimBP_C)
 
 ---@class Tamed_Dog_B_AnimBP_C : SK_Wolf_Tamed_AnimBP_C
 

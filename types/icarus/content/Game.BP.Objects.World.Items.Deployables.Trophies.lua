@@ -106,6 +106,15 @@
 ---@class BP_Trophy_Bull_C : BP_DeployableBase_C
 ---@field GFur GFurComponent
 
+---@class BP_Trophy_Bunny_A1_C : BP_DeployableBase_C
+---@field GFur GFurComponent
+
+---@class BP_Trophy_Bunny_A2_C : BP_DeployableBase_C
+---@field GFur GFurComponent
+
+---@class BP_Trophy_Bunny_B1_C : BP_DeployableBase_C
+---@field GFur GFurComponent
+
 ---@class BP_Trophy_Calf_C : BP_DeployableBase_C
 ---@field GFur GFurComponent
 
@@ -195,6 +204,15 @@
 
 ---@class BP_Trophy_Flying_Tank_C : BP_DeployableBase_C
 
+---@class BP_Trophy_Fox_A1_C : BP_DeployableBase_C
+---@field GFur GFurComponent
+
+---@class BP_Trophy_Fox_A2_C : BP_DeployableBase_C
+---@field GFur GFurComponent
+
+---@class BP_Trophy_Fox_A3_C : BP_DeployableBase_C
+---@field GFur GFurComponent
+
 ---@class BP_Trophy_Geothermal_Spider_C : BP_DeployableBase_C
 ---@field GFur GFurComponent
 
@@ -260,6 +278,24 @@
 ---@field ReceiveBeginPlay fun(self: BP_Trophy_LavaHunter_MagmaRock_C)
 
 ---@class BP_Trophy_Lava_Viscid_C : BP_DeployableBase_C
+
+---@class BP_Trophy_Lizard_A1_C : BP_DeployableBase_C
+
+---@class BP_Trophy_Lizard_A2_C : BP_DeployableBase_C
+
+---@class BP_Trophy_Lizard_A3_C : BP_DeployableBase_C
+
+---@class BP_Trophy_Lizard_A4_C : BP_DeployableBase_C
+
+---@class BP_Trophy_Lizard_A5_C : BP_DeployableBase_C
+
+---@class BP_Trophy_Lizard_A6_C : BP_DeployableBase_C
+
+---@class BP_Trophy_Lizard_A7_C : BP_DeployableBase_C
+
+---@class BP_Trophy_Lizard_A8_C : BP_DeployableBase_C
+
+---@class BP_Trophy_Lizard_A9_C : BP_DeployableBase_C
 
 ---@class BP_Trophy_MammothDesert_C : BP_DeployableBase_C
 ---@field GFur GFurComponent
@@ -485,6 +521,14 @@
 
 ---@class BP_Trophy_Terrenus_C : BP_DeployableBase_C
 ---@field GFur GFurComponent
+
+---@class BP_Trophy_Tortoise_A1_C : BP_DeployableBase_C
+
+---@class BP_Trophy_Tortoise_A2_C : BP_DeployableBase_C
+
+---@class BP_Trophy_Tortoise_A3_C : BP_DeployableBase_C
+
+---@class BP_Trophy_Tortoise_A4_C : BP_DeployableBase_C
 
 ---@class BP_Trophy_Tundra_Deer_C : BP_DeployableBase_C
 ---@field GFur GFurComponent

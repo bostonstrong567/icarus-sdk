@@ -176,6 +176,25 @@
 ---@class SK_Bear_Dead_AnimBP_C : IcarusCorpseAnimInstance
 ---@field AnimGraph fun(self: SK_Bear_Dead_AnimBP_C, AnimGraph: PoseLink|{})
 
+---@class SK_Bear_LookAt_CtrlRig_C : ControlRig
+---@field AdditionalTargetHeight number
+---@field DebugTarget boolean
+---@field DoLookAt boolean
+---@field InterpSpeed number
+---@field LookAtDistanceBlendEnd number
+---@field LookAtDistanceBlendStart number
+---@field LookAtInterpSpeedWithTarget number
+---@field LookAtInterpSpeedWithoutTarget number
+---@field LookAtLerp number
+---@field LookAtTargetLocation Vector
+---@field NeckScale number
+
+---@class SK_Bear_Mount_AnimBP_C : IcarusCreatureAnimInstance
+---@field AnimGraph fun(self: SK_Bear_Mount_AnimBP_C, AnimGraph: PoseLink|{})
+---@field ["EvaluateGraphExposedInputs_ExecuteUbergraph_SK-Bear_Mount_AnimBP_AnimGraphNode_BlendListByBool_49D6929B4391B40B4097DEA2072897CD"] fun(self: SK_Bear_Mount_AnimBP_C)
+---@field ["EvaluateGraphExposedInputs_ExecuteUbergraph_SK-Bear_Mount_AnimBP_AnimGraphNode_BlendSpacePlayer_714E6CD141CA2E01D35FEDBB6579867C"] fun(self: SK_Bear_Mount_AnimBP_C)
+---@field ["EvaluateGraphExposedInputs_ExecuteUbergraph_SK-Bear_Mount_AnimBP_AnimGraphNode_BlendSpacePlayer_AEC90B834C1D9A236D0E2ABA68AD5641"] fun(self: SK_Bear_Mount_AnimBP_C)
+
 ---@class SK_Deer_AnimBP_C : IcarusCreatureAnimInstance
 ---@field AnimGraph fun(self: SK_Deer_AnimBP_C, AnimGraph: PoseLink|{})
 ---@field ["EvaluateGraphExposedInputs_ExecuteUbergraph_SK-Deer_AnimBP_AnimGraphNode_BlendSpacePlayer_4D5A5B6C4BC22AA35441F7BC6BC83EE6"] fun(self: SK_Deer_AnimBP_C)

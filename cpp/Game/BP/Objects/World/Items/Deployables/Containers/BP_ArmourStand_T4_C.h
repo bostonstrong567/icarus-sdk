@@ -9,7 +9,7 @@ public:
     UPROPERTY(Transient) FPointerToUberGraphFrame UberGraphFrame;  // 0x07F0, size 0x8
     UPROPERTY(Instanced, BlueprintReadWrite) UBP_IcarusSpotLight_C* BP_IcarusSpotLight;  // 0x07F8, size 0x8
     UPROPERTY(Instanced, BlueprintReadWrite) USkeletalMeshComponent* SK_DEP_Armor_Stand_T4_Case;  // 0x0800, size 0x8
-    UPROPERTY(EditAnywhere, Replicated, ReplicatedUsing, BlueprintReadWrite) bool CaseOpen;  // 0x0808, size 0x1
+    UPROPERTY(EditAnywhere, Replicated, ReplicatedUsing, SaveGame, BlueprintReadWrite) bool CaseOpen;  // 0x0808, size 0x1
     UPROPERTY(EditAnywhere, Replicated, ReplicatedUsing, BlueprintReadWrite) bool IsInteracting;  // 0x0809, size 0x1
     UPROPERTY(EditAnywhere, Replicated, ReplicatedUsing, BlueprintReadWrite) bool DeviceIsOn;  // 0x080A, size 0x1
     UPROPERTY(EditAnywhere, BlueprintReadWrite) bool Repairing;  // 0x080B, size 0x1

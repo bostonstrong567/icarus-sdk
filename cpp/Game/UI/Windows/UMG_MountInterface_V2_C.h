@@ -62,6 +62,7 @@ public:
     UFUNCTION() void BndEvt__UMG_MountInterface_V2_UMG_BasicButton_K2Node_ComponentBoundEvent_5_Clicked__DelegateSignature(UUMG_ButtonBase_C* Button);  // parameters 0x8
     UFUNCTION(BlueprintCallable) void ClosePopup();
     UFUNCTION(BlueprintCosmetic, BlueprintImplementableEvent) void Construct();
+    UFUNCTION(BlueprintCosmetic, BlueprintImplementableEvent) void Destruct();
     UFUNCTION() void ExecuteUbergraph_UMG_MountInterface_V2(int32 EntryPoint);  // parameters 0x4
     UFUNCTION(BlueprintCallable) void InitMountWidgets(AActor* LinkedActor);  // parameters 0x8
     UFUNCTION(BlueprintCallable) void LinkedActorDestroyed(AActor* DestroyedActor);  // parameters 0x8

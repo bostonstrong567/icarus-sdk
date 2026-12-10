@@ -588,12 +588,24 @@
 ---@field EnvironmentalBuildUpChild BPC_EnvironmentalBuildupChild_C
 ---@field EnvironmentalBuildUpChild2 BPC_EnvironmentalBuildupChild_C
 
+---@class BP_Building_Doorframe_Chain_Link_C : BP_Building_Wall_C
+---@field BP_WeatherAudioComponent_Window BP_WeatherAudioComponent_Window_C
+---@field ReceiveBeginPlay fun(self: BP_Building_Doorframe_Chain_Link_C)
+
+---@class BP_Building_Doorframe_Heavy_Glass_C : BP_Building_Wall_C
+---@field BP_WeatherAudioComponent_Window BP_WeatherAudioComponent_Window_C
+---@field ReceiveBeginPlay fun(self: BP_Building_Doorframe_Heavy_Glass_C)
+
 ---@class BP_Building_Floor_C : BP_Building_Base_C
 ---@field BPC_EnvironmentalBuildup BPC_EnvironmentalBuildup_C
 ---@field NS_spreadableFire_floor NiagaraComponent
 ---@field SM_XPlane StaticMeshComponent
 ---@field SM_XPlane1 StaticMeshComponent
 ---@field ShouldRotate fun(self: BP_Building_Floor_C, Direction: RotationalDirections, GridSpaceTrans: Transform|{}, NewBuilding: Class?, HitDistanceFromCenter: number, Dots: Vector|{}, WorldRotToTest: Rotator|{}, GridspaceRotTestAgainst: Rotator|{}, RawHitNormal: Vector|{}, Player: Character?, Shifted: Transform|{}, WantsBlockLikePlacement: boolean, BlockLikePlacementExtra: Transform|{}) Wax refuses this call from Lua.
+
+---@class BP_Building_Floor_Chain_Link_C : BP_Building_Floor_C
+---@field BP_WeatherAudioComponent_Roof BP_WeatherAudioComponent_Roof_C
+---@field ReceiveBeginPlay fun(self: BP_Building_Floor_Chain_Link_C)
 
 ---@class BP_Building_Floor_Clay_Brick_C : BP_Building_Floor_C
 ---@field BP_WeatherAudioComponent_Roof BP_WeatherAudioComponent_Roof_C
@@ -669,6 +681,10 @@
 
 ---@class BP_Building_Floor_Half_Metal_Grate_C : BP_Building_Floor_Half_1_C
 ---@field BP_WeatherAudioComponent_Roof BP_WeatherAudioComponent_Roof_C
+
+---@class BP_Building_Floor_Heavy_Glass_C : BP_Building_Floor_C
+---@field BP_WeatherAudioComponent_Roof BP_WeatherAudioComponent_Roof_C
+---@field ReceiveBeginPlay fun(self: BP_Building_Floor_Heavy_Glass_C)
 
 ---@class BP_Building_Floor_Iron_C : BP_Building_Floor_C
 ---@field BP_WeatherAudioComponent_Roof BP_WeatherAudioComponent_Roof_C
@@ -913,6 +929,10 @@
 ---@field GetBlockingBypass fun(self: BP_Building_Ramp_C, BuildingClass: Class?, BlockingPreRotate: VectorPair[], GridSpaceTransform: Transform|{}, BypassBlocking: VectorPair[])
 ---@field ShouldRotate fun(self: BP_Building_Ramp_C, Direction: RotationalDirections, GridSpaceTrans: Transform|{}, NewBuilding: Class?, HitDistanceFromCenter: number, Dots: Vector|{}, WorldRotToTest: Rotator|{}, GridspaceRotTestAgainst: Rotator|{}, RawHitNormal: Vector|{}, Player: Character?, Shifted: Transform|{}, WantsBlockLikePlacement: boolean, BlockLikePlacementExtra: Transform|{}) Wax refuses this call from Lua.
 
+---@class BP_Building_Ramp_Chain_Link_C : BP_Building_Ramp_C
+---@field BP_WeatherAudioComponent_Roof BP_WeatherAudioComponent_Roof_C
+---@field ReceiveBeginPlay fun(self: BP_Building_Ramp_Chain_Link_C)
+
 ---@class BP_Building_Ramp_Clay_Brick_C : BP_Building_Ramp_C
 ---@field BP_WeatherAudioComponent_Roof BP_WeatherAudioComponent_Roof_C
 ---@field ReceiveBeginPlay fun(self: BP_Building_Ramp_Clay_Brick_C)
@@ -1093,6 +1113,10 @@
 
 ---@class BP_Building_Ramp_Half_2_Wood_Refined_C : BP_Building_Ramp_Half_2_C
 ---@field BP_WeatherAudioComponent_Roof BP_WeatherAudioComponent_Roof_C
+
+---@class BP_Building_Ramp_Heavy_Glass_C : BP_Building_Ramp_C
+---@field BP_WeatherAudioComponent_Roof BP_WeatherAudioComponent_Roof_C
+---@field ReceiveBeginPlay fun(self: BP_Building_Ramp_Heavy_Glass_C)
 
 ---@class BP_Building_Ramp_Iron_C : BP_Building_Ramp_C
 ---@field BP_WeatherAudioComponent_Roof BP_WeatherAudioComponent_Roof_C
@@ -1592,6 +1616,9 @@
 ---@field DecideShifting fun(self: BP_Building_Wall_C, RotationToTest_world_: Rotator|{}, RotationTestingAgainst_gridspace_: Rotator|{}, GridSpaceLOCHitPlaneRot: Transform|{}, Building_Class: Class?, DistanceBetweenHitAndCenter: number, RawHitNormal: Vector|{}, Player: Character?, GridSpaceLOCWithGridSpaceRot: Transform|{}, RelativeRotationEnum: RotationalDirections, WantsBlockLikePlacement: boolean, BlockLikePlacementExtraDelta: Transform|{}) Wax refuses this call from Lua.
 ---@field IsBuildingOutside fun(self: BP_Building_Wall_C): boolean Wax refuses this call from Lua.
 ---@field ShouldRotate fun(self: BP_Building_Wall_C, Direction: RotationalDirections, GridSpaceTrans: Transform|{}, NewBuilding: Class?, HitDistanceFromCenter: number, Dots: Vector|{}, WorldRotToTest: Rotator|{}, GridspaceRotTestAgainst: Rotator|{}, RawHitNormal: Vector|{}, Player: Character?, Shifted: Transform|{}, WantsBlockLikePlacement: boolean, BlockLikePlacementExtra: Transform|{}) Wax refuses this call from Lua.
+
+---@class BP_Building_Wall_Chain_Link_C : BP_Building_Wall_C
+---@field ReceiveBeginPlay fun(self: BP_Building_Wall_Chain_Link_C)
 
 ---@class BP_Building_Wall_Curved_Half_L_Brick_C : BP_Building_Wall_Curved_Half_L_C
 
@@ -2114,6 +2141,9 @@
 
 ---@class BP_Building_Wall_Half_Angle_Right_Wood_Refined_C : BP_Building_Wall_Half_Angle_R_C
 ---@field ReceiveBeginPlay fun(self: BP_Building_Wall_Half_Angle_Right_Wood_Refined_C)
+
+---@class BP_Building_Wall_Heavy_Glass_C : BP_Building_Wall_C
+---@field ReceiveBeginPlay fun(self: BP_Building_Wall_Heavy_Glass_C)
 
 ---@class BP_Building_Wall_Solid_Clay_Brick_C : BP_Building_Wall_C
 ---@field NS_spreadableFire_wall NiagaraComponent

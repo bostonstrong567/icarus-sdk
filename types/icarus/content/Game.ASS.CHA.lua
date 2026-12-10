@@ -61,6 +61,9 @@
 ---@field Casted boolean
 ---@field CharacterRef BP_IcarusPlayerCharacterSurvival_C
 ---@field CorpseCarryAnim AnimSequence
+---@field CorpseHandIKTarget_L Vector
+---@field CorpseHandIKTarget_R Vector
+---@field CorpseHandIKTargets string[]
 ---@field CrouchWalkDirectionBlendTime number
 ---@field CurrentFocusable FocusableComponent
 ---@field CurrentVelocity Vector
@@ -232,6 +235,8 @@
 ---@field EvaluateGraphExposedInputs_ExecuteUbergraph_CHA_3RD_MAL_01_AnimBP_AnimGraphNode_TransitionResult_E1CB02254E7ACF93C4922BB90B249D6D fun(self: CHA_3RD_MAL_01_AnimBP_C)
 ---@field EvaluateGraphExposedInputs_ExecuteUbergraph_CHA_3RD_MAL_01_AnimBP_AnimGraphNode_TransitionResult_EC5710934BFFEBC77F5FAD8CF1C7B1E6 fun(self: CHA_3RD_MAL_01_AnimBP_C)
 ---@field EvaluateGraphExposedInputs_ExecuteUbergraph_CHA_3RD_MAL_01_AnimBP_AnimGraphNode_TransitionResult_ECC663A24654001E51A954B667033E17 fun(self: CHA_3RD_MAL_01_AnimBP_C)
+---@field EvaluateGraphExposedInputs_ExecuteUbergraph_CHA_3RD_MAL_01_AnimBP_AnimGraphNode_TwoBoneIK_158CD6A348F8A5E832954A9AA33606BD fun(self: CHA_3RD_MAL_01_AnimBP_C)
+---@field EvaluateGraphExposedInputs_ExecuteUbergraph_CHA_3RD_MAL_01_AnimBP_AnimGraphNode_TwoBoneIK_49D0AC3348A1B6C6E9ACC9A742A9E73B fun(self: CHA_3RD_MAL_01_AnimBP_C)
 ---@field EvaluateGraphExposedInputs_ExecuteUbergraph_CHA_3RD_MAL_01_AnimBP_AnimGraphNode_TwoWayBlend_13352FE34BD99B7805731FB21795BA24 fun(self: CHA_3RD_MAL_01_AnimBP_C)
 ---@field GetIdleAnimation fun(self: CHA_3RD_MAL_01_AnimBP_C): AnimSequence
 ---@field GetSpineBendAlpha fun(self: CHA_3RD_MAL_01_AnimBP_C, Alpha: number)

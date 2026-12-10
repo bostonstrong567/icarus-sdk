@@ -1,6 +1,6 @@
 // /Game/UI/Components/FieldGuide/UMG_FieldGuide_DLCCheckbox.UMG_FieldGuide_DLCCheckbox_C
 // Derives from: UUserWidget > UWidget > UVisual > UObject
-// size 0x2B0, a blueprint class, widget
+// size 0x2C8, a blueprint class, widget
 
 UCLASS(EditInlineNew, Config=Engine)
 class UUMG_FieldGuide_DLCCheckbox_C : public UUserWidget
@@ -13,6 +13,7 @@ public:
     UPROPERTY(Instanced, BlueprintReadWrite) UTextBlock* FeatureLevelText;  // 0x0280, size 0x8
     UPROPERTY(EditAnywhere, BlueprintReadWrite) FFeatureLevelsRowHandle FeatureLevel;  // 0x0288, size 0x18
     UPROPERTY(EditAnywhere, BlueprintAssignable, BlueprintReadWrite) FCheckboxClicked CheckboxClicked;  // 0x02A0, size 0x10
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) FText TextOverride;  // 0x02B0, size 0x18
 
     UFUNCTION() void BndEvt__UMG_FieldGuide_DLCCheckbox_Button_63_K2Node_ComponentBoundEvent_1_OnButtonClickedEvent__DelegateSignature();
     UFUNCTION() void BndEvt__UMG_FieldGuide_DLCCheckbox_CheckButton_K2Node_ComponentBoundEvent_2_OnButtonHoverEvent__DelegateSignature();

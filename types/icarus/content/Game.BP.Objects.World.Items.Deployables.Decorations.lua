@@ -20,6 +20,23 @@
 ---@class BP_Birdbath_Iron_C : BP_DeployableBase_C
 ---@field StaticMesh StaticMeshComponent
 
+---@class BP_Birdhouse_Floor_C : BP_DeployableBase_C
+---@field AnimHandle TimerHandle
+---@field PaintName string
+---@field Paintable PaintableComponent
+---@field SK_Bird_Small SkeletalMeshComponent
+---@field IcarusBeginPlay fun(self: BP_Birdhouse_Floor_C)
+---@field OnBlendOut_8783DC41408C0BD91C852BBA38C6482F fun(self: BP_Birdhouse_Floor_C, NotifyName: string, Notify: AnimNotify?)
+---@field OnCompleted_8783DC41408C0BD91C852BBA38C6482F fun(self: BP_Birdhouse_Floor_C, NotifyName: string, Notify: AnimNotify?)
+---@field OnInterrupted_8783DC41408C0BD91C852BBA38C6482F fun(self: BP_Birdhouse_Floor_C, NotifyName: string, Notify: AnimNotify?)
+---@field OnNotifyBegin_8783DC41408C0BD91C852BBA38C6482F fun(self: BP_Birdhouse_Floor_C, NotifyName: string, Notify: AnimNotify?)
+---@field OnNotifyEnd_8783DC41408C0BD91C852BBA38C6482F fun(self: BP_Birdhouse_Floor_C, NotifyName: string, Notify: AnimNotify?)
+---@field OnPaintColourChange fun(self: BP_Birdhouse_Floor_C, NewColour: PaintColoursRowHandle|{})
+---@field PlayEffects fun(self: BP_Birdhouse_Floor_C)
+---@field ReceiveBeginPlay fun(self: BP_Birdhouse_Floor_C)
+
+---@class BP_Birdhouse_Wall_C : BP_Birdhouse_Floor_C
+
 ---@class BP_Brutalist_Bookshelf_C : BP_DeployableContainerBase_C
 
 ---@class BP_Brutalist_Cabinet_C : BP_DeployableContainerBase_C
@@ -85,6 +102,14 @@
 ---@class BP_Butter_Churn_C : BP_DeployableBase_C
 
 ---@class BP_Butter_Churn_Large_C : BP_DeployableBase_C
+
+---@class BP_Butterfly_Hutch_C : BP_DeployableBase_C
+---@field NS_Butterfly NiagaraComponent
+---@field PaintName string
+---@field Paintable PaintableComponent
+---@field IcarusBeginPlay fun(self: BP_Butterfly_Hutch_C)
+---@field OnPaintColourChange fun(self: BP_Butterfly_Hutch_C, NewColour: PaintColoursRowHandle|{})
+---@field ReceiveBeginPlay fun(self: BP_Butterfly_Hutch_C)
 
 ---@class BP_Carved_Bookshelf_C : BP_DeployableContainerBase_C
 
@@ -898,6 +923,18 @@
 ---@class BP_Supporters_Sign_D_C : BP_Supporters_Sign_C
 
 ---@class BP_Swing_Chair_C : BP_ChairBase_C
+
+---@class BP_Terrarium_A_C : BP_DeployableBase_C
+---@field SM_DCO_Terrarium_Glass StaticMeshComponent
+---@field ReceiveBeginPlay fun(self: BP_Terrarium_A_C)
+
+---@class BP_Terrarium_B_C : BP_DeployableBase_C
+---@field SM_DCO_Terrarium_Glass StaticMeshComponent
+---@field ReceiveBeginPlay fun(self: BP_Terrarium_B_C)
+
+---@class BP_Terrarium_C_C : BP_DeployableBase_C
+---@field SM_DCO_Terrarium_Glass StaticMeshComponent
+---@field ReceiveBeginPlay fun(self: BP_Terrarium_C_C)
 
 ---@class BP_Vintage_Jar_A_C : BP_DeployableBase_C
 ---@field ReceiveBeginPlay fun(self: BP_Vintage_Jar_A_C)

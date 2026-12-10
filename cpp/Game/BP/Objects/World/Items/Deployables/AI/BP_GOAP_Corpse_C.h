@@ -1,6 +1,6 @@
 // /Game/BP/Objects/World/Items/Deployables/AI/BP_GOAP_Corpse.BP_GOAP_Corpse_C
 // Derives from: AIcarusGOAPCorpseBase > AIcarusCorpse > ASkeletalItem > AIcarusItem > AIcarusActor > AActor > UObject
-// size 0x799, a blueprint class, blueprint
+// size 0x7B0, a blueprint class, blueprint
 
 UCLASS(Config=Engine)
 class ABP_GOAP_Corpse_C : public AIcarusGOAPCorpseBase, public ISlotableItem, public IBP_SecondaryWidgetInterface_C
@@ -43,6 +43,7 @@ public:
     UPROPERTY(EditAnywhere, Replicated, ReplicatedUsing, SaveGame, BlueprintReadWrite) int32 CosmeticSkinIndex;  // 0x077C, size 0x4
     UPROPERTY(EditAnywhere, BlueprintReadWrite) FItemRewardsRowHandle BlackmarketRewards;  // 0x0780, size 0x18
     UPROPERTY(EditAnywhere, Replicated, BlueprintReadWrite) bool AddDecayingCorpseModifier;  // 0x0798, size 0x1
+    UPROPERTY(EditAnywhere, BlueprintReadWrite) TArray<FName> HandIKTargets;  // 0x07A0, size 0x10
 
     UFUNCTION(BlueprintCallable) void AddSessionFlagItems(TArray<FItemData>& Items);  // parameters 0x10
     UFUNCTION(BlueprintCallable) void ApplyRottingModifier();

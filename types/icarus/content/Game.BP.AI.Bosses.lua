@@ -687,9 +687,10 @@
 ---@field Received_NotifyBegin fun(self: BP_NotifyState_SetBlackboardBool_C, MeshComp: SkeletalMeshComponent?, Animation: AnimSequenceBase?, TotalDuration: number): boolean
 ---@field Received_NotifyEnd fun(self: BP_NotifyState_SetBlackboardBool_C, MeshComp: SkeletalMeshComponent?, Animation: AnimSequenceBase?): boolean
 
----@class BP_PlantMinion_Ranged_Needles_C : SkeletalProjectile
+---@class BP_PlantMinion_Ranged_Spores_C : SkeletalProjectile
 ---@field NS_Sandworm_SpitProjectile_FX NiagaraComponent
----@field OnProjectileDeactivated fun(self: BP_PlantMinion_Ranged_Needles_C)
+---@field OnProjectileActivated fun(self: BP_PlantMinion_Ranged_Spores_C)
+---@field OnProjectileDeactivated fun(self: BP_PlantMinion_Ranged_Spores_C)
 
 ---@class BP_PlantMinion_Spore_Spores_C : SkeletalProjectile
 ---@field NS_Sandworm_SpitProjectile_FX NiagaraComponent

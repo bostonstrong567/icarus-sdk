@@ -126,6 +126,28 @@
 ---@field GenericActionWithCharacter fun(self: BP_FillettingStation_C, Character: IcarusPlayerCharacter?)
 ---@field GeneticActionInt fun(self: BP_FillettingStation_C, Data: integer)
 
+---@class BP_Fish_Pond_C : BP_Aquarium_C
+---@field BP_IcarusPointLight BP_IcarusPointLight_C
+---@field BP_IcarusPointLight1 BP_IcarusPointLight_C
+---@field FMODAudio FMODAudioComponent
+---@field FoliageCull StaticMeshComponent
+---@field FuelInventory Inventory
+---@field NS_WaterMoving NiagaraComponent
+---@field SM_CF_LilyPad_01 StaticMeshComponent
+---@field SM_DCO_Fish_Pond_Water StaticMeshComponent
+---@field SM_SW_ReedA_01 StaticMeshComponent
+---@field SM_SW_ReedA_02 StaticMeshComponent
+---@field SM_SW_ReedA_03 StaticMeshComponent
+---@field WaterfallMaterialIndex integer
+---@field UpdateEffectsState fun(self: BP_Fish_Pond_C)
+
+---@class BP_Fish_Pond_LRG_C : BP_Fish_Pond_C
+---@field Creek FMODAudioComponent
+---@field FuelInventory_0 Inventory
+---@field SM_CF_LilyPad_02 StaticMeshComponent
+---@field SM_SW_ReedA_04 StaticMeshComponent
+---@field SM_SW_ReedA_05 StaticMeshComponent
+
 ---@class BP_Fish_Wall_Mount_C : BP_DeployableBase_C
 ---@field Camera CameraComponent
 ---@field ComfortModifierUID integer

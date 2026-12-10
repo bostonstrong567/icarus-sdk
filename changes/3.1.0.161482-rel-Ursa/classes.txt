@@ -1,0 +1,219 @@
+Old: the model of build 6a7d83f66e66474382b02b6fb2a934c6-1 written 2026-12-04 01:29
+New: the model of build 6b97b0cc90ac47f8ba4c020afe37f770-1 written 2026-12-10 22:28
+Classes: 144 added, 0 removed, 1 renamed, 13 changed
+Structs: 0 added, 0 removed, 0 renamed, 0 changed
+Enums: 0 added, 0 removed, 0 renamed, 0 changed
++ class /Game/ASS/CRE/Bird_Small/SK_CRE_Kea_Skeleton_AnimBP.SK_CRE_Kea_Skeleton_AnimBP_C : AnimInstance
++ class /Game/ASS/CRE/Fox_Red/SK_Fox_Tamed_AnimBP.SK_Fox_Tamed_AnimBP_C : SK-Wolf_Tamed_AnimBP_C
++ class /Game/ASS/CRE/Lizard_Pet/SK_CRE_Lizard_AnimBP.SK_CRE_Lizard_AnimBP_C : SK_CRE_Komodo_AnimBP_C
++ class /Game/ASS/CRE/Rabbit/SK_CRE_PAS_Rabbit_LookAt_CtrlRig.SK_CRE_PAS_Rabbit_LookAt_CtrlRig_C : ControlRig
++ class /Game/ASS/CRE/Rabbit/Tame_Bunny_AnimBP.Tame_Bunny_AnimBP_C : IcarusCreatureAnimInstance
++ class /Game/ASS/CRE/Tortoise_Pet/SK_CRE_Tortoise_AnimBP.SK_CRE_Tortoise_AnimBP_C : SK_CRE_Tank_AnimBP_C
++ class /Game/BP/AI/Basic/Caves/BP_WildBeeHive_Tree_Mission.BP_WildBeeHive_Tree_Mission_C : BP_WildBeeHive_Tree_C
++ class /Game/BP/Building/Chain_Link/BP_Building_Doorframe_Chain_Link.BP_Building_Doorframe_Chain_Link_C : BP_Building_Wall_C
++ class /Game/BP/Building/Chain_Link/BP_Building_Floor_Chain_Link.BP_Building_Floor_Chain_Link_C : BP_Building_Floor_C
++ class /Game/BP/Building/Chain_Link/BP_Building_Ramp_Chain_Link.BP_Building_Ramp_Chain_Link_C : BP_Building_Ramp_C
++ class /Game/BP/Building/Chain_Link/BP_Building_Wall_Chain_Link.BP_Building_Wall_Chain_Link_C : BP_Building_Wall_C
++ class /Game/BP/Building/Heavy_Glass/BP_Building_Doorframe_Heavy_Glass.BP_Building_Doorframe_Heavy_Glass_C : BP_Building_Wall_C
++ class /Game/BP/Building/Heavy_Glass/BP_Building_Floor_Heavy_Glass.BP_Building_Floor_Heavy_Glass_C : BP_Building_Floor_C
++ class /Game/BP/Building/Heavy_Glass/BP_Building_Ramp_Heavy_Glass.BP_Building_Ramp_Heavy_Glass_C : BP_Building_Ramp_C
++ class /Game/BP/Building/Heavy_Glass/BP_Building_Wall_Heavy_Glass.BP_Building_Wall_Heavy_Glass_C : BP_Building_Wall_C
++ class /Game/BP/Mounts/BP_Mount_Bear.BP_Mount_Bear_C : BP_Mount_Base_C
++ class /Game/BP/Mounts/BP_Mount_Bear_Mission.BP_Mount_Bear_Mission_C : BP_Mount_Bear_C
++ class /Game/BP/Mounts/BP_Tame_Bunny_A.BP_Tame_Bunny_A_C : BP_Tame_Base_C
++ class /Game/BP/Mounts/BP_Tame_Bunny_B.BP_Tame_Bunny_B_C : BP_Tame_Base_C
++ class /Game/BP/Mounts/BP_Tame_Fox_A.BP_Tame_Fox_A_C : BP_Tame_Base_C
++ class /Game/BP/Mounts/BP_Tame_Lizard_A.BP_Tame_Lizard_A_C : BP_Tame_Base_C
++ class /Game/BP/Mounts/BP_Tame_Tortoise_A.BP_Tame_Tortoise_A_C : BP_Tame_Base_C
++ class /Game/BP/Objects/World/Items/Deployables/AI/BP_Tame_Bunny_A_Corpse.BP_Tame_Bunny_A_Corpse_C : BP_GOAP_Corpse_C
++ class /Game/BP/Objects/World/Items/Deployables/AI/BP_Tame_Bunny_B_Corpse.BP_Tame_Bunny_B_Corpse_C : BP_GOAP_Corpse_C
++ class /Game/BP/Objects/World/Items/Deployables/AI/BP_Tame_Fox_A_Corpse.BP_Tame_Fox_A_Corpse_C : BP_GOAP_Corpse_C
++ class /Game/BP/Objects/World/Items/Deployables/AI/BP_Tame_Lizard_A_Corpse.BP_Tame_Lizard_A_Corpse_C : BP_GOAP_Corpse_C
++ class /Game/BP/Objects/World/Items/Deployables/AI/BP_Tame_Tortoise_A_Corpse.BP_Tame_Tortoise_A_Corpse_C : BP_GOAP_Corpse_C
++ class /Game/BP/Objects/World/Items/Deployables/CraftingBenches/BP_NPC_Rancher.BP_NPC_Rancher_C : BP_NPC_Trader_C
++ class /Game/BP/Objects/World/Items/Deployables/Decorations/BP_Birdhouse_Floor.BP_Birdhouse_Floor_C : BP_DeployableBase_C
++ class /Game/BP/Objects/World/Items/Deployables/Decorations/BP_Birdhouse_Wall.BP_Birdhouse_Wall_C : BP_Birdhouse_Floor_C
++ class /Game/BP/Objects/World/Items/Deployables/Decorations/BP_Butterfly_Hutch.BP_Butterfly_Hutch_C : BP_DeployableBase_C
++ class /Game/BP/Objects/World/Items/Deployables/Decorations/BP_Terrarium_A.BP_Terrarium_A_C : BP_DeployableBase_C
++ class /Game/BP/Objects/World/Items/Deployables/Decorations/BP_Terrarium_B.BP_Terrarium_B_C : BP_DeployableBase_C
++ class /Game/BP/Objects/World/Items/Deployables/Decorations/BP_Terrarium_C.BP_Terrarium_C_C : BP_DeployableBase_C
++ class /Game/BP/Objects/World/Items/Deployables/Fishing/BP_Fish_Pond.BP_Fish_Pond_C : BP_Aquarium_C
++ class /Game/BP/Objects/World/Items/Deployables/Fishing/BP_Fish_Pond_LRG.BP_Fish_Pond_LRG_C : BP_Fish_Pond_C
++ class /Game/BP/Objects/World/Items/Deployables/Prop/BP_Garden_Waterfall.BP_Garden_Waterfall_C : BP_Deployable_PowerToggleableBase_C
++ class /Game/BP/Objects/World/Items/Deployables/Prop/BP_Prop_Faux_Log_A.BP_Prop_Faux_Log_A_C : BP_DeployableBase_C
++ class /Game/BP/Objects/World/Items/Deployables/Prop/BP_Prop_Faux_Log_B.BP_Prop_Faux_Log_B_C : BP_DeployableBase_C
++ class /Game/BP/Objects/World/Items/Deployables/Prop/BP_Prop_Faux_Log_C.BP_Prop_Faux_Log_C_C : BP_DeployableBase_C
++ class /Game/BP/Objects/World/Items/Deployables/Prop/BP_Prop_Faux_Log_D.BP_Prop_Faux_Log_D_C : BP_DeployableBase_C
++ class /Game/BP/Objects/World/Items/Deployables/Prop/BP_Prop_Faux_Log_E.BP_Prop_Faux_Log_E_C : BP_DeployableBase_C
++ class /Game/BP/Objects/World/Items/Deployables/Prop/BP_Prop_Faux_Log_F.BP_Prop_Faux_Log_F_C : BP_DeployableBase_C
++ class /Game/BP/Objects/World/Items/Deployables/Prop/BP_Prop_Faux_Log_G.BP_Prop_Faux_Log_G_C : BP_DeployableBase_C
++ class /Game/BP/Objects/World/Items/Deployables/Prop/BP_Prop_Faux_Rock_Arctic_A.BP_Prop_Faux_Rock_Arctic_A_C : BP_DeployableBase_C
++ class /Game/BP/Objects/World/Items/Deployables/Prop/BP_Prop_Faux_Rock_Arctic_B.BP_Prop_Faux_Rock_Arctic_B_C : BP_DeployableBase_C
++ class /Game/BP/Objects/World/Items/Deployables/Prop/BP_Prop_Faux_Rock_Arctic_C.BP_Prop_Faux_Rock_Arctic_C_C : BP_DeployableBase_C
++ class /Game/BP/Objects/World/Items/Deployables/Prop/BP_Prop_Faux_Rock_Arctic_D.BP_Prop_Faux_Rock_Arctic_D_C : BP_DeployableBase_C
++ class /Game/BP/Objects/World/Items/Deployables/Prop/BP_Prop_Faux_Rock_Arctic_E.BP_Prop_Faux_Rock_Arctic_E_C : BP_DeployableBase_C
++ class /Game/BP/Objects/World/Items/Deployables/Prop/BP_Prop_Faux_Rock_Arctic_F.BP_Prop_Faux_Rock_Arctic_F_C : BP_DeployableBase_C
++ class /Game/BP/Objects/World/Items/Deployables/Prop/BP_Prop_Faux_Rock_Arctic_G.BP_Prop_Faux_Rock_Arctic_G_C : BP_DeployableBase_C
++ class /Game/BP/Objects/World/Items/Deployables/Prop/BP_Prop_Faux_Rock_Arctic_H.BP_Prop_Faux_Rock_Arctic_H_C : BP_DeployableBase_C
++ class /Game/BP/Objects/World/Items/Deployables/Prop/BP_Prop_Faux_Rock_Arctic_I.BP_Prop_Faux_Rock_Arctic_I_C : BP_DeployableBase_C
++ class /Game/BP/Objects/World/Items/Deployables/Prop/BP_Prop_Faux_Rock_Desert_A.BP_Prop_Faux_Rock_Desert_A_C : BP_DeployableBase_C
++ class /Game/BP/Objects/World/Items/Deployables/Prop/BP_Prop_Faux_Rock_Desert_B.BP_Prop_Faux_Rock_Desert_B_C : BP_DeployableBase_C
++ class /Game/BP/Objects/World/Items/Deployables/Prop/BP_Prop_Faux_Rock_Desert_C.BP_Prop_Faux_Rock_Desert_C_C : BP_DeployableBase_C
++ class /Game/BP/Objects/World/Items/Deployables/Prop/BP_Prop_Faux_Rock_Desert_D.BP_Prop_Faux_Rock_Desert_D_C : BP_DeployableBase_C
++ class /Game/BP/Objects/World/Items/Deployables/Prop/BP_Prop_Faux_Rock_Desert_E.BP_Prop_Faux_Rock_Desert_E_C : BP_DeployableBase_C
++ class /Game/BP/Objects/World/Items/Deployables/Prop/BP_Prop_Faux_Rock_Desert_F.BP_Prop_Faux_Rock_Desert_F_C : BP_DeployableBase_C
++ class /Game/BP/Objects/World/Items/Deployables/Prop/BP_Prop_Faux_Rock_Desert_G.BP_Prop_Faux_Rock_Desert_G_C : BP_DeployableBase_C
++ class /Game/BP/Objects/World/Items/Deployables/Prop/BP_Prop_Faux_Rock_Desert_H.BP_Prop_Faux_Rock_Desert_H_C : BP_DeployableBase_C
++ class /Game/BP/Objects/World/Items/Deployables/Prop/BP_Prop_Faux_Rock_Desert_I.BP_Prop_Faux_Rock_Desert_I_C : BP_DeployableBase_C
++ class /Game/BP/Objects/World/Items/Deployables/Prop/BP_Prop_Faux_Rock_Desert_J.BP_Prop_Faux_Rock_Desert_J_C : BP_DeployableBase_C
++ class /Game/BP/Objects/World/Items/Deployables/Prop/BP_Prop_Faux_Rock_Forest_A.BP_Prop_Faux_Rock_Forest_A_C : BP_DeployableBase_C
++ class /Game/BP/Objects/World/Items/Deployables/Prop/BP_Prop_Faux_Rock_Forest_B.BP_Prop_Faux_Rock_Forest_B_C : BP_DeployableBase_C
++ class /Game/BP/Objects/World/Items/Deployables/Prop/BP_Prop_Faux_Rock_Forest_C.BP_Prop_Faux_Rock_Forest_C_C : BP_DeployableBase_C
++ class /Game/BP/Objects/World/Items/Deployables/Prop/BP_Prop_Faux_Rock_Forest_D.BP_Prop_Faux_Rock_Forest_D_C : BP_DeployableBase_C
++ class /Game/BP/Objects/World/Items/Deployables/Prop/BP_Prop_Faux_Rock_Forest_E.BP_Prop_Faux_Rock_Forest_E_C : BP_DeployableBase_C
++ class /Game/BP/Objects/World/Items/Deployables/Prop/BP_Prop_Faux_Rock_Forest_F.BP_Prop_Faux_Rock_Forest_F_C : BP_DeployableBase_C
++ class /Game/BP/Objects/World/Items/Deployables/Prop/BP_Prop_Faux_Rock_Forest_G.BP_Prop_Faux_Rock_Forest_G_C : BP_DeployableBase_C
++ class /Game/BP/Objects/World/Items/Deployables/Prop/BP_Prop_Faux_Rock_Forest_H.BP_Prop_Faux_Rock_Forest_H_C : BP_DeployableBase_C
++ class /Game/BP/Objects/World/Items/Deployables/Prop/BP_Prop_Faux_Rock_Forest_I.BP_Prop_Faux_Rock_Forest_I_C : BP_DeployableBase_C
++ class /Game/BP/Objects/World/Items/Deployables/Prop/BP_Prop_Faux_Rock_Mossy_A.BP_Prop_Faux_Rock_Mossy_A_C : BP_DeployableBase_C
++ class /Game/BP/Objects/World/Items/Deployables/Prop/BP_Prop_Faux_Rock_Mossy_B.BP_Prop_Faux_Rock_Mossy_B_C : BP_DeployableBase_C
++ class /Game/BP/Objects/World/Items/Deployables/Prop/BP_Prop_Faux_Rock_Mossy_C.BP_Prop_Faux_Rock_Mossy_C_C : BP_DeployableBase_C
++ class /Game/BP/Objects/World/Items/Deployables/Prop/BP_Prop_Faux_Rock_Mossy_D.BP_Prop_Faux_Rock_Mossy_D_C : BP_DeployableBase_C
++ class /Game/BP/Objects/World/Items/Deployables/Prop/BP_Prop_Faux_Rock_Mossy_E.BP_Prop_Faux_Rock_Mossy_E_C : BP_DeployableBase_C
++ class /Game/BP/Objects/World/Items/Deployables/Prop/BP_Prop_Faux_Rock_Mossy_F.BP_Prop_Faux_Rock_Mossy_F_C : BP_DeployableBase_C
++ class /Game/BP/Objects/World/Items/Deployables/Prop/BP_Prop_Faux_Rock_Mossy_G.BP_Prop_Faux_Rock_Mossy_G_C : BP_DeployableBase_C
++ class /Game/BP/Objects/World/Items/Deployables/Prop/BP_Prop_Faux_Rock_Mossy_H.BP_Prop_Faux_Rock_Mossy_H_C : BP_DeployableBase_C
++ class /Game/BP/Objects/World/Items/Deployables/Prop/BP_Prop_Faux_Rock_Mossy_I.BP_Prop_Faux_Rock_Mossy_I_C : BP_DeployableBase_C
++ class /Game/BP/Objects/World/Items/Deployables/Prop/BP_Prop_Faux_Rock_Volcanic_A.BP_Prop_Faux_Rock_Volcanic_A_C : BP_DeployableBase_C
++ class /Game/BP/Objects/World/Items/Deployables/Prop/BP_Prop_Faux_Rock_Volcanic_B.BP_Prop_Faux_Rock_Volcanic_B_C : BP_DeployableBase_C
++ class /Game/BP/Objects/World/Items/Deployables/Prop/BP_Prop_Faux_Rock_Volcanic_C.BP_Prop_Faux_Rock_Volcanic_C_C : BP_DeployableBase_C
++ class /Game/BP/Objects/World/Items/Deployables/Prop/BP_Prop_Faux_Rock_Volcanic_D.BP_Prop_Faux_Rock_Volcanic_D_C : BP_DeployableBase_C
++ class /Game/BP/Objects/World/Items/Deployables/Prop/BP_Prop_Faux_Rock_Volcanic_E.BP_Prop_Faux_Rock_Volcanic_E_C : BP_DeployableBase_C
++ class /Game/BP/Objects/World/Items/Deployables/Prop/BP_Prop_Faux_Rock_Volcanic_F.BP_Prop_Faux_Rock_Volcanic_F_C : BP_DeployableBase_C
++ class /Game/BP/Objects/World/Items/Deployables/Prop/BP_Prop_Faux_Rock_Volcanic_G.BP_Prop_Faux_Rock_Volcanic_G_C : BP_DeployableBase_C
++ class /Game/BP/Objects/World/Items/Deployables/Prop/BP_Prop_Faux_Rock_Volcanic_H.BP_Prop_Faux_Rock_Volcanic_H_C : BP_DeployableBase_C
++ class /Game/BP/Objects/World/Items/Deployables/Prop/BP_Prop_Faux_Rock_Volcanic_I.BP_Prop_Faux_Rock_Volcanic_I_C : BP_DeployableBase_C
++ class /Game/BP/Objects/World/Items/Deployables/Prop/BP_Prop_Faux_Rock_Volcanic_J.BP_Prop_Faux_Rock_Volcanic_J_C : BP_DeployableBase_C
++ class /Game/BP/Objects/World/Items/Deployables/Prop/BP_Prop_Faux_Rock_Volcanic_K.BP_Prop_Faux_Rock_Volcanic_K_C : BP_DeployableBase_C
++ class /Game/BP/Objects/World/Items/Deployables/Prop/BP_Prop_Faux_Rock_Volcanic_L.BP_Prop_Faux_Rock_Volcanic_L_C : BP_DeployableBase_C
++ class /Game/BP/Objects/World/Items/Deployables/Trophies/BP_Trophy_Bunny_A1.BP_Trophy_Bunny_A1_C : BP_DeployableBase_C
++ class /Game/BP/Objects/World/Items/Deployables/Trophies/BP_Trophy_Bunny_A2.BP_Trophy_Bunny_A2_C : BP_DeployableBase_C
++ class /Game/BP/Objects/World/Items/Deployables/Trophies/BP_Trophy_Bunny_B1.BP_Trophy_Bunny_B1_C : BP_DeployableBase_C
++ class /Game/BP/Objects/World/Items/Deployables/Trophies/BP_Trophy_Fox_A1.BP_Trophy_Fox_A1_C : BP_DeployableBase_C
++ class /Game/BP/Objects/World/Items/Deployables/Trophies/BP_Trophy_Fox_A2.BP_Trophy_Fox_A2_C : BP_DeployableBase_C
++ class /Game/BP/Objects/World/Items/Deployables/Trophies/BP_Trophy_Fox_A3.BP_Trophy_Fox_A3_C : BP_DeployableBase_C
++ class /Game/BP/Objects/World/Items/Deployables/Trophies/BP_Trophy_Lizard_A1.BP_Trophy_Lizard_A1_C : BP_DeployableBase_C
++ class /Game/BP/Objects/World/Items/Deployables/Trophies/BP_Trophy_Lizard_A2.BP_Trophy_Lizard_A2_C : BP_DeployableBase_C
++ class /Game/BP/Objects/World/Items/Deployables/Trophies/BP_Trophy_Lizard_A3.BP_Trophy_Lizard_A3_C : BP_DeployableBase_C
++ class /Game/BP/Objects/World/Items/Deployables/Trophies/BP_Trophy_Lizard_A4.BP_Trophy_Lizard_A4_C : BP_DeployableBase_C
++ class /Game/BP/Objects/World/Items/Deployables/Trophies/BP_Trophy_Lizard_A5.BP_Trophy_Lizard_A5_C : BP_DeployableBase_C
++ class /Game/BP/Objects/World/Items/Deployables/Trophies/BP_Trophy_Lizard_A6.BP_Trophy_Lizard_A6_C : BP_DeployableBase_C
++ class /Game/BP/Objects/World/Items/Deployables/Trophies/BP_Trophy_Lizard_A7.BP_Trophy_Lizard_A7_C : BP_DeployableBase_C
++ class /Game/BP/Objects/World/Items/Deployables/Trophies/BP_Trophy_Lizard_A8.BP_Trophy_Lizard_A8_C : BP_DeployableBase_C
++ class /Game/BP/Objects/World/Items/Deployables/Trophies/BP_Trophy_Lizard_A9.BP_Trophy_Lizard_A9_C : BP_DeployableBase_C
++ class /Game/BP/Objects/World/Items/Deployables/Trophies/BP_Trophy_Tortoise_A1.BP_Trophy_Tortoise_A1_C : BP_DeployableBase_C
++ class /Game/BP/Objects/World/Items/Deployables/Trophies/BP_Trophy_Tortoise_A2.BP_Trophy_Tortoise_A2_C : BP_DeployableBase_C
++ class /Game/BP/Objects/World/Items/Deployables/Trophies/BP_Trophy_Tortoise_A3.BP_Trophy_Tortoise_A3_C : BP_DeployableBase_C
++ class /Game/BP/Objects/World/Items/Deployables/Trophies/BP_Trophy_Tortoise_A4.BP_Trophy_Tortoise_A4_C : BP_DeployableBase_C
++ class /Game/BP/Objects/World/Items/Weapons/BP_SkeletalItem_PaintRoller.BP_SkeletalItem_PaintRoller_C : BP_SkeletalItem_Paintbrush_C
++ class /Game/BP/Objects/World/Items/Weapons/BP_SkeletalItem_Paintbrush.BP_SkeletalItem_Paintbrush_C : SkeletalItem
++ class /Game/BP/Objects/World/Items/WorldObjects/Missions/BP_Mission_Bear_Delivered.BP_Mission_Bear_Delivered_C : BP_ContainerBase_C
++ class /Game/BP/Objects/World/Items/WorldObjects/Missions/BP_Mission_Bear_Delivery.BP_Mission_Bear_Delivery_C : BP_ContainerBase_C
++ class /Game/BP/Objects/World/Items/WorldObjects/Missions/BP_Wildlife_Cage_Door.BP_Wildlife_Cage_Door_C : BP_SecurityDoor_C
++ class /Game/BP/Objects/World/Items/WorldObjects/Missions/NPCs/BP_Mission_NPC_Rancher.BP_Mission_NPC_Rancher_C : BP_Mission_NPC_C
++ class /Game/BP/Quests/Common/BPQ_Common_Arrival_Subquests.BPQ_Common_Arrival_Subquests_C : Quest
++ class /Game/BP/Quests/NPC/Wildlife/BPQ_OLY_SQ_Wildlife.BPQ_OLY_SQ_Wildlife_C : Quest
++ class /Game/BP/Quests/NPC/Wildlife/BPQ_OLY_SQ_Wildlife_Echo.BPQ_OLY_SQ_Wildlife_Echo_C : Quest
++ class /Game/BP/Quests/NPC/Wildlife/BPQ_OLY_SQ_Wildlife_Echo_BearA.BPQ_OLY_SQ_Wildlife_Echo_BearA_C : BPQ_Common_Arrival_Subquests_C
++ class /Game/BP/Quests/NPC/Wildlife/BPQ_OLY_SQ_Wildlife_Echo_BearA_Collect.BPQ_OLY_SQ_Wildlife_Echo_BearA_Collect_C : BPQ_Collect_Item_C
++ class /Game/BP/Quests/NPC/Wildlife/BPQ_OLY_SQ_Wildlife_Echo_BearA_Return.BPQ_OLY_SQ_Wildlife_Echo_BearA_Return_C : BPQ_Common_Deliver_C
++ class /Game/BP/Quests/NPC/Wildlife/BPQ_OLY_SQ_Wildlife_Echo_BearB.BPQ_OLY_SQ_Wildlife_Echo_BearB_C : BPQ_Common_Arrival_Subquests_C
++ class /Game/BP/Quests/NPC/Wildlife/BPQ_OLY_SQ_Wildlife_Echo_BearB_Collect.BPQ_OLY_SQ_Wildlife_Echo_BearB_Collect_C : BPQ_Collect_Item_C
++ class /Game/BP/Quests/NPC/Wildlife/BPQ_OLY_SQ_Wildlife_Echo_BearB_Eliminate.BPQ_OLY_SQ_Wildlife_Echo_BearB_Eliminate_C : Quest
++ class /Game/BP/Quests/NPC/Wildlife/BPQ_OLY_SQ_Wildlife_Echo_BearB_Return.BPQ_OLY_SQ_Wildlife_Echo_BearB_Return_C : BPQ_Common_Deliver_C
++ class /Game/BP/Quests/NPC/Wildlife/BPQ_OLY_SQ_Wildlife_Echo_BearC.BPQ_OLY_SQ_Wildlife_Echo_BearC_C : BPQ_Common_Arrival_Subquests_C
++ class /Game/BP/Quests/NPC/Wildlife/BPQ_OLY_SQ_Wildlife_Echo_BearC_Break.BPQ_OLY_SQ_Wildlife_Echo_BearC_Break_C : Quest
++ class /Game/BP/Quests/NPC/Wildlife/BPQ_OLY_SQ_Wildlife_Echo_BearC_Return.BPQ_OLY_SQ_Wildlife_Echo_BearC_Return_C : Quest
++ class /Game/BP/Quests/NPC/Wildlife/BPQ_OLY_SQ_Wildlife_Equipment.BPQ_OLY_SQ_Wildlife_Equipment_C : Quest
++ class /Game/BP/Quests/NPC/Wildlife/BPQ_OLY_SQ_Wildlife_Equipment_Carriers.BPQ_OLY_SQ_Wildlife_Equipment_Carriers_C : BPQ_Collect_Item_C
++ class /Game/BP/Quests/NPC/Wildlife/BPQ_OLY_SQ_Wildlife_Equipment_Echo.BPQ_OLY_SQ_Wildlife_Equipment_Echo_C : BPQ_Collect_Item_C
++ class /Game/BP/Quests/NPC/Wildlife/BPQ_OLY_SQ_Wildlife_Equipment_Saddle.BPQ_OLY_SQ_Wildlife_Equipment_Saddle_C : BPQ_Collect_Item_C
++ class /Game/BP/Quests/NPC/Wildlife/BPQ_OLY_SQ_Wildlife_Locate.BPQ_OLY_SQ_Wildlife_Locate_C : Quest
++ class /Game/BP/Quests/NPC/Wildlife/BPQ_OLY_SQ_Wildlife_Locate_Device.BPQ_OLY_SQ_Wildlife_Locate_Device_C : Quest
++ class /Game/BP/Quests/NPC/Wildlife/BPQ_OLY_SQ_Wildlife_Locate_Power.BPQ_OLY_SQ_Wildlife_Locate_Power_C : Quest
++ class /Game/BP/Quests/NPC/Wildlife/BPQ_OLY_SQ_Wildlife_Save.BPQ_OLY_SQ_Wildlife_Save_C : Quest
++ class /Game/BP/Quests/NPC/Wildlife/BPQ_OLY_SQ_Wildlife_Save_Door.BPQ_OLY_SQ_Wildlife_Save_Door_C : Quest
++ class /Game/BP/Quests/NPC/Wildlife/BPQ_OLY_SQ_Wildlife_Save_Power.BPQ_OLY_SQ_Wildlife_Save_Power_C : Quest
++ class /Game/BP/Quests/NPC/Wildlife/BPQ_OLY_SQ_Wildlife_Save_Talk.BPQ_OLY_SQ_Wildlife_Save_Talk_C : Quest
++ class /Game/ThirdPartyAssets/AnimalsVol01/Bear/Meshes/SK-Bear_LookAt_CtrlRig.SK-Bear_LookAt_CtrlRig_C : ControlRig
++ class /Game/ThirdPartyAssets/AnimalsVol01/Bear/Meshes/SK-Bear_Mount_AnimBP.SK-Bear_Mount_AnimBP_C : IcarusCreatureAnimInstance
+> class /Game/BP/AI/Bosses/Misc/BP_PlantMinion_Ranged_Needles.BP_PlantMinion_Ranged_Needles_C -> /Game/BP/AI/Bosses/Misc/BP_PlantMinion_Ranged_Spores.BP_PlantMinion_Ranged_Spores_C
+~ class /Game/ASS/CHA/Human/3RD/CHA_3RD_MAL_01_AnimBP.CHA_3RD_MAL_01_AnimBP_C
+    + property AnimGraphNode_LocalToComponentSpace_17: Struct<AnimNode_ConvertLocalToComponentSpace>
+    + property AnimGraphNode_ComponentToLocalSpace_17: Struct<AnimNode_ConvertComponentToLocalSpace>
+    + property AnimGraphNode_TwoBoneIK_1: Struct<AnimNode_TwoBoneIK>
+    + property AnimGraphNode_TwoBoneIK: Struct<AnimNode_TwoBoneIK>
+    + property CorpseHandIKTargets: Array<Name>
+    + property CorpseHandIKTarget_L: Struct<Vector>
+    + property CorpseHandIKTarget_R: Struct<Vector>
+    + function EvaluateGraphExposedInputs_ExecuteUbergraph_CHA_3RD_MAL_01_AnimBP_AnimGraphNode_TwoBoneIK_49D0AC3348A1B6C6E9ACC9A742A9E73B()
+    + function EvaluateGraphExposedInputs_ExecuteUbergraph_CHA_3RD_MAL_01_AnimBP_AnimGraphNode_TwoBoneIK_158CD6A348F8A5E832954A9AA33606BD()
+~ class /Game/ASS/DEP/DEP_Armor_Stand_T4/SK_DEP_Armor_Stand_T4_Case_AnimBP.SK_DEP_Armor_Stand_T4_Case_AnimBP_C
+    + property AnimGraphNode_TransitionResult_4: Struct<AnimNode_TransitionResult>
+    + property AnimGraphNode_TransitionResult_3: Struct<AnimNode_TransitionResult>
+    + property AnimGraphNode_TransitionResult_2: Struct<AnimNode_TransitionResult>
+    + property AnimGraphNode_StateResult_5: Struct<AnimNode_StateResult>
+    + property AnimGraphNode_SequenceEvaluator_2: Struct<AnimNode_SequenceEvaluator>
+    + property AnimGraphNode_StateResult_4: Struct<AnimNode_StateResult>
+    + property AnimGraphNode_SequenceEvaluator_1: Struct<AnimNode_SequenceEvaluator>
+    + property AnimGraphNode_StateResult_3: Struct<AnimNode_StateResult>
+    + property AnimGraphNode_SequenceEvaluator: Struct<AnimNode_SequenceEvaluator>
+    + property AnimGraphNode_StateResult_2: Struct<AnimNode_StateResult>
+    + property HasInit: Bool
+~ class /Game/BP/AI/Bosses/Misc/BP_PlantMinion_Ranged_Spores.BP_PlantMinion_Ranged_Spores_C
+    + function OnProjectileActivated()
+    > function ExecuteUbergraph_BP_PlantMinion_Ranged_Needles -> ExecuteUbergraph_BP_PlantMinion_Ranged_Spores(EntryPoint: Int) (similar name)
+~ class /Game/BP/Objects/World/Items/Deployables/AI/BP_GOAP_Corpse.BP_GOAP_Corpse_C
+    + property HandIKTargets: Array<Name>
+~ class /Game/BP/Player/BP_NetworkProxyComponentSurvival.BP_NetworkProxyComponentSurvival_C
+    + function SellMount(Mount: Object<Actor>, Trader: Object<Actor>, Ren: Int)
+~ class /Game/BP/UI/InventoryPlayer/BP_MountPreview.BP_MountPreview_C
+    + function OnLoaded_E85DB20540526C2CA48CCDB7DA6ACF38(Loaded: Object<Object>)
+    + function OnMountInventoryUpdated(Inventory: Object<Inventory>, Location: Int)
+    + function GetSaddleData(Saddles: Struct<SaddleData>, Valid: Bool)
+~ class /Game/UI/Components/FieldGuide/UMG_FieldGuideResourceItemsGrid.UMG_FieldGuideResourceItemsGrid_C
+    + property PennPalsDLC: Object<UMG_FieldGuide_DLCCheckbox_C>
+~ class /Game/UI/Components/FieldGuide/UMG_FieldGuide_DLCCheckbox.UMG_FieldGuide_DLCCheckbox_C
+    + property TextOverride: Text
+~ class /Game/UI/Components/UMG_Titlebar.UMG_Titlebar_C
+    + function UpdateText(Text: Text)
+~ class /Game/UI/UMG_MountTrade.UMG_MountTrade_C
+    + property Close_Button: Object<UMG_BasicButton_2_C>
+    + property Image: Object<Image>
+    + property SellContainer: Object<Border>
+    + property SellCreatures: Object<UMG_BasicButton_2_C>
+    + property Text_NoMountAvailable: Object<TextBlock>
+    + property TraderRen: Object<TextBlock>
+    + property TraderRenContainer: Object<Border>
+    + property SellCreatureDescription: Str
+    - property UMG_BasicButton_2: Object<UMG_BasicButton_2_C>
+    + function InventoryUpdated()
+    + function CheckCreatures()
+    + function OnYes()
+    + function DoNothing()
+    + function TraderRenUpdated()
+    + function BndEvt__UMG_MountTrade_Close_Button_K2Node_ComponentBoundEvent_1_Clicked__DelegateSignature(Button: Object<UMG_ButtonBase_C>)
+    + function CancelMounts()
+    + function SellMounts()
+    + function GetSelectedTotal(Ren: Int)
+    + function GetTraderCurrent(Ren: Int)
+    + function AreMountsReadyToSell(Ready: Bool)
+    + function EmptyMountInventories()
+    + function GetSelectedMountActors(SelectedMounts: Array<Object<BP_Mount_Base_C>>)
+~ class /Game/UI/Windows/UMG_Aquarium.UMG_Aquarium_C
+    + property UMG_Titlebar: Object<UMG_Titlebar_C>
+~ class /Game/UI/Windows/UMG_MountInterface_V2.UMG_MountInterface_V2_C
+    + function Destruct()
+~ class /Game/UI/Windows/UMG_MountTradeInfo.UMG_MountTradeInfo_C
+    + property BorderSelected: Object<Border>
+    - property Gradient: Object<Image>
