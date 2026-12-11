@@ -1,0 +1,11 @@
+Old: the model of build 6b97b0cc90ac47f8ba4c020afe37f770-1 written 2026-12-10 22:28
+New: the model of build 6b97b0cc90ac47f8ba4c020afe37f770-1 written 2026-12-11 03:22
+Classes: 0 added, 0 removed, 0 renamed, 1 changed
+Structs: 0 added, 0 removed, 0 renamed, 0 changed
+Enums: 0 added, 0 removed, 0 renamed, 0 changed
+~ class /Game/BP/Objects/World/Items/Deployables/Fishing/BP_Fish_Pond.BP_Fish_Pond_C
+    + property UberGraphFrame: Struct<PointerToUberGraphFrame>
+    - property BP_IcarusPointLight1: Object<BP_IcarusPointLight_C>
+    - property BP_IcarusPointLight: Object<BP_IcarusPointLight_C>
+    + function ExecuteUbergraph_BP_Fish_Pond(EntryPoint: Int)
+    + function IcarusBeginPlay()
